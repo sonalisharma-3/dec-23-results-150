@@ -1,0 +1,9 @@
+[
+  {
+    "id": "27",
+    "patient_id": "5a9c38b3-3be3-50d4-b193-2c03bfef8ce9",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: Chest report reconciliation. Accession 55324041 (2179-11-27 13:57 UTC): edema present (mild interstitial pulmonary edema). IV furosemide preceding 24h: 40 mg. Accession 55888496 (2179-11-27 18:19 UTC): edema not_mentioned (vascular plethora/congestion improved, edema not stated). IV furosemide preceding 24h: 80 mg. Last creatinine 1.4 mg/dL at 2179-11-27 10:54 UTC. No NT-proBNP on record."
+  }
+]

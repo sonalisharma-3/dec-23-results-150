@@ -1,0 +1,1 @@
+{"earlier_accession":"55549081","later_accession":"51345654","earlier_tube":"stomach","earlier_effusion":"right","later_heart":"enlarged"}

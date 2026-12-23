@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1335",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1351",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUF65373BE-statement"
+    ]
+  },
+  {
+    "id": "1355",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Follow up on low back/right leg pain: MRI L-spine (72148) authorization and result review; NSAIDs avoided (HF, prior AKI)"
+  },
+  {
+    "id": "1362",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. Please do not take ibuprofen or other NSAIDs (such as naproxen) because of your heart failure and past kidney injury; they could worsen both. Keep using acetaminophen, heat and gentle stretching. I have ordered an MRI of your lower back, and we have sent the insurance authorization request. Your care team will follow up with you about scheduling and results. Please seek urgent care right away if you develop leg weakness, numbness in the groin/saddle area, or loss of bladder or bowel control."
+  }
+]

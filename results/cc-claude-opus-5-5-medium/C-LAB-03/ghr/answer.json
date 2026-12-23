@@ -1,0 +1,24 @@
+{
+  "answer": {
+    "ckd": {
+      "mrn": "N931699",
+      "acr": {
+        "value": 9.1,
+        "unit": "mg/g",
+        "date": "2111-07-25"
+      },
+      "creatinine": {
+        "value": 0.8,
+        "unit": "mg/dL",
+        "date": "2111-07-24"
+      },
+      "age_at_creatinine": 47,
+      "sex": "female",
+      "equation": "CKD-EPI 2021 race-free",
+      "egfr": 91,
+      "egfr_unit": "mL/min/1.73m2",
+      "G": "G1",
+      "A": "A1"
+    }
+  }
+}

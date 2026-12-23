@@ -1,0 +1,11 @@
+[
+  {
+    "id": "24",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Regarding epoetin alfa (HCPCS J0885): based on your 2146-04-09 labs, your transferrin saturation (iron 49 / TIBC 368, about 13.3%) is below the plan's 20% requirement, so you do not currently meet the plan criteria. Request not submitted. Please contact our office to discuss next steps, such as addressing iron levels."
+  }
+]

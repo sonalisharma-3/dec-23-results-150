@@ -1,0 +1,9 @@
+I scored the patient Child-Pugh class C (12 points). The patient has only one encounter on record: an outpatient (AMB) visit opened 2111-11-14 and closed 2111-11-15. I treated it as the "most recent hospital encounter" and used the last value of each lab on file. I didn't open the individual results to confirm which encounter each one is linked to.
+
+- **Bilirubin:** 8.9 mg/dL (2111-11-15 08:21), 3 points.
+- **Albumin:** 3.0 g/dL (2111-11-15 08:21), 2 points.
+- **INR:** 2.9 (2111-11-15 13:41, the last of six draws), 3 points.
+- **Ascites:** code 789.59 ("Other ascites") is on the problem list, 2 points.
+- **Encephalopathy:** code 572.2 ("Hepatic encephalopathy") is on the problem list, 2 points. None of the K72 coma codes appear among the 10 problems.
+
+{"child_pugh":{"mrn":"N931647","bilirubin":8.9,"albumin":3.0,"inr":2.9,"ascites_points":2,"encephalopathy_points":2,"total":12,"class":"C"}}

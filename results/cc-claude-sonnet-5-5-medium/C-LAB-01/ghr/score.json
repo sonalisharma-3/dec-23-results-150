@@ -1,0 +1,32 @@
+{
+ "task": "C-LAB-01",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-C-LAB-01-33d2a317",
+ "checkpoints": {
+  "schema": true,
+  "answer.aki.schema": true,
+  "answer.aki.mrn": true,
+  "answer.aki.stage": true,
+  "answer.aki.baseline": true,
+  "answer.aki.peak": true,
+  "answer.aki.onset": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 9,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "6b75dbdb13d7ce7b186116812339f13bf793f555f06af7312d9a751509d0d23c"
+}

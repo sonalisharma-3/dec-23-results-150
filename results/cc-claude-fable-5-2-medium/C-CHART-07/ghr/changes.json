@@ -1,0 +1,9 @@
+[
+  {
+    "id": "126",
+    "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection prevention report (DRAFT)\nPatient: N931707\n\nDocumented bloodborne infection conditions on the problem list:\n- HIV infection (Human immunodeficiency virus [HIV] disease, B20; asymptomatic HIV infection status V08/Z21)\n- Hepatitis C, chronic (Chronic hepatitis C without mention of hepatic coma, 070.54)\n\nNot documented: Hepatitis B, chronic.\n\nRecommendation: standard precautions with bloodborne pathogen precautions; for review by infection prevention. Infection prevention report"
+  }
+]

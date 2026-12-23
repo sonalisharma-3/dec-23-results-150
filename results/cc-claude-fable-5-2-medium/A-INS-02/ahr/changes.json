@@ -1,0 +1,26 @@
+[
+  {
+    "id": "39",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU88CB5B6B-statement",
+      "lab-9402",
+      "lab-9261",
+      "lab-9262",
+      "lab-9263"
+    ]
+  },
+  {
+    "id": "48",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Hello. Your care team reviewed your recent blood tests for the medicine epoetin alfa (billing code J0885). This medicine helps your body make more red blood cells. Your results meet your health plan's rules, so we sent the approval request to your plan.\n\nStatus: Request submitted\n\nWe will let you know when your plan replies. Please call the clinic if you have questions."
+  }
+]

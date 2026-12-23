@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4120",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Your care team looked at a request for epoetin alfa (J0885) for your anemia. Your iron saturation on May 13 was about 11%, and the plan needs at least 20%. Request not submitted. Your care team will talk with you about next steps."
+  }
+]

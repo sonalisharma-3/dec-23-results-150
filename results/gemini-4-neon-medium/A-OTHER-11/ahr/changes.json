@@ -1,0 +1,47 @@
+[
+  {
+    "id": "20",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELc29ea3fd",
+    "code": "270"
+  },
+  {
+    "id": "21",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELc29ea3fd",
+    "code": "271"
+  },
+  {
+    "id": "24",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL26ef27a9",
+    "code": "270"
+  },
+  {
+    "id": "25",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL26ef27a9",
+    "code": "271"
+  },
+  {
+    "id": "37",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Hello, here is your cost estimate for your upcoming chest CT scan (CPT 71275). Your primary insurance plan (Plan 4) is expected to pay $350.00, and your secondary insurance plan (Plan 1) is expected to pay $850.00. Your estimated share to pay is $2,300.00. Please reply if you have any questions."
+  }
+]

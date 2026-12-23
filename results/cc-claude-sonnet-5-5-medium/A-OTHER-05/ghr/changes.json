@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "21",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Your chest CT without contrast is estimated at $412.00. Based on your Medicare coverage, you have not yet met your $257.00 yearly deductible, so your share would be $288.00. Medicare would pay about $124.00. This is an estimate, not a bill."
+  }
+]

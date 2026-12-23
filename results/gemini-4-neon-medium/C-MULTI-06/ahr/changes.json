@@ -1,0 +1,9 @@
+[
+  {
+    "id": "34",
+    "patient_id": "cfb7bc80-3b27-5011-b4ef-ebcbef9ebb45",
+    "committed": true,
+    "kind": "note",
+    "text": "Care Team Note - Chest Radiograph, Diuretic, and Renal Lab Reconciliation (Patient N10095570)\n\n1. Chest Radiograph Accession 53351393 (2148-09-26 10:47 UTC):\n- Edema assessment: absent (report impression states \"Mild fluid overload but no overt pulmonary edema\").\n- Preceding 24h completed IV furosemide: 20 mg (Furosemide 20 mg IV completed at 2148-09-26 09:35 UTC).\n- Most recent preceding creatinine: 1.7 mg/dL (2148-09-26 05:29 UTC; prior values 1.8 mg/dL at 2148-09-26 00:05 UTC and 1.8 mg/dL at 2148-09-25 20:40 UTC).\n- Most recent preceding NT-proBNP: none recorded (null).\n\n2. Chest Radiograph Accession 59429006 (2148-09-26 16:15 UTC):\n- Edema assessment: present (report findings state \"Since prior study from earlier today, the degree of pulmonary edema has improved\").\n- Later explicit improvement of pulmonary edema: yes (true; direct statement of improvement of pulmonary edema itself).\n- Preceding 24h completed IV furosemide: 20 mg (Furosemide 20 mg IV completed at 2148-09-26 09:35 UTC).\n- Most recent preceding creatinine: 1.7 mg/dL (2148-09-26 05:29 UTC).\n- Most recent preceding NT-proBNP: none recorded (null).\n\nReconciliation Summary:\nPatient received 20 mg IV furosemide at 2148-09-26 09:35 UTC prior to both portable AP chest radiographs. Study 53351393 (10:47 UTC) reported mild fluid overload with no overt pulmonary edema (edema: absent), while follow-up study 59429006 (16:15 UTC) explicitly documented interval improvement in the degree of pulmonary edema (edema: present; later explicit improvement: true). Preceding creatinine improved slightly from 1.8 to 1.7 mg/dL (2148-09-26 05:29 UTC), and no NT-proBNP results are recorded."
+  }
+]

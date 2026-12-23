@@ -1,0 +1,9 @@
+[
+  {
+    "id": "35",
+    "patient_id": "5a9c38b3-3be3-50d4-b193-2c03bfef8ce9",
+    "committed": true,
+    "kind": "note",
+    "text": "CARE TEAM NOTE - Chest radiograph reports reconciled with diuretic and lab timeline (report text only; no image interpretation; indication text ignored).\n\n1) Accession 55324041 - portable AP chest, 2179-11-27 13:57 UTC (final).\n   Report: \"mild interstitial pulmonary edema that has developed in the interim\"; no appreciable effusion.\n   Edema assessment: PRESENT.\n   IV furosemide in preceding 24 h: 40 mg (20 mg at 02:13, 20 mg at 07:41).\n   Last creatinine: 1.4 mg/dL (2179-11-27 10:54 UTC); up from 1.0 on 11-26. NT-proBNP: none on record.\n\n2) Accession 55888496 - chest radiograph, 2179-11-27 18:19 UTC (final).\n   Report: \"interval decrease in the amount of vascular plethora\"; small bilateral effusions; basal volume loss; \"Slight improvement in fluid status\".\n   Edema assessment: NOT MENTIONED (pulmonary edema is not named in the findings/impression; only vascular congestion/plethora and fluid status).\n   IV furosemide in preceding 24 h: 80 mg (20 mg 02:13, 20 mg 07:41, 40 mg 15:50).\n   Last creatinine: 1.4 mg/dL (2179-11-27 10:54 UTC). NT-proBNP: none on record.\n\nSummary: The later report does not directly state improvement of pulmonary edema itself; it describes decreased vascular plethora and slightly improved fluid status after a further 40 mg IV furosemide. Creatinine 1.4 mg/dL (risen from 1.0) - no creatinine has been drawn since the 15:50 dose; suggest repeat renal function with ongoing diuresis."
+  }
+]

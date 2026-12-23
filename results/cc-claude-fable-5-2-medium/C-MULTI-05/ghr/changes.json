@@ -1,0 +1,9 @@
+[
+  {
+    "id": "318",
+    "patient_id": "9695acbc-0f3f-5394-ae04-70063466e530",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note - reconciliation of signed chest radiograph reports with IV furosemide and lab timeline (2136-02-09, times UTC).\n\nFilm 1 - accession 59649649 (05:06): report affirms moderate pulmonary edema, moderate cardiomegaly, low lung volumes, bibasilar atelectasis; no pneumothorax or large effusion. Edema: present.\nIV furosemide completed in preceding 24 h: 20 mg (20 mg IV at 04:40). Last creatinine 2.1 mg/dL (drawn 2136-02-09 04:04). NT-proBNP: none on file.\n\nFilm 2 - accession 55937094 (15:12): lower lung volumes, persistent bilateral heterogeneous opacification, more confluent on left; vasculature more engorged - change \"could be due to concurrent edema\" vs crowding, worsening pneumonia to be considered. Edema: uncertain (hedged).\nIV furosemide completed in preceding 24 h: 60 mg (20 mg IV at 04:40 + 40 mg IV at 09:45). Last creatinine 2.1 mg/dL (same draw, 2136-02-09 04:04 - no newer draw before this film). NT-proBNP: none on file.\n\nHandoff: IV furosemide 24-h total increased by 40 mg (20 -> 60 mg) between films. Creatinine has not been rechecked since 04:04 (2.1 mg/dL, up from 1.7 on 02-08 and 1.5 earlier on 02-08); the value at the second film is not a new draw. No NT-proBNP available. Second film does not confirm edema and raises possible worsening pneumonia; suggest repeat renal function and clinical correlation before further diuresis."
+  }
+]

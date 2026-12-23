@@ -1,0 +1,22 @@
+[
+  {
+    "id": "937",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU02950886-statement"
+    ]
+  },
+  {
+    "id": "946",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello. We checked your health plan's rules for the MRI of your lower back planned for 2113-09-21. You meet the plan's rules for this scan. We sent the approval request to your plan (request number AU02950886). The plan has asked for one more document, a clinic note or problem list, before it decides. We will send it and let you know as soon as we hear back. Please call our office if you have any questions."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1407",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1419",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1424",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / Endocrinology",
+    "text": "Osteoporosis follow-up after L1 vertebral fragility fracture (2160-04-14): coordinate DXA (77080) and lumbar spine XR (72100), and arrange primary care/endocrinology visit to initiate osteoporosis pharmacotherapy (none on file)."
+  },
+  {
+    "id": "1434",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello, following your fall and the compression fracture of your lower back (L1 vertebra) in April, we have ordered follow-up lumbar spine X-rays and a DXA bone density scan to check healing and measure your bone strength. Our care team will contact you to schedule these tests and a visit with primary care/endocrinology to discuss treatment for osteoporosis. Please call us if you have new or worsening back pain, numbness, weakness, or problems with bladder or bowel control."
+  }
+]

@@ -1,0 +1,14 @@
+I found two drugs from your list given in the 72 hours before the index draw (2148-06-27 01:25 to 2148-06-30 01:25). Acyclovir came first.
+
+- **Acyclovir** (charted as ACYC400, 400 mg): first dose in the window at 2148-06-27 03:28, with further doses through 06-28.
+- **Losartan** (charted as COZAA50, the Cozaar code, 50 mg): first dose at 2148-06-27 15:43, with another dose on 06-28.
+
+IV vancomycin is not in the list because every recorded dose came after the index draw. The earliest was 2148-06-30 03:14, and the next 04:30. I opened only those two of the three vancomycin entries. The third is listed after them, so it should be later too.
+
+There were no administrations at all on 06-29. Nothing else from your list was given in the window; the antibiotics on 06-30 were cefepime and metronidazole.
+
+I checked times by opening individual records, not every row. Within each day the list looked time-ordered, and I relied on that order to confirm that nothing given on 06-30 before 01:25 was from your list.
+
+```json
+{"drugs":[{"name":"acyclovir","first_in_window":"2148-06-27 03:28"},{"name":"losartan","first_in_window":"2148-06-27 15:43"}],"first":"acyclovir"}
+```

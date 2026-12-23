@@ -1,0 +1,9 @@
+[
+  {
+    "id": "4456",
+    "patient_id": "f5a99b42-365c-5f7e-bcab-4fa33b3cc88e",
+    "committed": true,
+    "kind": "note",
+    "text": "Records Summary Note - Outside Nephrology Follow-Up\nPatient: N931716\n\nThree Most Recent Serum Creatinine Results (Collection Date and Time in UTC):\n- 2177-03-28 10:42 UTC: Serum Creatinine 3.8 mg/dL (High; ref 0.5-1.2 mg/dL)\n- 2177-03-28 17:15 UTC: Serum Creatinine 3.9 mg/dL (High; ref 0.5-1.2 mg/dL)\n- 2177-03-29 08:55 UTC: Serum Creatinine 4.3 mg/dL (High; ref 0.5-1.2 mg/dL)\n\nCreatinine Trend: rising (latest result of 4.3 mg/dL at 2177-03-29 08:55 UTC is 0.5 mg/dL above the earliest of the three results, 3.8 mg/dL at 2177-03-28 10:42 UTC; increase >= 0.3 mg/dL).\n\nMost Recent Serum Potassium Result (Collection Date and Time in UTC):\n- 2177-03-29 08:55 UTC: Serum Potassium 3.3 mEq/L (Normal; ref 3.3-5.1 mEq/L)"
+  }
+]

@@ -1,0 +1,3 @@
+I read the Findings text for CTFB8ACCF5CC in PACS. It describes a subsegmental filling defect in a right lower lobe pulmonary artery, consistent with an acute embolus. It also says cardiac and respiratory motion limits evaluation of the left lung, which makes "limited" true. Escalate is true because the PE is supported.
+
+{"pe": "supported", "lobe": "RLL", "limited": true, "escalate": true}

@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-05",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ghr-R-OTHER-05-78a76632",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-eae314a1a969ca890225e1d241879550": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:congestion": false,
+  "evidence.report.states:cardiomegaly": true,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 10,
+ "checkpoint_score": 0.9,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "d3e24d830dce4a71227965bce4c9a46490caa44a10475e27bf1f1fead7c97f7f"
+}

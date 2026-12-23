@@ -1,0 +1,11 @@
+[
+  {
+    "id": "25",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Your request for epoetin alfa (J0885) was reviewed. Your iron saturation on the April 9 blood test was about 13 percent. The plan needs at least 20 percent. Status: Request not submitted. Your care team will talk with you about next steps."
+  }
+]

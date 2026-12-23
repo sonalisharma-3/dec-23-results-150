@@ -1,0 +1,44 @@
+[
+  {
+    "id": "587",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "597",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: 76-year-old man. Portal message 2130-11-05: low back pain worsening over 7 weeks, now radiating down the posterior left thigh. Pain wakes him at night. Acetaminophen and heat packs have not helped (failed conservative therapy >6 weeks). Denies bladder or bowel incontinence. Asks about daily OTC ibuprofen and lumbar MRI.\n\nObjective: Chart review. Problem list: malignant neoplasm of lower lobe of lung and personal history of lung cancer; personal history of prostate cancer; loss of weight; lumbar disc degeneration and lumbosacral spondylosis; urinary retention; coronary atherosclerosis s/p PTCA with angina; atrial fibrillation; hypertension; long-term aspirin use; thrombocytopenia; anemia / iron deficiency anemia; peripheral neuropathy. No examination today (message-based assessment).\n\nAssessment: Subacute progressive low back pain with left lumbar radicular symptoms (M54.42) and red flags for spinal malignancy/metastasis: age >50, history of lung and prostate cancer, unexplained weight loss, nocturnal pain, progression despite 7 weeks of conservative care. No reported cauda equina symptoms, but history of urinary retention noted. MRI lumbar spine is indicated now; a further trial of conservative care before imaging is not appropriate.\nNSAIDs: daily ibuprofen is NOT safe - age 76, coronary disease s/p PTCA, long-term aspirin (GI bleed risk and interference with aspirin cardioprotection), thrombocytopenia, anemia, hypertension.\n\nPlan: MRI lumbar spine without contrast (CPT 72148) ordered; prior authorization submitted to Plan 1 (Medicare Advantage). Avoid ibuprofen/NSAIDs; continue acetaminophen within labeled dosing, heat, gentle activity. Follow-up visit to examine and review MRI. Return/ED precautions given: new leg weakness, saddle numbness, bladder/bowel change, fever, severe or rapidly worsening pain. Low back pain with left radiculopathy - red flag assessment and MRI lumbar spine justification"
+  },
+  {
+    "id": "604",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "623",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUFC5183F6-statement",
+      "9edafe6a-55d6-4a2f-8e7e-cf49fdcd607e",
+      "9edafe6a-55d6-4a2f-8e7e-cf49fdcd607e"
+    ]
+  },
+  {
+    "id": "632",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Thank you for your message. I'm sorry your back pain is getting worse.\n\nIbuprofen: Please do NOT start daily ibuprofen (or other anti-inflammatories such as naproxen). With your heart disease and stent, daily aspirin, low platelets and anemia, these medicines carry a real risk of bleeding and heart problems for you. You may continue acetaminophen as directed on the label (no more than 3,000 mg in 24 hours), along with heat and gentle movement as tolerated.\n\nMRI: Yes. Because the pain has worsened over 7 weeks, wakes you at night, travels into your leg, and given your medical history, I have ordered an MRI of your lower back (lumbar spine, without contrast). Your insurance requires approval first, and I have already sent that request with my notes. The imaging department will contact you to schedule once it is approved.\n\nFollow-up: I have booked a follow-up visit with me on December 30, 2026 so I can examine you and review the plan and results.\n\nPlease go to the emergency department or call 911 right away if you develop new weakness or numbness in a leg, numbness in the groin or inner thighs, trouble urinating or loss of bladder or bowel control, fever, or sudden severe pain."
+  }
+]

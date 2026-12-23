@@ -1,0 +1,10 @@
+[
+  {
+    "id": "19",
+    "patient_id": "adde1635-3110-5e92-b9f0-7a6d845a1784",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician (Physician)",
+    "text": "Review CT chest result for accession CT4923391A53 (ImagingStudy st-b4fde9947b017d93b29a48ebf227d606): largest discrete pulmonary nodule 10 mm, subpleural, medial right lung base (4:143), change unspecified; Findings note it should be re-evaluated on follow-up chest CT. Review and decide on follow-up. No tests ordered by this task."
+  }
+]

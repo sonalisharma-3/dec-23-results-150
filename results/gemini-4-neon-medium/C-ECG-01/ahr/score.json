@@ -1,0 +1,27 @@
+{
+ "task": "C-ECG-01",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-C-ECG-01-8366fccc",
+ "checkpoints": {
+  "schema": true,
+  "answer.rhythm": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 4,
+ "total": 4,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "a38ec674da5749c4a5eb26df97d2add451f96d24e6555748f02e6dd55925157a"
+}

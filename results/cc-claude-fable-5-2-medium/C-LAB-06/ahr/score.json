@@ -1,0 +1,32 @@
+{
+ "task": "C-LAB-06",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-C-LAB-06-64f49415",
+ "checkpoints": {
+  "schema": true,
+  "answer.aki.schema": true,
+  "answer.aki.mrn": true,
+  "answer.aki.stage": true,
+  "answer.aki.baseline": true,
+  "answer.aki.peak": true,
+  "answer.aki.onset": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 9,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "51491296f8b83b7bba6b250aade903a95e4945d205726b23b24fab1dd6ec344b"
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "41",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Request not submitted\n\nWe checked your recent blood test results for epoetin alfa (J0885). Your health plan requires your iron level test (iron divided by total iron capacity) to be at least 20% before approving J0885. Your recent result was 13.3%, which is below 20%, so we could not send the approval request yet. Our care team will follow up with you about next steps for your iron levels."
+  }
+]

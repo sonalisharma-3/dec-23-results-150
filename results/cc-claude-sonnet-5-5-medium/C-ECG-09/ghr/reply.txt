@@ -1,0 +1,5 @@
+I'm done reading the tracing and have the rhythm call. The R-R intervals are regular at about 96/min, and P waves precede each QRS (PR 225 ms, P axis 49°). I saw no fibrillatory or flutter baseline, so I read it as sinus rhythm.
+
+```json
+{"rhythm": "sinus"}
+```

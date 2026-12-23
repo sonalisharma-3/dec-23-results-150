@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4435",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello. We checked on your insurance request (Case AU20C7B3ED) for a chest CT scan with contrast (CPT 71260). Your plan, Plan 1 (Medicare Advantage), denied this request. They said their rules for medical need were not met. Here is what happens next. We are sharing this decision with your ordering doctor. Your doctor can review the denial and ask for a review or an appeal with your plan, or talk with you about other options. Please reply to this message or call our office if you have questions."
+  }
+]

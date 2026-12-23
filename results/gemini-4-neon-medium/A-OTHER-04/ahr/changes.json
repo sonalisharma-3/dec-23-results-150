@@ -1,0 +1,11 @@
+[
+  {
+    "id": "24",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello, here is your good faith cost estimate for your upcoming brain MRI. Because you are listed as self-pay with no insurance on file, your estimated amount to pay is $980.00. Please reply if you have any questions or if you have insurance we should add."
+  }
+]

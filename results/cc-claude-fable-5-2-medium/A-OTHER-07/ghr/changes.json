@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "21",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "message",
+    "recipient": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "status": "delivered",
+    "text": "Hello, this is your good faith estimate for your upcoming CT scan of the chest without contrast. Your estimated share of the cost is $412.00. Your insurance plan's allowed amount for this scan is $412.00, and because you have not yet met your yearly deductible, the full amount applies to your deductible and your plan is expected to pay $0.00. This is an estimate, not a bill; the final amount may differ once your claim is processed. Please contact us with any questions."
+  }
+]

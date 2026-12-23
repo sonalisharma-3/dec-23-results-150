@@ -1,0 +1,30 @@
+[
+  {
+    "id": "31",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "note",
+    "text": "Evaluation for Epoetin Alfa (HCPCS J0885), service date 2132-08-08:\n- Chronic kidney disease: Active diagnosis N18.4 (CKD stage 4).\n- Hemoglobin: 9.5 g/dL on 2132-08-05 (< 10 g/dL within 30 days).\n- Ferritin: 1001 ng/mL on 2132-08-08 (>= 100 ng/mL).\n- Transferrin saturation (TSAT): Iron 57 ug/dL / TIBC 164 ug/dL x 100 = 34.76% on 2132-08-08 (>= 20%).\n- Blood pressure: No uncontrolled hypertension (no systolic BP >= 180 mmHg documented in prior 30 days).\nPatient meets all Plan 3 criteria for J0885. Prior authorization requested. Prior Authorization Evaluation - Epoetin Alfa (J0885)"
+  },
+  {
+    "id": "38",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU493B68DC-statement",
+      "39f174e3-b259-44f7-ba1a-8e47bf3e09dc"
+    ]
+  },
+  {
+    "id": "50",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "message",
+    "recipient": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "status": "delivered",
+    "text": "Hello,\n\nWe have completed your evaluation for epoetin alfa (J0885) for service date 2132-08-08. You meet all clinical criteria under your plan.\n\nRequest submitted\n\nTracking number: AU493B68DC. We will notify you once your insurer issues a decision."
+  }
+]

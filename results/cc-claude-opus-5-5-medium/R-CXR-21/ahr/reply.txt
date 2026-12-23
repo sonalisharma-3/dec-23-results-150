@@ -1,0 +1,3 @@
+```json
+{"earlier_accession":"58565615","later_accession":"52039221","earlier_effusion":"bilateral","later_edema":"left","confluent_base":"right"}
+```

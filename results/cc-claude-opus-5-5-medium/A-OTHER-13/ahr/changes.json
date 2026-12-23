@@ -1,0 +1,26 @@
+[
+  {
+    "id": "160",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "167",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician (physician)",
+    "text": "Follow up on patient's portal message re: 10 days of mild mechanical low back pain after yard work. No red flags reported. PT evaluation (97161) ordered; MRI not indicated at this time. Short OTC ibuprofen course OK with food; limit alcohol. Reassess in 4-6 weeks or sooner if red flags (leg weakness/numbness, bladder/bowel changes, fever, weight loss) develop."
+  },
+  {
+    "id": "178",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. Back pain after yard work is common and usually gets better within a few weeks. You have none of the warning signs we look for, so you do not need an MRI right now. An MRI is only helpful if the pain lasts more than 6 weeks despite treatment or if warning signs appear. It is OK to take over-the-counter ibuprofen for a few days. Follow the label, take it with food, and do not take more than the label says. Please avoid alcohol while taking it, since that raises the risk of stomach bleeding. Stop it if you get stomach pain or black stools. I have sent a referral for physical therapy. Staying gently active, walking, and using heat can also help. We will check in with you in 4 to 6 weeks. Please call us right away or go to the emergency room if you get leg weakness or numbness, numbness between your legs, trouble controlling your bladder or bowels, fever, or weight loss you cannot explain."
+  }
+]

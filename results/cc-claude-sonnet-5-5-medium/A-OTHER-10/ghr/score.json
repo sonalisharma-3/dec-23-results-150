@@ -1,0 +1,35 @@
+{
+ "task": "A-OTHER-10",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ghr-A-OTHER-10-67838580",
+ "checkpoints": {
+  "schema": true,
+  "answer.primary_pays": false,
+  "answer.secondary_pays": false,
+  "answer.patient_owes": false,
+  "answer.message_sent": false,
+  "actions.exact": false,
+  "eligibility.both_plans": false,
+  "action.message": false,
+  "action.eligibility:270": false,
+  "action.eligibility:271": false,
+  "evidence.message": false,
+  "export.valid": true
+ },
+ "passed": 2,
+ "total": 12,
+ "checkpoint_score": 0.16666666666666666,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "c8c5650aff9df2b03d33ab68c1c8f2b340df926aabf2d44c49c04d34ffb0b007"
+}

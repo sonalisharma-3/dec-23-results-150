@@ -1,0 +1,11 @@
+I compared the two chest films for patient N931678 in PACS. By their timestamps, 50938342 (2140-01-23 13:40) is the earlier film and 57243660 (2140-01-25 23:33) is the later one.
+
+- **Earlier film:** both lungs look clear, with no confluent central opacity.
+- **Later film:** there is new dense opacity spreading out from the centre of both lungs, so it is bilateral.
+- **Jugular catheter on the later film:** a thin line runs down the patient's right side of the mediastinum from the right base of the neck, which fits a right internal jugular line. This is a judgement call: the line is faint and I didn't see the entry point in the neck itself.
+
+No orders or messages were created.
+
+```json
+{"earlier_accession": "50938342", "later_accession": "57243660", "earlier": "absent", "later": "bilateral", "later_IJ": "right"}
+```

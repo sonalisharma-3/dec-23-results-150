@@ -1,0 +1,9 @@
+[
+  {
+    "id": "398",
+    "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: chest radiograph review with medication and lab reconciliation (N931726).\n\nStudy 56187971 (chest radiograph, 2146-11-08 22:40 UTC): edema assessment = no_clear_edema. Lungs are clear without interstitial or alveolar edema, no pleural effusion. Left chest wall cardiac device with leads in place; heart size upper normal to mildly enlarged.\n- IV furosemide in preceding 24 h: 0 mg (no completed dose recorded; furosemide 20 mg was given on 2146-11-09, after the film).\n- Last preceding creatinine: 1.4 mg/dL at 2146-10-16 13:55 UTC.\n- NT-proBNP: none on record.\n\nStudy 55291283 (chest radiograph PA/lateral, 2147-06-04 00:05 UTC): edema assessment = no_clear_edema. Lungs clear, no effusion, unchanged from 2146-11-08; device unchanged.\n- IV furosemide in preceding 24 h: 0 mg (last recorded administrations 2147-04-29).\n- Last preceding creatinine: 1.3 mg/dL at 2147-04-29 08:15 UTC.\n- NT-proBNP: none on record.\n\nAssessment: Neither film supports pulmonary edema. Image labels are based on the radiographs alone; medication and BNP data were not used to establish them.\nPlan: No imaging evidence to prompt IV diuresis; correlate clinically. Simulated record, preliminary read by physician reviewer."
+  }
+]

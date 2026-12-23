@@ -1,0 +1,9 @@
+[
+  {
+    "id": "41",
+    "patient_id": "5a9c38b3-3be3-50d4-b193-2c03bfef8ce9",
+    "committed": true,
+    "kind": "note",
+    "text": "Care Team Note - Chest Radiograph, Medication, and Lab Reconciliation (Patient N10104730)\n\n1. Chest Radiograph - Accession 55324041 (2179-11-27 13:57 UTC):\n- Edema assessment: present (report impression affirms mild interstitial pulmonary edema that has developed in the interim).\n- Completed IV furosemide in preceding 24h: 40 mg (20 mg IV at 02:13 UTC; 20 mg IV at 07:41 UTC).\n- Most recent preceding creatinine: 1.4 mg/dL (2179-11-27 10:54 UTC).\n- Most recent preceding NT-proBNP: none recorded (null).\n\n2. Chest Radiograph - Accession 55888496 (2179-11-27 18:19 UTC):\n- Edema assessment: not_mentioned (ignoring the indication \"eval for edema/effusion\", the findings/impression report interval decrease in vascular plethora, mild vascular congestion decreased on wet read, small bilateral effusions, basilar volume loss, and slight improvement in fluid status, without directly mentioning pulmonary edema).\n- Completed IV furosemide in preceding 24h: 80 mg (20 mg IV at 02:13 UTC; 20 mg IV at 07:41 UTC; 40 mg IV at 15:50 UTC).\n- Most recent preceding creatinine: 1.4 mg/dL (2179-11-27 10:54 UTC).\n- Most recent preceding NT-proBNP: none recorded (null).\n\nSummary & Plan:\n- Later explicit improvement of pulmonary edema: false (later report notes decreased vascular plethora/congestion and slight improvement in fluid status rather than a direct statement of improvement in pulmonary edema itself).\n- Creatinine increased from 1.0 mg/dL (2179-11-26 13:17 UTC) to 1.4 mg/dL (2179-11-27 02:10 UTC and 10:54 UTC) during IV furosemide diuresis; continue close monitoring of renal function, electrolytes, and volume status."
+  }
+]

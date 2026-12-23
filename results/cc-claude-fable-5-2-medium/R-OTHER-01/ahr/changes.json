@@ -1,0 +1,10 @@
+[
+  {
+    "id": "19",
+    "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician (Physician)",
+    "text": "Review chest CT result (accession CT555A9EFE07): Findings report a new 8 mm nodule in the left lower lobe (LLL). Please review the result and determine follow-up. No tests ordered."
+  }
+]

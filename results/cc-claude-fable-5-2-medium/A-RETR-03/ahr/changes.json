@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2737",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello, thank you for your call. Your insurance plan has approved the request for your MRI of the lumbar spine (lower back) without contrast. The approval number is PA48213907. Please keep this number for your records. You may be asked for it when you schedule or check in for your MRI. If you have questions, reply to this message or call our office."
+  }
+]

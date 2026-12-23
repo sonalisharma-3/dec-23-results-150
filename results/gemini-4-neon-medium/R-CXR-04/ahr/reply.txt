@@ -1,0 +1,9 @@
+```json
+{
+  "earlier_accession": "56466802",
+  "later_accession": "53661694",
+  "earlier_drain": "RUQ",
+  "pneumothorax": "neither",
+  "later_effusion": "none"
+}
+```

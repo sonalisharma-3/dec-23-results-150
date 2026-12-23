@@ -1,0 +1,87 @@
+{
+ "task": "A-OTHER-17",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T06:27:55.103516+00:00",
+ "ended_at": "2026-12-23T06:29:15.423960+00:00",
+ "wall_seconds": 80.32,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "880f804",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 76.522323,
+ "num_turns": 1,
+ "model_calls": 8,
+ "steps": 30,
+ "tool_calls": 21,
+ "tool_errors": 4,
+ "tokens": {
+  "input_tokens": 43231,
+  "output_tokens": 17849,
+  "thinking_tokens": 15637,
+  "cache_read_tokens": 157216,
+  "total_tokens": 61080
+ },
+ "max_context_tokens": 39126,
+ "cache_hit_ratio": 0.7843,
+ "api_cost_usd": 0.210505,
+ "api_cost_breakdown": {
+  "input": 0.064847,
+  "output_incl_thinking": 0.133868,
+  "cache_read": 0.011791,
+  "total": 0.210505,
+  "thinking_share": 0.117278,
+  "uncached_equivalent": 0.434538,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 233.25,
+ "first_tool_seconds": 3.609,
+ "tools_by_name": {
+  "read_file": 9,
+  "call_mcp_tool": 8,
+  "run_command": 1,
+  "search_web": 3
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.encounter_list": 1,
+  "ahr.record_query": 5,
+  "ahr.terminology_reference_lookup": 1
+ },
+ "browser_actions": 0,
+ "ahr_tool_calls": 8,
+ "hook_denials": 4,
+ "denied_tools": [
+  "run_command",
+  "search_web"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 0,
+ "server_requests": 15,
+ "server_tool_calls": 8,
+ "server_tool_errors": 0,
+ "server_browser_writes": 0,
+ "chart_actions_logged": 2,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 10,
+ "checkpoints_total": 15,
+ "failed_checks": [
+  "answer.hccs.complete",
+  "answer.hccs.item_1",
+  "answer.hccs.item_2",
+  "answer.hccs.item_7",
+  "answer.hccs.item_8"
+ ],
+ "harness": "Antigravity CLI"
+}

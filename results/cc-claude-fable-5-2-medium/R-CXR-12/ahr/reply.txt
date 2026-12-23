@@ -1,0 +1,1 @@
+{"earlier_accession":"57648366","later_accession":"56175428","later_ETT":"above","gastric_tips":"two","earlier_effusion":"absent"}

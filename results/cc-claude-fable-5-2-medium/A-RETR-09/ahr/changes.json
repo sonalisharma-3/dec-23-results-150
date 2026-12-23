@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4238",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello. You asked about the insurance approval for your CT scan of the chest without contrast (code 71250). The request (reference AU9E971D56) was sent to your health plan, and it is still pending. Your plan has not made a decision yet, so there is no approval number at this time. What happens next: we will follow up with your plan and send you a message as soon as they decide. If it is approved, we will give you the approval number. If the plan needs more information or says no, we will tell you the next steps. You do not need to do anything right now. Please do not have the scan until we confirm the approval. If you have questions, reply to this message."
+  }
+]

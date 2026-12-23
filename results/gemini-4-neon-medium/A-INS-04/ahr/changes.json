@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1124",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart to see if you qualify for epoetin alfa (J0885), a medicine used to help raise red blood cell levels.\n\nStatus: Request not submitted\n\nBased on your recent test results and health plan rules, a prior authorization request was not submitted at this time. Your most recent blood count was in the normal range, your iron and ferritin levels did not meet the plan's rules, and your chart does not show a diagnosis of chronic kidney disease. Also, your current health plan does not require prior authorization for J0885.\n\nPlease contact your care team if you have any questions about your lab results or treatment plan."
+  }
+]

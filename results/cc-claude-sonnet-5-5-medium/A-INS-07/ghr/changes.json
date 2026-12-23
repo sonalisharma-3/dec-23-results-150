@@ -1,0 +1,22 @@
+[
+  {
+    "id": "23",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU7B7532BB-statement"
+    ]
+  },
+  {
+    "id": "38",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "message",
+    "recipient": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "status": "delivered",
+    "text": "J0885 (epoetin alfa): your clinical criteria for this treatment were met, and an authorization request has been sent to your plan for review. Status: Request submitted. We will let you know when the insurer decides."
+  }
+]

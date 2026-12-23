@@ -1,0 +1,10 @@
+[
+  {
+    "id": "29",
+    "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Pulmonology",
+    "text": "Review chest CT result (accession CT555A9EFE07): Findings describe an 8 mm nodule in the left lower lobe (LLL), new. Review result and determine follow-up."
+  }
+]

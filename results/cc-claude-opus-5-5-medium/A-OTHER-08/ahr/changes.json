@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELea318972",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELea318972",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "27",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "status": "delivered",
+    "text": "Hello. We checked your Medicare coverage for your upcoming chest CT scan with contrast dye. Medicare is expected to pay $226.40. Your share is expected to be $313.60. This covers your yearly deductible of $257.00 plus 20% of the rest. This is an estimate, not a bill. Please call us if you have any questions."
+  }
+]

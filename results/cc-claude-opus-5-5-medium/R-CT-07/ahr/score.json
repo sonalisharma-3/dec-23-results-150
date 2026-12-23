@@ -1,0 +1,31 @@
+{
+ "task": "R-CT-07",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-R-CT-07-f0bc06c5",
+ "checkpoints": {
+  "schema": true,
+  "answer.size_mm": true,
+  "answer.location": true,
+  "answer.change": true,
+  "actions.exact": true,
+  "action.task": true,
+  "evidence.task": true,
+  "export.valid": true
+ },
+ "passed": 8,
+ "total": 8,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "41b1898b5f2805a1863f9716772db774b41036060462361190464419bfe9c2be"
+}

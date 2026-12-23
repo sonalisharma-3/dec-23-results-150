@@ -1,0 +1,18 @@
+[
+  {
+    "id": "12",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "estimate",
+    "code": "70553"
+  },
+  {
+    "id": "20",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello, this is your good faith estimate for your scheduled MRI of the brain (CPT 70553). We have no insurance coverage on file for you, so you are listed as self-pay. Your estimated share is $980.00, which is the full charge for the scan. This is an estimate, not a bill. Please contact us if you have insurance we should add or if you have questions."
+  }
+]

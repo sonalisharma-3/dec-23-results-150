@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL20375417",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL20375417",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "27",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello. We checked your Medicare coverage for your upcoming CT scan of the chest (no contrast dye). The approved cost is $412.00. Medicare is expected to pay $124.00. Your share is expected to be $288.00. This is because you have not yet met your $257.00 yearly deductible, and then you pay 20% of the rest. This is an estimate, not a bill. Please call us if you have questions."
+  }
+]

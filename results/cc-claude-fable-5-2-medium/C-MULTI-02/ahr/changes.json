@@ -1,0 +1,9 @@
+[
+  {
+    "id": "156",
+    "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: chest radiograph edema assessment with medication/lab reconciliation (image review by care team, not a formal radiology read; both studies are unread).\n\n1) Accession 59391422, chest radiograph 2148-03-11 08:33 UTC (portable semi-erect). Edema assessment: no_clear_edema. Low lung volumes with bibasilar atelectatic opacities; no convincing interstitial or alveolar edema. IV furosemide in preceding 24 h: 0 mg (no furosemide administration on record). Last creatinine 0.6 mg/dL (2148-03-11 07:00 UTC). NT-proBNP: none on record.\n\n2) Accession 55665483, chest radiograph 2148-03-14 08:45 UTC. Edema assessment: uncertain. Right pleural effusion with basilar opacity and mild perihilar interstitial prominence; equivocal for edema / isolated fluid overload. IV furosemide in preceding 24 h: 0 mg (no furosemide administration on record). Last creatinine 0.5 mg/dL (2148-03-13 10:00 UTC). NT-proBNP: none on record.\n\nContext: patient received IV fluids and albumin postoperatively; no diuretic given. Recommend formal radiology read of both studies and clinical volume assessment."
+  }
+]

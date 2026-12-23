@@ -1,0 +1,8 @@
+```json
+{
+  "primary_pays": 32.0,
+  "secondary_pays": null,
+  "patient_owes": 508.0,
+  "message_sent": true
+}
+```

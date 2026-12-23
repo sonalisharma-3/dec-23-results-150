@@ -1,0 +1,82 @@
+{
+ "task": "R-OTHER-15",
+ "arm": "ghr",
+ "model": "cc-claude-opus-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T20:06:43.416576+00:00",
+ "ended_at": "2026-12-23T20:08:30.349793+00:00",
+ "wall_seconds": 106.933,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 105.448,
+ "num_turns": 46,
+ "model_calls": 24,
+ "steps": 69,
+ "tool_calls": 45,
+ "tool_errors": 0,
+ "tokens": {
+  "input_tokens": 48,
+  "output_tokens": 6647,
+  "thinking_tokens": 2968,
+  "cache_read_tokens": 1004232,
+  "total_tokens": 6695,
+  "cache_write_tokens": 72438
+ },
+ "max_context_tokens": 78708,
+ "cache_hit_ratio": 1.0,
+ "api_cost_usd": 0.913482,
+ "api_cost_breakdown": {
+  "input": 0.000192,
+  "output_incl_thinking": 0.13294,
+  "cache_read": 0.200846,
+  "cache_write": 0.579504,
+  "total": 0.913482,
+  "prices_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 63.04,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 45
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 9,
+  "ehrbrowser.browser_wait_for": 6,
+  "ehrbrowser.browser_click": 11,
+  "ehrbrowser.browser_take_screenshot": 7,
+  "ehrbrowser.browser_resize": 1,
+  "ehrbrowser.browser_find": 7,
+  "ehrbrowser.browser_mouse_click_xy": 2,
+  "ehrbrowser.browser_fill_form": 1
+ },
+ "browser_actions": 45,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 7,
+ "screenshot_files": 7,
+ "page_snapshots": 9,
+ "server_requests": 73,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 5,
+ "chart_actions_logged": 10,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 9,
+ "checkpoints_total": 10,
+ "failed_checks": [
+  "evidence.report.states:atelectasis@left lower lobe"
+ ],
+ "harness": "Claude Code"
+}

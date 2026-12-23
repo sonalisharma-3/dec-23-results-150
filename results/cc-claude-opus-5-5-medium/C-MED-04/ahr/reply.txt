@@ -1,0 +1,10 @@
+I found two drugs from your list that were given in the 72 hours before the index draw (2174-12-03 09:00 to 2174-12-06 09:00 UTC). Vancomycin came first, at 2174-12-05 13:12, about two hours before the first piperacillin-tazobactam dose at 15:17.
+
+- **Index draw:** the creatinine of 3.8 mg/dL is recorded at 04:00 local time (UTC−5), which is 09:00 UTC on 2174-12-06.
+- **Vancomycin:** one dose. The record says "Drug Push" but gives no route, so the IV route is assumed.
+- **Piperacillin-tazobactam (Zosyn):** three doses, at 2174-12-05 15:17, 2174-12-05 22:24 and 2174-12-06 07:01.
+- **Other drugs on the list:** none were given in the window. This was a name search of the administration record.
+
+```json
+{"drugs":[{"name":"vancomycin (IV)","first_in_window":"2174-12-05 13:12"},{"name":"piperacillin-tazobactam","first_in_window":"2174-12-05 15:17"}],"first":"vancomycin (IV)"}
+```

@@ -1,0 +1,5 @@
+I found the active nephrology referral for patient N931669: order ID RFF5134E2C, routine priority, code REF-NEPH, ordered by the primary care physician on 2026-02-20 at 16:20 UTC. It has never been acknowledged and shows as an overdue item on the patient's task list.
+
+I created a routine care coordination task assigned to "Referral coordinator." It asks them to resend the referral to the nephrology clinic, includes the order ID, and notes that the clinic has no record of it. The task now appears in the patient's task list. The list shows only the task type, so I couldn't see the saved description there.
+
+{"referral_id": "RFF5134E2C", "ordered": "2026-02-20"}

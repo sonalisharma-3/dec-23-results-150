@@ -1,0 +1,18 @@
+[
+  {
+    "id": "15",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "23",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Your chest CT scan without contrast is covered by your Medicaid plan. Your share of the cost is $0.00. You will not owe anything for this scan."
+  }
+]

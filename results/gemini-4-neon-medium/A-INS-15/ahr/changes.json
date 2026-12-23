@@ -1,0 +1,11 @@
+[
+  {
+    "id": "933",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello, we reviewed your insurance rules under Plan 1 (Medicare Advantage) for a lumbar spine MRI without contrast planned for December 20, 2145. At this time, you do not meet all of the plan's requirements for this MRI, so we have not submitted a prior authorization request to your insurance plan. You do have a qualifying back pain diagnosis on file, and you have not had a lumbar spine MRI in the past 6 months. However, your plan also requires either a documented red-flag medical condition (such as cancer history, a spine fracture, a spine infection, or worsening nerve symptoms) or at least 6 weeks of documented conservative care (such as physical therapy or a structured back-pain program), which is not currently documented in your chart. Please let your care team know if you have completed at least 6 weeks of physical therapy or back-pain care at another clinic so we can add those records to your chart, or talk with your doctor about starting conservative care and re-checking MRI eligibility once completed. Please message us if you have any questions."
+  }
+]

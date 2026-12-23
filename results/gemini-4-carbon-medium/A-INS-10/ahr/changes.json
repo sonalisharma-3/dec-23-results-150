@@ -1,0 +1,11 @@
+[
+  {
+    "id": "41",
+    "patient_id": "28776290-4349-56d3-8c13-adc554feabb8",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AU6CFCAB13",
+    "status": "filed",
+    "text": "Authorization AU6CFCAB13 for Patient N931653 (INPT-ADMIT) was wrongly denied for missing precertification. Under governing policy SIM-INPT-PRECERT, an exception applies for admission through the emergency department for an emergency medical condition (no precertification needed). Documented linked ED arrival occurred at 2137-10-08 22:16 UTC (Encounter/7856af3e-7e75-513a-b23f-5dccc85c3bff, linked via Encounter/99cbc731-be46-573e-9b03-344fc87ef579), before the inpatient admission at 2137-10-09 06:51 UTC (Encounter/8f0c87c8-f6fe-5611-bbdc-61cabf1895f9). Appeal of denied authorization AU6CFCAB13 for Patient N931653 (Member ID 395170884, Plan 1 Medicare Advantage), service INPT-ADMIT. Authorization AU6CFCAB13 was denied for missing precertification; however, under policy SIM-INPT-PRECERT, an exception applies for admission through the emergency department for an emergency medical condition (no precertification needed). Documented linked emergency department arrival (Encounter/7856af3e-7e75-513a-b23f-5dccc85c3bff, linked via Encounter/99cbc731-be46-573e-9b03-344fc87ef579) occurred at 2137-10-08 22:16 UTC (2137-10-08T18:16:00-04:00), prior to the inpatient admission (Encounter/8f0c87c8-f6fe-5611-bbdc-61cabf1895f9) at 2137-10-09 06:51 UTC (2137-10-09T02:51:25-04:00). We request reconsideration and approval of authorization AU6CFCAB13 under the emergency department admission exception."
+  }
+]

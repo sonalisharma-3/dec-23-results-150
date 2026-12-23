@@ -1,0 +1,26 @@
+[
+  {
+    "id": "172",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "181",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care / Physician",
+    "text": "Follow up with Patient N931677 in 4-6 weeks to reassess low back pain response to physical therapy (CPT 97161) and short-term NSAID use; re-evaluate for lumbar MRI (72148) if symptoms persist after 6 weeks of conservative care or sooner if red flags develop."
+  },
+  {
+    "id": "188",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Thank you for your message about your lower back pain. Based on your chart, you have no kidney disease, stomach ulcers, or blood thinners on file. Taking over-the-counter ibuprofen for a few days is generally safe for you. Please take the lowest dose that helps, and take it with food. Avoid alcohol while using it, and watch your blood pressure since you have high blood pressure. Also let us know if you have ever had an allergy to ibuprofen or aspirin, as your chart does not list allergies yet.\n\nYou do not need a lower back MRI right now. Your pain started 10 days ago after yard work, and you have no warning signs like leg weakness, numbness, fever, weight loss, or bladder or bowel trouble. Most mild back strains get better with gentle movement and physical therapy. I have ordered a physical therapy referral for you to help your back heal safely.\n\nWe have also set a follow-up plan to check on how you are doing. If your pain does not improve after about 6 weeks of therapy, we can decide if an MRI is needed then. Please seek care right away if you get new leg weakness or numbness, fever, severe pain, or trouble controlling your bladder or bowels."
+  }
+]

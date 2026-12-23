@@ -1,0 +1,9 @@
+[
+  {
+    "id": "4239",
+    "patient_id": "837b0984-f3bf-5076-baf5-b727decb4bea",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary - recent renal labs for outside nephrology clinic (patient N931668). Collection times in UTC.\n\nSerum creatinine (three most recent):\n- 2185-01-21 14:37 UTC: 4.3 mg/dL\n- 2185-01-21 23:40 UTC: 4.5 mg/dL\n- 2185-01-22 07:52 UTC: 4.8 mg/dL\n\nSerum potassium (most recent):\n- 2185-01-22 07:52 UTC: 3.9 mEq/L\n\nCreatinine trend: rising (latest 4.8 mg/dL is 0.5 mg/dL above the earliest of the three, 4.3 mg/dL)."
+  }
+]

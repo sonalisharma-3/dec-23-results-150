@@ -1,0 +1,9 @@
+[
+  {
+    "id": "25",
+    "patient_id": "9b630cc7-4752-5a1d-a55d-4118e3086234",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: Chest report reconciliation. Accession 53370316: edema uncertain (hedged: may be due to pneumonia and pulmonary edema); IV furosemide 20 mg in preceding 24h; last creatinine 0.6 mg/dL (2111-01-01 00:21 UTC); NTproBNP 5657. Accession 55911123: edema uncertain (hedged: interval progression may be due to pulmonary edema); IV furosemide 20 mg in preceding 24h; last creatinine 0.6 mg/dL (2111-01-02 01:55 UTC, new draw); NTproBNP 5657. Dose change 0 mg."
+  }
+]

@@ -1,0 +1,86 @@
+{
+ "task": "C-MED-07",
+ "arm": "ahr",
+ "model": "gemini-4-neon-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T20:02:39.818839+00:00",
+ "ended_at": "2026-12-23T20:05:24.858263+00:00",
+ "wall_seconds": 165.039,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 156.500062,
+ "num_turns": 1,
+ "model_calls": 11,
+ "steps": 43,
+ "tool_calls": 31,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 135309,
+  "output_tokens": 12488,
+  "thinking_tokens": 8977,
+  "cache_read_tokens": 577084,
+  "total_tokens": 147797
+ },
+ "max_context_tokens": 131198,
+ "cache_hit_ratio": 0.8101,
+ "api_cost_usd": 0.67981,
+ "api_cost_breakdown": {
+  "input": 0.405927,
+  "output_incl_thinking": 0.18732,
+  "cache_read": 0.086563,
+  "total": 0.67981,
+  "thinking_share": 0.134655,
+  "uncached_equivalent": 2.324499,
+  "prices_per_mtok": {
+   "input": 3.0,
+   "output": 15.0,
+   "cache_read": 0.15
+  }
+ },
+ "tokens_per_second": 79.8,
+ "first_tool_seconds": 5.747,
+ "tools_by_name": {
+  "read_file": 16,
+  "call_mcp_tool": 14,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.encounter_list": 1,
+  "ahr.meds_administrations": 2,
+  "ahr.medication_ledger": 2,
+  "ahr.labs_query": 2,
+  "ahr.records_inspect": 1,
+  "ahr.record_query": 5
+ },
+ "browser_actions": 0,
+ "ahr_tool_calls": 14,
+ "hook_denials": 1,
+ "denied_tools": [
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 0,
+ "server_requests": 21,
+ "server_tool_calls": 14,
+ "server_tool_errors": 1,
+ "server_browser_writes": 0,
+ "chart_actions_logged": 5,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 3,
+ "checkpoints_total": 6,
+ "failed_checks": [
+  "answer.drugs.complete",
+  "answer.drugs.item_1",
+  "answer.first"
+ ],
+ "harness": "Antigravity CLI"
+}

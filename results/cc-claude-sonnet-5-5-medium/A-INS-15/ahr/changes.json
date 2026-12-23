@@ -1,0 +1,11 @@
+[
+  {
+    "id": "927",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Your doctor asked about a lumbar spine MRI without contrast. We checked it against your plan's rules. We did not send the approval request. Your chart does not show a serious warning sign or at least 6 weeks of physical therapy or back-pain care. Please talk with your care team about next steps."
+  }
+]

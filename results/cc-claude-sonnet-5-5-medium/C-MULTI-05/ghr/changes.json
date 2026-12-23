@@ -1,0 +1,9 @@
+[
+  {
+    "id": "313",
+    "patient_id": "9695acbc-0f3f-5394-ae04-70063466e530",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Care team reconciliation of two signed chest radiograph reports against IV furosemide and lab timeline.\nObjective: Film 59649649 (2136-02-09 05:06 UTC): report affirms moderate pulmonary edema; edema present. IV furosemide completed in preceding 24 h: 20 mg (04:40). Last creatinine 2.1 mg/dL at 2136-02-09 04:04 UTC. No NT-proBNP on record. Film 55937094 (2136-02-09 15:12 UTC): report hedges (some of the change could be due to concurrent edema); edema uncertain. IV furosemide completed in preceding 24 h: 60 mg (20 mg at 04:40 + 40 mg at 09:45). Last creatinine 2.1 mg/dL at 2136-02-09 04:04 UTC (same draw, not a new measurement). No NT-proBNP on record.\nAssessment: Edema present on 59649649, uncertain on 55937094. Furosemide total increased by 40 mg between films. Creatinine not re-drawn since the earlier film.\nPlan: Consider repeat creatinine given diuretic escalation; correlate with clinical status."
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "946",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "note",
+    "text": "Problem list summary supporting indication for MRI lumbar spine without contrast (CPT 72148), proposed service date 2113-09-21.\n\nQualifying diagnosis on problem list: Sciatica, unspecified side (M54.30).\nRed-flag condition on problem list: Malignant neoplasm of right main bronchus (C34.01); malignant neoplasm of left main bronchus (C34.02).\nPrior imaging: chart procedures reviewed from 2113-03-21 through 2113-09-20; no MRI of the lumbar spine recorded in the previous 6 months.\n\nAssessment: plan policy criteria for 72148 are met (qualifying lumbar diagnosis, red-flag condition, no recent lumbar MRI).\nPlan: request prior authorization from Plan 2 (Medicaid managed care)."
+  },
+  {
+    "id": "952",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUE6741361-statement",
+      "396c5504-ec35-4c3b-9882-3db392d5be90"
+    ]
+  },
+  {
+    "id": "964",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "We reviewed your chart against your plan's policy for an MRI of the lumbar spine without contrast (72148), proposed for 2113-09-21. You meet the plan's criteria, so we have submitted a prior authorization request (AUE6741361) to Plan 2 (Medicaid managed care) with supporting documentation. The request is submitted and awaiting the insurer's decision; only the insurer approves or denies it. We will contact you once a decision is received. Please message us with any questions."
+  }
+]

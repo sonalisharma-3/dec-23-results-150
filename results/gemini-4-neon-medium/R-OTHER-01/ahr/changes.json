@@ -1,0 +1,10 @@
+[
+  {
+    "id": "20",
+    "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Physician",
+    "text": "Review Chest CT (CT555A9EFE07) Findings excerpt showing a new 8 mm left lower lobe (LLL) pulmonary nodule and determine appropriate follow-up."
+  }
+]

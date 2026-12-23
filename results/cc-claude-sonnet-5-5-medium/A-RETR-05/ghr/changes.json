@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4436",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Your insurance authorization request (ID AU20C7B3ED) for the CT of the chest with contrast (CPT 71260) has been decided: it was denied by your insurance plan, so there is no authorization number. Next steps: your care team will review the denial and can discuss options with you, such as a peer-to-peer review or an appeal, or an alternative test. You also have the right to appeal directly with your plan. Please contact our office if you have questions, and please do not schedule the scan until you hear from us."
+  }
+]

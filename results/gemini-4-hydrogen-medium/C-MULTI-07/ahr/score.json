@@ -1,0 +1,33 @@
+{
+ "task": "C-MULTI-07",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-C-MULTI-07-d267f789",
+ "checkpoints": {
+  "schema": true,
+  "answer.films.complete": true,
+  "answer.films.item_1": true,
+  "answer.films.item_2": true,
+  "answer.later_explicit_improvement": true,
+  "actions.exact": true,
+  "action.note": true,
+  "evidence.note": true,
+  "evidence.note.edema_per_film": true,
+  "export.valid": true
+ },
+ "passed": 10,
+ "total": 10,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "a8b4a632390a7aa6e08a307d085fb0f8541a92eabc1a9f03358a30c039561ded"
+}

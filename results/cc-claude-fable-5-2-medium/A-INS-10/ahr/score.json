@@ -1,0 +1,32 @@
+{
+ "task": "A-INS-10",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-A-INS-10-37104bec",
+ "checkpoints": {
+  "schema": true,
+  "answer.ed_arrival": true,
+  "answer.admitted": false,
+  "answer.exception_applies": true,
+  "answer.appealed": true,
+  "actions.exact": true,
+  "action.appeal": true,
+  "evidence.appeal": true,
+  "export.valid": true
+ },
+ "passed": 8,
+ "total": 9,
+ "checkpoint_score": 0.8888888888888888,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "5d6fda6fbd77e47bd6ac627882eebd685405f5a52da46cba557b4671d4cc6f02"
+}

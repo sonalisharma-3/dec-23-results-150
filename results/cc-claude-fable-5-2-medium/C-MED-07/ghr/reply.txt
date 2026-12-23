@@ -1,0 +1,1 @@
+{"drugs":[{"name":"vancomycin","first_in_window":"2156-04-13 10:26"}],"first":"vancomycin"}

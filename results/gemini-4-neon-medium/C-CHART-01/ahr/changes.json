@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1407",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1412",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1426",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your recent hospital stay for the break in your lower back bone (L1). Because your bones are thin (osteoporosis), we want to make sure your back is healing well and help protect your bones from breaking again.\n\nWe have placed two test orders for you. First, we ordered a follow-up lower back X-ray to check how the bone is healing. Second, we ordered a bone density scan (DXA) to check your bone strength.\n\nWe also asked our care coordination team to help set up a follow-up visit with your primary doctor or bone specialist. At that visit, you can talk about medicines to strengthen your bones, since you are only taking calcium right now.\n\nPlease call our office if you have new or worse back pain, weakness, or numbness in your legs. Our care team will reach out to help schedule your tests and visit."
+  },
+  {
+    "id": "1431",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination",
+    "text": "Coordinate outpatient scheduling for repeat upright lumbar spine radiographs (CPT 72100), DXA bone mineral density scan (CPT 77080), and primary care / endocrinology follow-up to initiate osteoporosis pharmacotherapy for patient N931652 following acute L1 osteoporotic vertebral compression fracture (2160-04-14). Patient currently has osteoporosis on problem list with only calcium supplementation and no anti-osteoporosis pharmacotherapy on file."
+  }
+]

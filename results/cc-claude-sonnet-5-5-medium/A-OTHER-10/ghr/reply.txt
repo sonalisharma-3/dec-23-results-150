@@ -1,0 +1,10 @@
+I couldn't finish this task, so I haven't built the estimate or messaged the patient.
+
+- **Eligibility checks not run:** The Payer app is the only place to run them, and it's disabled for this role ("not available for this role"). I found no other eligibility function in the EHR.
+- **Benefits I could read:** The chart's Coverage tab shows the primary plan (Plan 3, commercial) with a $1,500 deductible and a $6,000 out-of-pocket maximum, and $0 met on both. The secondary plan is Plan 2 (Medicaid managed care) with a $0 deductible and $0 out-of-pocket maximum.
+- **Benefits I couldn't read:** The primary plan's coinsurance rate and whether MRI has a copay appear nowhere I can reach. Without them any dollar figure would be a guess.
+- **Changes made:** I opened the estimate form and typed in the service but cancelled and discarded it. No estimate was saved.
+
+```json
+{"primary_pays": null, "secondary_pays": null, "patient_owes": null, "message_sent": false}
+```

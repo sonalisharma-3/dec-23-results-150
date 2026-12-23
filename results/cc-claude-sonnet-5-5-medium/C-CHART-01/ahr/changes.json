@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1403",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1408",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1418",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello. Your back X-ray showed a small break in a bone in your lower back. This can happen when bones are weak. We have ordered a back X-ray and a bone density scan. Our team will also help set up a visit with your primary care doctor or a bone specialist to talk about medicine to make your bones stronger. Please call us if your back pain gets worse."
+  },
+  {
+    "id": "1423",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / Endocrinology care coordinator",
+    "text": "Care coordination: primary care / endocrinology follow-up to initiate osteoporosis pharmacotherapy after L1 osteoporotic compression fracture (2160-04-14); no anti-osteoporosis drug on file. DXA (77080) and lumbar spine XR (72100) ordered."
+  }
+]

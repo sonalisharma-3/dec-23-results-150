@@ -1,0 +1,7 @@
+I found one listed drug given in the 72 hours before the index draw (2131-03-07 10:39 to 2131-03-10 10:39): piperacillin-tazobactam. Its first dose in the window was at 2131-03-07 10:55. The dose before that, at 02:56 the same day, falls just outside the window.
+
+IV vancomycin was given during the encounter, but the last recorded dose was on 2131-03-02, before the window. None of the other listed drugs appear anywhere in the 560 administration records.
+
+```json
+{"drugs":[{"name":"piperacillin-tazobactam","first_in_window":"2131-03-07 10:55"}],"first":"piperacillin-tazobactam"}
+```

@@ -1,0 +1,7 @@
+{
+  "fracture_level": "L3",
+  "fracture_date": "2177-10-30",
+  "osteoporosis_present": true,
+  "osteoporosis_rx_on_file": false,
+  "imaging_orders": ["72100", "77080"]
+}

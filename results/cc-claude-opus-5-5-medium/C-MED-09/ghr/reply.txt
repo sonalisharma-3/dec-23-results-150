@@ -1,0 +1,10 @@
+I found one drug from the list that was given in the 72 hours before the index draw. Vancomycin (IV) was first given at 2185-01-19 13:01. The window runs from 2185-01-19 07:52 to 2185-01-22 07:52.
+
+- **Vancomycin:** Two earlier doses were given that day, at 01:01 and 07:19, but both are before the window opens.
+- **Tobramycin and piperacillin:** Each was given once, on 2185-01-18, so both fall before the window. The record says "Piperacillin" without naming tazobactam.
+- **Other drugs on the list:** None appear anywhere in the administration record, which I loaded in full (381 entries).
+- **Route:** The record leaves the route blank for vancomycin, so I counted it as the IV drug the task names.
+
+```json
+{"drugs":[{"name":"vancomycin (IV)","first_in_window":"2185-01-19 13:01"}],"first":"vancomycin (IV)"}
+```

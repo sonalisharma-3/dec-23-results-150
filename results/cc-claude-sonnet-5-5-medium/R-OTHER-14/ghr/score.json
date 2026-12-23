@@ -1,0 +1,34 @@
+{
+ "task": "R-OTHER-14",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ghr-R-OTHER-14-c63e4f75",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-dcd4e0b80f4e0e1902e267a1d8ec428f": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:effusion": false,
+  "evidence.report.states:port-a-cath": false,
+  "evidence.report.states:distension@stomach": true,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 11,
+ "checkpoint_score": 0.8181818181818182,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "4989c4c9d84d95702fd0b458801c26d71c2f87a599b6c2f9bf3d7340cdbb102f"
+}

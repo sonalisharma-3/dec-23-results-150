@@ -1,0 +1,3 @@
+The care task was created. Here is the result:
+
+{"size_mm": 4, "location": "left mid lung", "change": "unspecified"}

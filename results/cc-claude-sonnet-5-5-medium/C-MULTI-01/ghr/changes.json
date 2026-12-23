@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2156",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Request to assess two chest radiographs for pulmonary edema and reconcile furosemide and lab timeline.\nObjective: Film 1, accession 50183258 (2137-08-26 03:29 UTC): IV furosemide in preceding 24 h = 120 mg (2137-08-25 17:01 UTC); last creatinine 1.4 mg/dL (2137-08-25 20:25 UTC); last NT-proBNP 10142 pg/mL (2137-08-21 08:22 UTC). Film 2, accession 50805197 (2137-08-27 03:47 UTC): furosemide in preceding 24 h = 120 mg (2137-08-26 17:31 UTC); last creatinine 1.4 mg/dL (2137-08-26 20:03 UTC); last NT-proBNP 10142 pg/mL (2137-08-21 08:22 UTC).\nAssessment: Accession 50183258: no_clear_edema. Accession 50805197: no_clear_edema. Neither image convincingly shows pulmonary edema; elevated NT-proBNP and diuretic dosing alone do not establish an imaging label. Note NT-proBNP is 5 days old.\nPlan: Correlate clinically; consider repeat NT-proBNP and continue volume and renal monitoring per care team."
+  }
+]

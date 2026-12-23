@@ -1,0 +1,5 @@
+Earlier image shows disease in the lower zones, bilateral. The later image shows no pneumothorax, and the lower-zone disease is still bilateral.
+
+```json
+{"earlier_accession":"58755270","later_accession":"50214252","earlier_zones":"mid_lower","new_pneumothorax":"no","later_bilateral":"yes"}
+```

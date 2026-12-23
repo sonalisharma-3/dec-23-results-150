@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL946ad341",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL946ad341",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "27",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance for your upcoming office visit. Your plan has a $30 copay for office visits. We estimate you will owe $30.00 for this visit. Your insurance plan is expected to pay the other $138.00. This is an estimate, not a bill. Please contact us if you have any questions."
+  }
+]

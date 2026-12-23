@@ -1,0 +1,26 @@
+[
+  {
+    "id": "160",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "167",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. Your back pain sounds mild and muscle related, and you have none of the warning signs. You do not need an MRI now. Most back pain gets better with movement and physical therapy. I have placed a referral for physical therapy. Please do not take ibuprofen for now. Your history of alcohol use and high blood pressure raises the risk of stomach bleeding and kidney or blood pressure problems, and we have no recent kidney tests. Acetaminophen (Tylenol) at label doses, and heat, are safer choices. Please limit alcohol. Call us or go to the ER right away if you get leg weakness or numbness, fever, trouble with urine or bowels, or the pain gets worse."
+  },
+  {
+    "id": "172",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician",
+    "text": "Follow-up: confirm patient starts physical therapy (97161) for low back pain; reassess in 2-4 weeks; revisit MRI if red flags or no improvement after 6 weeks of conservative therapy."
+  }
+]

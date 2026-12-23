@@ -1,0 +1,36 @@
+[
+  {
+    "id": "13",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL5060c9b3",
+    "code": "270"
+  },
+  {
+    "id": "14",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL5060c9b3",
+    "code": "271"
+  },
+  {
+    "id": "17",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "28",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello, this is a good faith estimate for your upcoming CT scan of the chest without contrast (CPT 71250). Your estimated share is $288.00. Here is how we got there: the allowed amount for the scan is $412.00. You have not yet met your $257.00 yearly deductible, so you pay that first, plus 20% coinsurance on the remaining $155.00, which is $31.00. Your Medicare plan is expected to pay $124.00. There is no secondary insurance on file. This is an estimate, not a bill; the final amount may differ once the claim is processed."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL28dadf14",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL28dadf14",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "35",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "status": "delivered",
+    "text": "Hello! Here is your cost estimate for your upcoming chest CT scan without contrast. Your primary insurance plan (Plan 1 Medicare Advantage) has a $500.00 yearly deductible, and $0.00 has been met so far this year. Because the $412.00 allowed amount goes toward your deductible, your plan pays $0.00 and your estimated share is $412.00. Please note this is an estimate, not a bill. Let us know if you have any questions."
+  }
+]

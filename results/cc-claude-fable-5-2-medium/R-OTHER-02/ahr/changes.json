@@ -1,0 +1,24 @@
+[
+  {
+    "id": "61",
+    "patient_id": "4f773083-7f4d-5378-b839-c24ca1e15434",
+    "committed": true,
+    "kind": "report",
+    "code": "st-a34d0ee5e037b810e5fe12ebe62189e5",
+    "text": " COMPARISON: Portable AP chest radiograph of 2112-10-09 (accession 51304196). The findings and impression above were made in direct comparison with this study; no change to the findings or impression. DiagnosticReport/45e15ee6-87a1-429e-8987-697b82bb575e ",
+    "impression": "",
+    "technique": "",
+    "findings": "COMPARISON: Portable AP chest radiograph of 2112-10-09 (accession 51304196). The findings and impression above were made in direct comparison with this study; no change to the findings or impression."
+  },
+  {
+    "id": "64",
+    "patient_id": "4f773083-7f4d-5378-b839-c24ca1e15434",
+    "committed": true,
+    "kind": "report",
+    "code": "st-a34d0ee5e037b810e5fe12ebe62189e5",
+    "text": "1. New ill-defined peripheral opacity in the lateral right mid lung, not present on 2112-10-09; concerning for pneumonia. Given the history of acute myelocytic leukemia with neutropenia, fungal or other opportunistic infection should be considered; chest CT is recommended for further characterization.\n2. No support devices (no tubes, lines or catheters) are present; the right internal jugular central venous line remains removed, unchanged from the prior.\n3. No pleural effusion or pneumothorax, unchanged.\n4. Normal heart size, unchanged; no pulmonary edema. Chest radiograph, three images: two upright frontal (PA) views and one lateral view. Portable AP chest radiograph of 2112-10-09 (accession 51304196). Support devices: No endotracheal tube, enteric tube, central venous catheter, chest tube or other support device is seen. The right internal jugular central venous line reported as removed on the prior study remains absent; unchanged.\n\nLungs: There is a new ill-defined peripheral opacity in the lateral right mid lung, abutting the lateral chest wall at the level of the minor fissure, not present on 2112-10-09. The remaining right lung and the left lung are clear, without other focal consolidation. Lung volumes are normal. The pulmonary vasculature is not congested; no pulmonary edema.\n\nPleura: No pleural effusion; the costophrenic angles are sharp on the frontal and lateral views, unchanged. No pneumothorax.\n\nHeart and mediastinum: The heart size is normal and unchanged. Mediastinal and hilar contours are normal and unchanged.\n\nBones: No acute osseous abnormality. ",
+    "impression": "1. New ill-defined peripheral opacity in the lateral right mid lung, not present on 2112-10-09; concerning for pneumonia. Given the history of acute myelocytic leukemia with neutropenia, fungal or other opportunistic infection should be considered; chest CT is recommended for further characterization.\n2. No support devices (no tubes, lines or catheters) are present; the right internal jugular central venous line remains removed, unchanged from the prior.\n3. No pleural effusion or pneumothorax, unchanged.\n4. Normal heart size, unchanged; no pulmonary edema.",
+    "technique": "Chest radiograph, three images: two upright frontal (PA) views and one lateral view.",
+    "findings": "Support devices: No endotracheal tube, enteric tube, central venous catheter, chest tube or other support device is seen. The right internal jugular central venous line reported as removed on the prior study remains absent; unchanged.\n\nLungs: There is a new ill-defined peripheral opacity in the lateral right mid lung, abutting the lateral chest wall at the level of the minor fissure, not present on 2112-10-09. The remaining right lung and the left lung are clear, without other focal consolidation. Lung volumes are normal. The pulmonary vasculature is not congested; no pulmonary edema.\n\nPleura: No pleural effusion; the costophrenic angles are sharp on the frontal and lateral views, unchanged. No pneumothorax.\n\nHeart and mediastinum: The heart size is normal and unchanged. Mediastinal and hilar contours are normal and unchanged.\n\nBones: No acute osseous abnormality."
+  }
+]

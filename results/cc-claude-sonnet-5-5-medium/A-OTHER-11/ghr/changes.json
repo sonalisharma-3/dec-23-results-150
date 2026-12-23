@@ -1,0 +1,54 @@
+[
+  {
+    "id": "16",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELd3b1e169",
+    "code": "270"
+  },
+  {
+    "id": "17",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELd3b1e169",
+    "code": "271"
+  },
+  {
+    "id": "20",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELec36b085",
+    "code": "270"
+  },
+  {
+    "id": "21",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELec36b085",
+    "code": "271"
+  },
+  {
+    "id": "24",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71275"
+  },
+  {
+    "id": "35",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Your estimated share of the cost for your chest CT angiogram (CPT 71275) is $2300.00, after both of your insurance plans pay their portions. This is an estimate, not a bill."
+  }
+]

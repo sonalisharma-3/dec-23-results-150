@@ -1,0 +1,1 @@
+{"ed_arrival": "2137-10-08 22:16", "admitted": "2137-10-09 06:51", "exception_applies": true, "appealed": true}

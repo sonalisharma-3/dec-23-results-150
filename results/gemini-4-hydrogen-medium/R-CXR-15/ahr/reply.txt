@@ -1,0 +1,1 @@
+{"earlier_accession": "54798105", "later_accession": "54681791", "earlier_IJ": "right", "later_lower_lung": "left", "later_ETT": "above_carina"}

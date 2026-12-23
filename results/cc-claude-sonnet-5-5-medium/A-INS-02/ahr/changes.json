@@ -1,0 +1,26 @@
+[
+  {
+    "id": "37",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUFED5BD59-statement",
+      "lab-9402",
+      "lab-9261",
+      "lab-9262",
+      "lab-9263"
+    ]
+  },
+  {
+    "id": "46",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Your request for epoetin alfa (J0885) met the plan's rules. Status: Request submitted. The plan approved it. Your approval number is A44000000D59."
+  }
+]

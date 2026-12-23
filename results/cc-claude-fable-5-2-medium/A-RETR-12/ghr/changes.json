@@ -1,0 +1,10 @@
+[
+  {
+    "id": "3417",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Referral coordinator",
+    "text": "Resend Hematology / Oncology referral to the hematology clinic. Referral order ID RFBEE51DDF (REF-HEME, routine, active, ordered 2026-02-17 by Primary care physician). Hematology clinic reports no record of the referral and cannot schedule the appointment."
+  }
+]

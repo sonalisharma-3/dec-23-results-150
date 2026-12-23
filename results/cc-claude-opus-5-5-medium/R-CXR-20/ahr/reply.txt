@@ -1,0 +1,12 @@
+I compared both chest X-rays in PACS (pixel review only):
+
+```json
+{"earlier_accession":"55549081","later_accession":"51345654","earlier_tube":"stomach","earlier_effusion":"bilateral","later_heart":"enlarged"}
+```
+
+- **Order:** Accession 55549081 was taken 2137-03-05 20:24 and is the earlier study; 51345654 was taken 2137-03-09 01:56. These dates are shifted for de-identification.
+- **Earlier feeding tube:** The tube runs down the esophagus, crosses below the diaphragm and loops with its tip in the stomach.
+- **Earlier pleural fluid:** Both lung bases are hazy, which I read as fluid on both sides. This is the least certain call: the film was taken semi-upright and is fairly washed out.
+- **Later heart size:** The heart looks enlarged. This film is portable and supine, which can make the heart look bigger. I judged this by eye and did not calculate a heart-to-chest ratio.
+
+Neither study has a radiology report, so there was nothing to check these reads against. I created no orders and sent no messages.

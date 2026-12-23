@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1397",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1402",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1407",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination",
+    "text": "Care coordination: L1 osteoporotic (fragility) compression fracture 2160-04-14 with age-related osteoporosis; no osteoporosis pharmacotherapy on file (calcium only). Arrange primary care/endocrinology follow-up to initiate osteoporosis pharmacotherapy; schedule ordered lumbar spine radiographs (CPT 72100) at 6-12 weeks and DXA (CPT 77080)."
+  },
+  {
+    "id": "1417",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello. We are following up on the small break in a bone of your lower back (the L1 bone) from your fall in April. We have ordered two tests for you: an X-ray of your lower back to check how the bone is healing, and a bone density scan (DXA) to check how strong your bones are. Our care team will call you to set up these tests. They will also set up a visit with your primary care doctor or a bone specialist to talk about medicine that can make your bones stronger and lower the chance of another break. Please keep taking your calcium. If you have new or worse back pain, numbness, weakness in your legs, or trouble with your bladder or bowels, please call us or get care right away."
+  }
+]

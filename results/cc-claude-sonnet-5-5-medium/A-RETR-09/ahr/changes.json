@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4240",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance approval request for the CT scan of your chest without contrast. Your insurance plan has not made a decision yet. The request is still pending, and there is no authorization number yet. Our team will follow up with your insurance plan and contact you as soon as we have an answer. Please do not schedule or have the scan until it is approved. If you have questions, reply to this message."
+  }
+]

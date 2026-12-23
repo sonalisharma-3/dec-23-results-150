@@ -1,0 +1,9 @@
+[
+  {
+    "id": "407",
+    "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note, chest radiograph review. Study 56187971 (2146-11-08 22:40 UTC): edema assessment no_clear_edema; lungs clear, pacemaker in place. No completed IV furosemide in the preceding 24 h; last creatinine 1.4 mg/dL (2146-10-16 13:55 UTC); no NT-proBNP on file. Study 55291283 (2147-06-04 00:05 UTC): edema assessment uncertain; mild perihilar haze, equivocal, no frank edema. No completed IV furosemide in the preceding 24 h (last doses 2147-04-27 to 04-29); last creatinine 1.3 mg/dL (2147-04-29 08:15 UTC); no NT-proBNP on file. Medication and labs were not used to set the image labels. Suggest clinical correlation and repeat imaging if symptoms persist."
+  }
+]

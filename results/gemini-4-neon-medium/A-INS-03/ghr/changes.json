@@ -1,0 +1,11 @@
+[
+  {
+    "id": "33",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Request not submitted\n\nWe reviewed your eligibility for epoetin alfa (HCPCS J0885) for service date 2169-09-30 under Plan 1 (Medicare Advantage). Because your transferrin saturation (TSAT) on 2169-09-30 was 11.25% (iron 18 ug/dL / TIBC 160 ug/dL), which is below the required 20% threshold, the prior authorization criteria were not met and a request was not submitted. Please contact our office to discuss iron management and next steps."
+  }
+]

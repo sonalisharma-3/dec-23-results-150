@@ -1,0 +1,11 @@
+[
+  {
+    "id": "919",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello. We reviewed your health plan's rules for the MRI of your lower back (lumbar spine MRI without contrast) planned for 12/20/2145. Your record shows back pain, and you have not had a recent lower back MRI. But the plan also needs one of these: a warning sign (such as a history of cancer, a broken bone in the spine, a spine infection, or new or worsening nerve problems), or at least 6 weeks of treatment like physical therapy. We did not find either in your record. Because of this, the MRI does not meet the plan's rules right now, and we did not send an approval request. Please call our office to talk about next steps, such as starting physical therapy. Let us know if we missed any records."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "31",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "We reviewed your chart against your plan's prior authorization policy for epoetin alfa (J0885) for the 2146-04-09 service date.\n\nStatus: Request not submitted\n\nYour plan requires authorization for J0885, and one of the required criteria is not currently met: your transferrin saturation (iron 49 / TIBC 368 = about 13.3%) is below the required 20%. The other criteria (chronic kidney disease diagnosis, hemoglobin 7.2 g/dL, ferritin 208 ng/mL, blood pressure) were met. Your care team will follow up with you about next steps, including addressing your iron levels, and we can re-evaluate afterward."
+  }
+]

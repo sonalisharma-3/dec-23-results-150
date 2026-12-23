@@ -1,0 +1,9 @@
+I took the diagnosis codes from the two 2176 encounters (2176-11-14 and 2176-12-17) and mapped them to V28 categories from memory. No mapping table was available to check against. These mappings are the least certain: D702 to 115, F1021 to 139 and R571 to 213.
+
+I left out two codes because their exact form isn't a valid billing code in 2026, so they likely aren't in the V28 table. The fuller codes would map like this:
+- **I272:** its fuller codes would go to HCC 226.
+- **N183:** its fuller codes would go to HCC 328 or 329.
+
+```json
+{"hccs":[{"hcc":"37","codes":["E1122"]},{"hcc":"38","codes":["E11649"]},{"hcc":"115","codes":["D702"]},{"hcc":"139","codes":["F1021"]},{"hcc":"213","codes":["R571"]},{"hcc":"224","codes":["I5023"]},{"hcc":"238","codes":["I482","I4891"]},{"hcc":"280","codes":["J449"]},{"hcc":"327","codes":["N184"]}]}
+```

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "40",
+    "patient_id": "9b630cc7-4752-5a1d-a55d-4118e3086234",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest radiograph reconciliation with furosemide and lab timeline (report findings only, indication ignored).\n\nFilm 1: accession 53370316, 2111-01-01 04:45 UTC. Edema: uncertain (report: findings 'may be due to a combination of widespread pneumonia and pulmonary edema'). IV furosemide completed in prior 24 h: 20 mg (2111-01-01 03:05). Last creatinine 0.6 mg/dL (2111-01-01 00:21 UTC). Last NT-proBNP 5657 pg/mL (2110-12-31 20:00 UTC).\n\nFilm 2: accession 55911123, 2111-01-02 05:29 UTC. Edema: uncertain (report: interval progression 'may be due to deposition of pulmonary edema'). IV furosemide completed in prior 24 h: 20 mg (2111-01-01 22:30). Last creatinine 0.6 mg/dL (2111-01-02 01:55 UTC). Last NT-proBNP 5657 pg/mL (2110-12-31 20:00 UTC; no newer draw).\n\nHandoff: 24-hour IV furosemide change 0 mg (20 -> 20). Creatinine for film 2 is from a newer draw (2111-01-02 01:55 vs 2111-01-01 00:21), even though the value is the same at 0.6 mg/dL."
+  }
+]

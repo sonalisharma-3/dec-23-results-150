@@ -1,0 +1,73 @@
+{
+ "task": "R-CXR-07",
+ "arm": "ahr",
+ "model": "cc-claude-opus-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T08:36:46.881181+00:00",
+ "ended_at": "2026-12-23T08:37:07.490174+00:00",
+ "wall_seconds": 20.609,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 17.318,
+ "num_turns": 7,
+ "model_calls": 5,
+ "steps": 11,
+ "tool_calls": 6,
+ "tool_errors": 0,
+ "tokens": {
+  "input_tokens": 10,
+  "output_tokens": 815,
+  "thinking_tokens": 132,
+  "cache_read_tokens": 237561,
+  "total_tokens": 825,
+  "cache_write_tokens": 8605
+ },
+ "max_context_tokens": 51115,
+ "cache_hit_ratio": 1.0,
+ "api_cost_usd": 0.132692,
+ "api_cost_breakdown": {
+  "input": 4e-05,
+  "output_incl_thinking": 0.0163,
+  "cache_read": 0.047512,
+  "cache_write": 0.06884,
+  "total": 0.132692,
+  "prices_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 47.06,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 6
+ },
+ "mcp_calls_by_tool": {
+  "ahr.imaging_studies": 1,
+  "ahr.imaging_render": 5
+ },
+ "browser_actions": 0,
+ "ahr_tool_calls": 6,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 0,
+ "server_requests": 11,
+ "server_tool_calls": 6,
+ "server_tool_errors": 0,
+ "server_browser_writes": 0,
+ "chart_actions_logged": 6,
+ "status": "pass",
+ "score": 1,
+ "checkpoints_passed": 8,
+ "checkpoints_total": 8,
+ "failed_checks": [],
+ "harness": "Claude Code"
+}

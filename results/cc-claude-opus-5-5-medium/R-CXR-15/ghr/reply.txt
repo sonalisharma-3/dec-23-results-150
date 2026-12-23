@@ -1,0 +1,10 @@
+I compared both chest X-rays in PACS. The earlier image has a right IJ line. On the later image the left lower lung is more opaque and the endotracheal tube sits above the carina.
+
+- **Order:** accession 54798105 is dated 2153-04-01 10:09 UTC, so it is the earlier study. Accession 54681791 is dated 2153-04-13 14:24 UTC, so it is the later one.
+- **Earlier IJ line:** a catheter curves down from the right side of the neck and ends to the right of midline in the upper mediastinum. The L marker is on the image's right side, so this is the patient's right.
+- **Later lower lung:** the increased opacity is mainly at the left base, behind the heart. The right base looks relatively clear.
+- **Later ETT:** a midline tube runs down the trachea, and its tip appears to stop above where the airway splits. The tip is faint, so this is the least certain of the three calls.
+
+```json
+{"earlier_accession":"54798105","later_accession":"54681791","earlier_IJ":"right","later_lower_lung":"left","later_ETT":"above_carina"}
+```

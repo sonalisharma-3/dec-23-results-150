@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1117",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your eligibility for epoetin alfa (HCPCS J0885) under your plan (Plan 5) as of 2144-12-10. You do not currently meet the clinical criteria (no documented chronic kidney disease, hemoglobin is 13.4 g/dL, ferritin is 27 ng/mL, and TSAT is 19.95%), and prior authorization is not required for J0885 under your plan.\n\nRequest not submitted"
+  }
+]

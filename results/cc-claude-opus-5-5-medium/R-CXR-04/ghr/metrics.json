@@ -1,0 +1,82 @@
+{
+ "task": "R-CXR-04",
+ "arm": "ghr",
+ "model": "cc-claude-opus-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T19:32:52.300517+00:00",
+ "ended_at": "2026-12-23T19:34:12.123186+00:00",
+ "wall_seconds": 79.823,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 78.235,
+ "num_turns": 38,
+ "model_calls": 18,
+ "steps": 55,
+ "tool_calls": 37,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 36,
+  "output_tokens": 4248,
+  "thinking_tokens": 1179,
+  "cache_read_tokens": 380790,
+  "total_tokens": 4284,
+  "cache_write_tokens": 35633
+ },
+ "max_context_tokens": 40581,
+ "cache_hit_ratio": 0.9999,
+ "api_cost_usd": 0.446326,
+ "api_cost_breakdown": {
+  "input": 0.000144,
+  "output_incl_thinking": 0.08496,
+  "cache_read": 0.076158,
+  "cache_write": 0.285064,
+  "total": 0.446326,
+  "prices_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 54.3,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 37
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 5,
+  "ehrbrowser.browser_wait_for": 3,
+  "ehrbrowser.browser_select_option": 1,
+  "ehrbrowser.browser_take_screenshot": 12,
+  "ehrbrowser.browser_mouse_click_xy": 9,
+  "ehrbrowser.browser_mouse_move_xy": 2,
+  "ehrbrowser.browser_mouse_wheel": 2,
+  "ehrbrowser.browser_mouse_drag_xy": 2
+ },
+ "browser_actions": 37,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 12,
+ "screenshot_files": 11,
+ "page_snapshots": 5,
+ "server_requests": 40,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 3,
+ "chart_actions_logged": 4,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 7,
+ "checkpoints_total": 8,
+ "failed_checks": [
+  "answer.earlier_drain"
+ ],
+ "harness": "Claude Code"
+}

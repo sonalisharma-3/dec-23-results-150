@@ -1,0 +1,22 @@
+```json
+{
+  "ckd": {
+    "mrn": "N931699",
+    "acr": 9.1,
+    "acr_unit": "mg/g",
+    "acr_date": "2111-07-25T08:00:00-04:00",
+    "creatinine": 0.8,
+    "creatinine_unit": "mg/dL",
+    "creatinine_date": "2111-07-25T08:00:00-04:00",
+    "age": 47,
+    "birth_date": "2064-04-11",
+    "sex": "female",
+    "equation": "CKD-EPI 2021 (race-free)",
+    "egfr": 91.4,
+    "egfr_unit": "mL/min/1.73 m2",
+    "G": "G1",
+    "A": "A1",
+    "note": "G1 and A1 reflect this single measurement pair only; chronicity (>=3 months) is not inferred from one sample."
+  }
+}
+```

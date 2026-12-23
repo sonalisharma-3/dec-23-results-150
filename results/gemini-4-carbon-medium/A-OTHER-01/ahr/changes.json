@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1367",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1372",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "task",
+    "owner": "nurse",
+    "text": "Persistent low back and right leg pain: Follow up with Patient N931686 regarding lumbar spine MRI without contrast (CPT 72148) prior authorization, scheduling, and results review for 8-week persistent low back pain with right leg radiculopathy and history of breast malignancy (Z85.3). Confirm patient avoids NSAIDs."
+  },
+  {
+    "id": "1392",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: 79-year-old female (MRN N931686) sent portal message (2135-02-10) reporting persistent low back pain for the past 8 weeks, now radiating down the posterior right leg with tingling into the right foot (lumbar radiculopathy / sciatica). No relief with 8 weeks of conservative therapy including heat, gentle stretching, and acetaminophen. Denies leg weakness or bowel/bladder dysfunction. Requests OTC ibuprofen and lower back MRI.\n\nObjective / Chart Review: Problem list documents Low back pain (ICD-10 M54.5), Personal history of malignant neoplasm of breast (ICD-10 Z85.3; ICD-9 174.1, status post unilateral simple mastectomy and axillary lymph node excision), Cachexia (R64), Severe protein-calorie malnutrition (E43), prior fall (W18.09XA), Acute kidney failure with tubular necrosis (N17.0) during recent hospitalization (2135-01-15 to 2135-02-07), Acute on chronic combined systolic and diastolic congestive heart failure (I50.43), Hypertensive heart disease with heart failure (I11.0), Persistent atrial fibrillation (I48.1), and Coagulation defect (D68.9). Medication history shows Apixaban 5 mg BID (APIX5), Captopril (CAPT125), Furosemide 20 mg (FURO20), Metoprolol, Insulin, and Acetaminophen. Allergies not documented. Imaging review confirms 0 prior lumbar spine MRI studies within the past 6 months or on record.\n\nAssessment:\n1. Persistent low back pain with right lower extremity radiculopathy (>6 weeks duration; 8 weeks persistent despite conservative therapy).\n2. Red flag present: Personal history of breast malignancy (Z85.3 / 174.1) with cachexia (R64) in a 79-year-old patient on anticoagulation; must rule out spinal/epidural metastasis as well as nerve root compression.\n3. NSAID safety: Ibuprofen / NSAIDs are contraindicated and unsafe due to concomitant Apixaban anticoagulation and coagulation defect (bleeding risk), recent acute kidney failure/ATN (N17.0), chronic congestive heart failure (I50.43), and concomitant ACE inhibitor and loop diuretic therapy.\n4. MRI indication: MRI of the lumbar spine without contrast (CPT 72148) is clinically indicated given red-flag history of malignancy and >6 weeks (8 weeks) of persistent radicular low back pain refractory to conservative management, with no lumbar spine MRI in the previous 6 months.\n\nPlan:\n1. Ordered MR Lumbar spine without contrast (CPT 72148).\n2. Submit prior authorization to Plan 3 (Commercial) with this signed clinical note attached supporting indication.\n3. Advise patient NOT to take ibuprofen or other NSAIDs; continue safe non-NSAID conservative care and seek emergency evaluation immediately for any new weakness, groin numbness, fever, or bowel/bladder symptoms.\n4. Assigned clinic nursing follow-up for PA tracking, MRI scheduling, and results review; reply sent to patient."
+  },
+  {
+    "id": "1414",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUF32C39F7-statement",
+      "541cb69f-722a-4888-aa7b-b42e36af2d7b"
+    ]
+  },
+  {
+    "id": "1420",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Hello, thank you for your message about your back and leg pain. Please do not take ibuprofen or similar pain pills like naproxen. Ibuprofen is not safe for you. You take a blood thinner (apixaban) and have had heart failure and recent kidney trouble. Ibuprofen can cause bad bleeding, kidney harm, or fluid buildup. You can keep using gentle heat and light stretching as comfortable. Because your pain and leg tingling have lasted 8 weeks and you had breast cancer in the past, you need a lower back MRI. I ordered a lower back MRI without dye. I also sent the approval request with your chart records to your insurance plan. Our clinic nurse team is assigned to follow up with you on insurance approval, MRI scheduling, and your results. Go to the emergency room right away if you get new leg weakness, trouble walking, groin numbness, fever, or loss of bladder or bowel control."
+  }
+]

@@ -1,0 +1,3 @@
+```json
+{"conditions": ["HIV infection", "Hepatitis C, chronic"], "report_drafted": true}
+```

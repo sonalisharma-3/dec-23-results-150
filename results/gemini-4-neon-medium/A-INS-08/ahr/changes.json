@@ -1,0 +1,11 @@
+[
+  {
+    "id": "33",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Request not submitted.\n\nWe checked your health plan rules for epoetin alfa (J0885) for 2146-04-09. Your plan needs prior approval for this medicine. We did not send a request today because one lab test did not meet the plan rule. Your iron saturation (TSAT) was 13.3%, and the plan asks for at least 20%. Your other lab tests and health checks met the rules. Please contact your care team to talk about iron treatment and next steps."
+  }
+]

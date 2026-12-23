@@ -1,0 +1,36 @@
+[
+  {
+    "id": "13",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL78cdd1fb",
+    "code": "270"
+  },
+  {
+    "id": "14",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL78cdd1fb",
+    "code": "271"
+  },
+  {
+    "id": "17",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "28",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello, we have prepared a good faith estimate for your upcoming CT scan of the chest without contrast. Your Medicare plan is expected to pay $124.00. Your estimated share is $288.00. This covers your remaining $257.00 yearly deductible plus 20% coinsurance ($31.00) on the rest. This is an estimate, not a bill. Please contact us with any questions."
+  }
+]

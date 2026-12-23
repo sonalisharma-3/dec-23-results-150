@@ -1,0 +1,11 @@
+[
+  {
+    "id": "935",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "We reviewed your request for a lumbar spine MRI without contrast under your plan's criteria. At this time the request does not meet the criteria: your chart does not show a red-flag condition (such as cancer, spinal infection, or a new nerve deficit) or documented conservative treatment for your back pain (such as physical therapy or anti-inflammatory medication), so we have not sent an authorization request to your insurer. If you have had treatment for your back pain, or your symptoms change or worsen, please contact us so we can reassess."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3224",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Your insurance authorization request AUF9CE8020 for the MRI of the brain with and without contrast (CPT 70553) has not been decided yet. Your insurer has asked for more information before it can make a decision, so there is no authorization number at this time. Our team will follow up with the insurer to provide the requested information, and we will message you once a decision is made. Please do not schedule the MRI until it is approved."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "589",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "599",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: 76-year-old man reports (portal message 2130-11-05) 7 weeks of worsening low back pain now radiating down the posterior left thigh. Failed conservative care with acetaminophen and heat. Pain wakes him at night. Denies bladder or bowel incontinence. Requests ibuprofen and lumbar MRI.\nObjective: History: personal history of malignant neoplasm of prostate and of lung (lower lobe); lumbar disc degeneration; CAD s/p PCI on long-term aspirin; atrial fibrillation; thrombocytopenia; iron deficiency anemia; hypertension; age 76.\nAssessment: Subacute low back pain with left lumbar radiculopathy symptoms and red flags (history of cancer - prostate and lung, nocturnal pain, age >70, failure of >6 weeks conservative therapy). Concern for spinal metastasis vs. disc herniation. No cauda equina symptoms reported. Daily NSAIDs not safe: age, CAD/PCI, concurrent aspirin, thrombocytopenia, anemia (GI bleed and CV risk).\nPlan: MRI lumbar spine without contrast (CPT 72148) ordered; prior authorization submitted. Avoid ibuprofen/NSAIDs; continue acetaminophen within max dose and heat. Follow-up visit to review MRI and examine. ED precautions for new weakness, numbness, saddle anesthesia, bladder/bowel changes, fever. Low back pain with left leg radiation - MRI lumbar spine indication"
+  },
+  {
+    "id": "618",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU63693D33-statement",
+      "c2ae57d7-6002-47e0-aeae-7d6475558b44",
+      "c2ae57d7-6002-47e0-aeae-7d6475558b44"
+    ]
+  },
+  {
+    "id": "629",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "636",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Thank you for your message. Because of your heart history (coronary stents), your daily aspirin, your low platelet count and anemia, daily ibuprofen or other NSAIDs (Advil, Motrin, Aleve) are not safe for you - they raise your risk of stomach bleeding, kidney problems and heart problems. Please do not start ibuprofen. You may continue acetaminophen (Tylenol) up to 3,000 mg per day, along with heat and gentle activity as tolerated.\n\nGiven how long your pain has lasted, the pain going down your leg, pain that wakes you at night, and your history of prostate and lung cancer, an MRI of your lower back is appropriate. I have ordered a lumbar spine MRI and submitted the prior authorization to your insurance; we will contact you to schedule it once approved. I have also booked a follow-up visit with me on 2026-12-30 at 10:00 to examine you and go over the results.\n\nPlease go to the Emergency Department right away if you develop new leg weakness, numbness in the groin/inner thighs, trouble controlling or emptying your bladder or bowels, fever, or unexplained weight loss."
+  }
+]

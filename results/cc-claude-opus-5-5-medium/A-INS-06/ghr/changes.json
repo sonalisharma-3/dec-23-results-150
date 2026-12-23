@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4132",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed whether you qualify under your plan's policy for epoetin alfa (HCPCS J0885), a medicine that helps your body make red blood cells.\n\nStatus: Request not submitted\n\nYour chart meets most of the plan's requirements: chronic kidney disease is documented, your recent hemoglobin was low (7.2 g/dL), your ferritin was adequate (699 ng/mL), and no very high blood pressure readings were recorded in the past 30 days. However, your iron saturation from the 2192-05-13 blood draw was about 11% (iron 17 / TIBC 153), and the plan requires at least 20%. Because of this, you do not meet the plan's criteria right now, so we did not send the authorization request.\n\nYour care team will discuss next steps, which may include treatment to raise your iron levels before this medicine is reconsidered. Please contact us with any questions.\n\nThank you."
+  }
+]

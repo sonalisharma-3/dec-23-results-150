@@ -1,0 +1,9 @@
+I opened both chest radiographs in PACS and looked at the pixels directly. The earlier film is 58807737 (2177-09-04 06:41 UTC) and the later one is 58272405 (2177-12-21 17:25 UTC).
+
+- **Earlier volume:** The earlier film is a portable AP view. The diaphragms sit high and the lungs are poorly inflated, so I called the volume low.
+- **Later opacity:** The later frontal view shows faint streaky opacity at both lung bases. It is subtle at this resolution. I couldn't zoom in because the mouse wheel moved between images instead, so "bilateral" is the less certain of the two later-image calls.
+- **Later effusion:** The costophrenic angles look sharp on the frontal view, and the posterior angles look clear on the lateral view, so I saw no effusion.
+
+```json
+{"earlier_accession":"58807737","later_accession":"58272405","earlier_volume":"low","later_opacity":"bilateral","later_effusion":"no"}
+```

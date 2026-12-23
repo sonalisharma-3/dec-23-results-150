@@ -1,0 +1,13 @@
+I read this ECG as **atrial flutter**, probably with 2:1 conduction. This is my own read of the tracing, and it's a judgement call: I couldn't clearly see flutter waves in the inferior leads.
+
+- **Rate and rhythm:** the rhythm is regular and narrow-complex at 124/min (QRS 90 ms, RR interval 483 ms).
+- **P waves:** I found no clear P waves before the QRS, and the machine measurements give no PR interval.
+- **Waves between beats:** V1, lead I and aVR each show two similar, evenly spaced waves in every beat-to-beat interval. That puts the atrial rate at about 248/min, which is typical for flutter. In aVR these waves point upward, which doesn't fit normal sinus P and T waves.
+
+The main alternative is sinus tachycardia, with the P wave sitting close to the preceding T wave. The machine section gives only measurements and no rhythm statement, so it doesn't settle the question either way.
+
+I didn't enter an interpretation in the chart; the ECG is still marked Unread.
+
+```json
+{"rhythm": "atrial_flutter"}
+```

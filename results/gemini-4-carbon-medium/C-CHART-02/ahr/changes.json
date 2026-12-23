@@ -1,0 +1,40 @@
+[
+  {
+    "id": "633",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "638",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "643",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "663",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Hello, we are following up on your recent T8 back fracture from your fall on 2154-07-30. We placed orders for upper and lower spine X-rays in 6 to 12 weeks to check how your back bone is healing, as well as a DXA bone density scan to check your bone strength. We also assigned our care coordination team to help schedule these scans and arrange a follow-up visit with your primary care doctor to review your bone health results and talk about medicine to protect your bones if needed. Please call us or seek urgent care right away if you have new leg weakness, numbness, tingling, or trouble controlling your bladder or bowels."
+  },
+  {
+    "id": "673",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / Care coordinator",
+    "text": "Care coordination for primary care and bone-health follow-up after T8 fragility vertebral compression fracture (2154-07-30): coordinate follow-up thoracic and lumbar spine radiographs (CPT 72070, 72100), DXA bone density scan (CPT 77080), osteoporosis evaluation, and initiation of pharmacologic therapy if confirmed."
+  }
+]

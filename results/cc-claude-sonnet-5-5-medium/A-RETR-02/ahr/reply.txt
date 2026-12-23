@@ -1,0 +1,1 @@
+{"creatinine": [{"time": "2196-06-21 03:55", "value": 1.3}, {"time": "2196-06-21 10:10", "value": 1.3}, {"time": "2196-06-22 09:37", "value": 1.2}], "potassium": {"time": "2196-06-22 09:37", "value": 3.6}, "trend": "stable"}

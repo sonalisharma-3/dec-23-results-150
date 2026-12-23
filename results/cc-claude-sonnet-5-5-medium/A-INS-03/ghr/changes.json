@@ -1,0 +1,11 @@
+[
+  {
+    "id": "29",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Your request for epoetin alfa (J0885) was reviewed against the plan policy. Your transferrin saturation (iron/TIBC) was below the required 20%, so you do not currently meet all criteria. Request not submitted. Please contact our office to discuss next steps."
+  }
+]

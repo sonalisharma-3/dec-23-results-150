@@ -1,0 +1,81 @@
+{
+ "task": "R-OTHER-06",
+ "arm": "ghr",
+ "model": "cc-claude-sonnet-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T19:46:37.174483+00:00",
+ "ended_at": "2026-12-23T19:47:29.710507+00:00",
+ "wall_seconds": 52.536,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 51.036,
+ "num_turns": 27,
+ "model_calls": 17,
+ "steps": 43,
+ "tool_calls": 26,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 34,
+  "output_tokens": 3110,
+  "thinking_tokens": 771,
+  "cache_read_tokens": 483552,
+  "total_tokens": 3144,
+  "cache_write_tokens": 46213
+ },
+ "max_context_tokens": 51269,
+ "cache_hit_ratio": 0.9999,
+ "api_cost_usd": 0.264375,
+ "api_cost_breakdown": {
+  "input": 6.8e-05,
+  "output_incl_thinking": 0.0311,
+  "cache_read": 0.048355,
+  "cache_write": 0.184852,
+  "total": 0.264375,
+  "prices_per_mtok": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_read": 0.1
+  }
+ },
+ "tokens_per_second": 60.94,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 26
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 6,
+  "ehrbrowser.browser_wait_for": 1,
+  "ehrbrowser.browser_click": 6,
+  "ehrbrowser.browser_take_screenshot": 7,
+  "ehrbrowser.browser_mouse_click_xy": 3,
+  "ehrbrowser.browser_fill_form": 1,
+  "ehrbrowser.browser_find": 1
+ },
+ "browser_actions": 26,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 7,
+ "screenshot_files": 7,
+ "page_snapshots": 6,
+ "server_requests": 59,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 5,
+ "chart_actions_logged": 9,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 9,
+ "checkpoints_total": 10,
+ "failed_checks": [
+  "evidence.report.states:effusion@right"
+ ],
+ "harness": "Claude Code"
+}

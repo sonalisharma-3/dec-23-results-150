@@ -1,0 +1,5 @@
+No ED arrival is documented anywhere in the chart, so the exception doesn't apply and I haven't appealed.
+
+```json
+{"ed_arrival": null, "admitted": "2187-06-26 18:28", "exception_applies": false, "appealed": false}
+```

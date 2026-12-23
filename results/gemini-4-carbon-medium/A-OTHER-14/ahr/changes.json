@@ -1,0 +1,17 @@
+[
+  {
+    "id": "625",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "630",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Nurse",
+    "text": "Worsening low back pain radiating into left thigh: Follow up on urgent lumbar spine MRI (CPT 72148) authorization, scheduling, and results; arrange clinical follow-up and monitor for red-flag neurological symptoms (history of prostate and lung malignancy, nocturnal pain, warfarin therapy)."
+  }
+]

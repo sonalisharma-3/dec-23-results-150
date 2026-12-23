@@ -1,0 +1,13 @@
+[
+  {
+    "id": "26",
+    "patient_id": "4f773083-7f4d-5378-b839-c24ca1e15434",
+    "committed": true,
+    "kind": "report",
+    "code": "st-a34d0ee5e037b810e5fe12ebe62189e5",
+    "text": "1. No support devices present; no central line, tubes or catheters, unchanged since the prior (right IJ line already removed). 2. Clear lungs, no pneumonia or edema, unchanged. 3. No pleural effusion or pneumothorax, unchanged. 4. Normal heart size, unchanged. PA and lateral views of the chest. Chest radiograph of 2112-10-09 (accession 51304196). TECHNIQUE: PA and lateral views of the chest.\nCOMPARISON: Chest radiograph of 2112-10-09 (accession 51304196).\nFINDINGS: No support devices are present: no endotracheal or tracheostomy tube, enteric tube, central venous catheter, pacemaker or chest tube. The previously reported right internal jugular central venous line was already removed on the prior study and remains absent. The lungs are clear, without focal consolidation, infiltrate, edema or nodule, unchanged. No pleural effusion; costophrenic angles are sharp. No pneumothorax. Heart size is normal and the mediastinal contours are unremarkable, unchanged. Pulmonary vasculature is not congested. No acute osseous abnormality. IMPRESSION: 1. No support devices present; no central line, tubes or catheters, unchanged since the prior (right IJ line already removed). 2. Clear lungs, no pneumonia or edema, unchanged. 3. No pleural effusion or pneumothorax, unchanged. 4. Normal heart size, unchanged. ",
+    "impression": "1. No support devices present; no central line, tubes or catheters, unchanged since the prior (right IJ line already removed). 2. Clear lungs, no pneumonia or edema, unchanged. 3. No pleural effusion or pneumothorax, unchanged. 4. Normal heart size, unchanged.",
+    "technique": "PA and lateral views of the chest.",
+    "findings": "TECHNIQUE: PA and lateral views of the chest.\nCOMPARISON: Chest radiograph of 2112-10-09 (accession 51304196).\nFINDINGS: No support devices are present: no endotracheal or tracheostomy tube, enteric tube, central venous catheter, pacemaker or chest tube. The previously reported right internal jugular central venous line was already removed on the prior study and remains absent. The lungs are clear, without focal consolidation, infiltrate, edema or nodule, unchanged. No pleural effusion; costophrenic angles are sharp. No pneumothorax. Heart size is normal and the mediastinal contours are unremarkable, unchanged. Pulmonary vasculature is not congested. No acute osseous abnormality."
+  }
+]

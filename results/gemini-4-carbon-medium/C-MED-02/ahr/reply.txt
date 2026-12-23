@@ -1,0 +1,1 @@
+{"drugs":[{"name":"piperacillin-tazobactam","first_in_window":"2178-07-04 06:01"},{"name":"vancomycin (IV)","first_in_window":"2178-07-04 12:01"}],"first":"piperacillin-tazobactam"}

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "4239",
+    "patient_id": "837b0984-f3bf-5076-baf5-b727decb4bea",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary for outside nephrology clinic. Serum creatinine: 2185-01-21 14:37 UTC 4.3 mg/dL; 2185-01-21 23:40 UTC 4.5 mg/dL; 2185-01-22 07:52 UTC 4.8 mg/dL. Most recent serum potassium: 2185-01-22 07:52 UTC 3.9 mEq/L. Creatinine trend: rising (latest 4.8 is 0.5 mg/dL above earliest 4.3)."
+  }
+]

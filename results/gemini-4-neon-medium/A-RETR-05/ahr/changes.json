@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4441",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello,\n\nWe are writing to follow up on your call about the insurance authorization request for your chest CT scan with contrast (CPT 71260, request AU20C7B3ED).\n\nYour insurance plan (Plan 1, Medicare Advantage) denied this request on February 13, 2026. The plan stated that its rules for medical necessity were not met, so no authorization number was issued.\n\nHere is what happens next. Please contact your ordering doctor's office to discuss your options. Your doctor can ask for a peer-to-peer review to speak directly with the insurance plan about why you need this scan. Your care team can also file a formal appeal (reconsideration) with a letter signed by your doctor, or your doctor can talk with you about other options. Plan 1 allows 65 days from the denial date (until April 19, 2026) to file an appeal.\n\nPlease reply to this message or call Patient Access if you have any questions.\n\nBest regards,\nPatient Access Coordinator"
+  }
+]

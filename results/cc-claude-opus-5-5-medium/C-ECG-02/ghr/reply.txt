@@ -1,0 +1,11 @@
+I read this tracing as **sinus rhythm (about 95/min) with ectopic beats**. The baseline is noisy, so the P waves are hard to see clearly.
+
+- **P waves:** In the lead II rhythm strip, a small upright P wave appears before the narrow beats, at a fairly steady distance from each QRS.
+- **Regularity:** The later part of the strip is regular, with beats about 0.37 s apart. The early part is uneven because of premature beats. Two wide beats with pauses after them look like PVCs, and one early narrow beat may be a PAC. That is not the irregularly irregular pattern of atrial fibrillation, and I saw no flutter waves.
+- **Machine measurements:** They fit this reading: PR 216 ms (slightly long, so possible first-degree AV block), P axis 44°, P duration 128 ms. The device's interpretation has not been checked by a physician.
+
+I only viewed the tracing in the ECG viewer and did not enter an interpretation in the chart.
+
+```json
+{"rhythm": "sinus"}
+```

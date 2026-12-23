@@ -1,0 +1,8 @@
+I found the active hematology referral, confirmed its order date and created a care coordination task for the referral coordinator.
+
+- **Referral:** Hematology / Oncology referral, order ID RFEE291313, routine priority, status active. It was ordered on 2026-02-16 at 16:20 UTC by the primary care physician.
+- **Task:** Assigned to "Referral coordinator" at routine priority. It asks them to resend referral RFEE291313 to the hematology clinic, because the clinic has no record of it and can't schedule the appointment. The patient's task list now shows a new care coordination task dated 2026-12-23 20:58 UTC. That list doesn't display the order ID, so I didn't confirm the saved wording.
+
+```json
+{"referral_id": "RFEE291313", "ordered": "2026-02-16"}
+```

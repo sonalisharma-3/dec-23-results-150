@@ -1,0 +1,36 @@
+[
+  {
+    "id": "23",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL530eb09a",
+    "code": "270"
+  },
+  {
+    "id": "24",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL530eb09a",
+    "code": "271"
+  },
+  {
+    "id": "27",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "48",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Hello, we checked your insurance benefits for your upcoming chest scan. Your Medicaid plan covers the full cost of this service, so the amount you owe is $0.00. Please let us know if you have any questions."
+  }
+]

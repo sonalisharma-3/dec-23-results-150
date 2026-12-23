@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "21",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "status": "delivered",
+    "text": "Hello, we checked your Medicare coverage for your upcoming CT scan of the chest with contrast. Your estimated share of the cost is $313.60. This is made up of your $257.00 yearly deductible, which you have not yet met, plus 20% of the remaining cost ($56.60). Medicare is expected to pay $226.40. This is a good faith estimate, not a bill; the final amount may differ."
+  }
+]

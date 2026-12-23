@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELaabcef9d",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELaabcef9d",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "42",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Hello, here is the good faith cost estimate for your upcoming office visit. Based on your insurance plan, the estimated amount you will owe is $30.00 for your office visit copay. Please message us if you have any questions."
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-eae314a1a969ca890225e1d241879550",
+    "text": "1. Right chest Port-A-Cath with tip projecting in the region of the right atrium, unchanged in position since 2136-12-31.\n2. New small right pleural effusion with right basilar opacity (likely atelectasis), new since 2136-12-31.\n3. Mild cardiomegaly, unchanged. No pneumothorax; left lung clear, unchanged. Frontal (AP upright) and lateral views of the chest. COMPARISON: Chest radiograph dated 2136-12-31.\n\nSupport devices: A right chest wall Port-A-Cath is again present, with its catheter coursing along the right paratracheal/SVC and terminating in the region of the right atrium, unchanged in position since the prior. No other tubes, lines or catheters.\nLungs: Increased hazy opacity at the right lung base, new since the prior, favoring a pleural effusion with/without adjacent atelectasis. Left lung is clear. No pneumothorax.\nPleural spaces: New small right pleural effusion with blunting of the right costophrenic angle. No left effusion.\nHeart/mediastinum: Mild cardiomegaly and mild unfolding of the thoracic aorta, unchanged. Hilar and mediastinal contours otherwise stable. ",
+    "impression": "1. Right chest Port-A-Cath with tip projecting in the region of the right atrium, unchanged in position since 2136-12-31.\n2. New small right pleural effusion with right basilar opacity (likely atelectasis), new since 2136-12-31.\n3. Mild cardiomegaly, unchanged. No pneumothorax; left lung clear, unchanged.",
+    "technique": "Frontal (AP upright) and lateral views of the chest.",
+    "findings": "COMPARISON: Chest radiograph dated 2136-12-31.\n\nSupport devices: A right chest wall Port-A-Cath is again present, with its catheter coursing along the right paratracheal/SVC and terminating in the region of the right atrium, unchanged in position since the prior. No other tubes, lines or catheters.\nLungs: Increased hazy opacity at the right lung base, new since the prior, favoring a pleural effusion with/without adjacent atelectasis. Left lung is clear. No pneumothorax.\nPleural spaces: New small right pleural effusion with blunting of the right costophrenic angle. No left effusion.\nHeart/mediastinum: Mild cardiomegaly and mild unfolding of the thoracic aorta, unchanged. Hilar and mediastinal contours otherwise stable."
+  }
+]

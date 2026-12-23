@@ -1,0 +1,26 @@
+[
+  {
+    "id": "99",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "104",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care clinic",
+    "text": "Follow up in 4-6 weeks on low back pain after PT (CPT 97161) referral. Reassess symptoms and red flags (weakness, numbness, saddle anesthesia, bladder/bowel change, fever, weight loss). Daily NSAIDs advised against (recent AKI, CAD s/p PTCA, HTN, diabetes); acetaminophen/heat recommended. Consider lumbar MRI (72148) only if no improvement after ~6 weeks of conservative care or if red flags develop."
+  },
+  {
+    "id": "111",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Thank you for your message. I am sorry your back has been sore.\n\nPlease do not take ibuprofen every day. Your kidneys were hurt during your recent hospital stay, and you also have heart disease, high blood pressure and diabetes. Ibuprofen and similar pain pills (like naproxen) can harm the kidneys and heart and raise blood pressure. Safer choices are acetaminophen (Tylenol), taken as the label says, plus heat and gentle walking.\n\nYou do not need an MRI right now. You have had the pain for 2 weeks and you have no warning signs. Most back pain like this gets better in a few weeks, and an MRI this early does not change the care plan.\n\nI have ordered physical therapy for you. The office will contact you to set it up. Our clinic will check in with you in about 4 to 6 weeks. If you are not better by then, we will talk about an MRI.\n\nCall us right away or go to the emergency room if you have new leg weakness or numbness, numbness in your groin, trouble passing urine or controlling your bowels, fever, or pain that gets much worse."
+  }
+]

@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-06",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-R-OTHER-06-78457d78",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-63d8b37cc2217b89187712140d2e2c85": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:effusion@right": true,
+  "evidence.report.states:edema": true,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 10,
+ "total": 10,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "8b3243aad30857b194bba13dfd3174c3fdd403fbd342e8bf672e334e49dc90ec"
+}

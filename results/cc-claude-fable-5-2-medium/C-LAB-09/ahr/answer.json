@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "aki": {
+      "mrn": "N931692",
+      "baseline": 1.2,
+      "baseline_time": "2123-02-20 06:13 UTC",
+      "peak": 6.4,
+      "peak_time": "2123-02-24 09:01 UTC",
+      "stage": 3,
+      "onset": "2123-02-21 18:09 UTC",
+      "onset_creatinine": 3.6,
+      "unit": "mg/dL",
+      "encounter_start": "2123-02-20 06:59 UTC",
+      "encounter_end": "2123-03-10 20:30 UTC",
+      "baseline_window": "2123-02-13 06:59 UTC to 2123-02-21 06:59 UTC",
+      "criterion": "creatinine 3.6 mg/dL >= 3.0x baseline 1.2 mg/dL"
+    }
+  }
+}

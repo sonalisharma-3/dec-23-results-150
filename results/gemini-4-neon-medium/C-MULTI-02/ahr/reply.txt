@@ -1,0 +1,22 @@
+```json
+{
+  "films": [
+    {
+      "accession": "59391422",
+      "iv_furosemide_mg_24h": 0,
+      "last_creatinine": 0.6,
+      "last_creatinine_time": "2148-03-11 07:00 UTC",
+      "last_ntprobnp": null,
+      "edema": "no_clear_edema"
+    },
+    {
+      "accession": "55665483",
+      "iv_furosemide_mg_24h": 0,
+      "last_creatinine": 0.5,
+      "last_creatinine_time": "2148-03-13 10:00 UTC",
+      "last_ntprobnp": null,
+      "edema": "present"
+    }
+  ]
+}
+```

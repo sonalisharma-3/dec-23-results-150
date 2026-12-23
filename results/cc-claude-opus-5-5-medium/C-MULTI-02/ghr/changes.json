@@ -1,0 +1,9 @@
+[
+  {
+    "id": "169",
+    "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest radiograph review with medication and lab reconciliation.\n\nFilm 1: Accession 59391422, DX chest 2148-03-11 08:33 UTC (portable, semi-erect AP). Enlarged cardiomediastinal silhouette (AP technique limits assessment), mild perihilar haziness and basilar opacity. Findings are equivocal; edema assessment: UNCERTAIN.\n- IV furosemide in preceding 24 h: 0 mg (no furosemide administrations recorded).\n- Last creatinine before film: 0.6 mg/dL at 2148-03-11 07:00 UTC.\n- Last NT-proBNP before film: none on file (null).\n\nFilm 2: Accession 55665483, DX chest PA/lateral 2148-03-14 08:45 UTC. Compared with 2148-03-11. Lungs clearer, no convincing interstitial or alveolar edema, no large effusion. Edema assessment: NO_CLEAR_EDEMA.\n- IV furosemide in preceding 24 h: 0 mg (no furosemide administrations recorded).\n- Last creatinine before film: 0.5 mg/dL at 2148-03-13 10:00 UTC.\n- Last NT-proBNP before film: none on file (null).\n\nComment: The patient received IV fluids and albumin throughout 03-10 to 03-14, with no diuretic given. Image labels are based on the radiographs alone. No NT-proBNP has been resulted, so consider checking it if volume status is uncertain."
+  }
+]

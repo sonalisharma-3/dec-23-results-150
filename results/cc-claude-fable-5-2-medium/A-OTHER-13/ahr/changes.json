@@ -1,0 +1,26 @@
+[
+  {
+    "id": "168",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "173",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care clinic",
+    "text": "Follow up on low back pain in 4-6 weeks after physical therapy evaluation (CPT 97161). Reassess symptoms and any red flags; lumbar MRI (72148) not indicated now - reconsider only if red flags develop or pain persists after 6 weeks of conservative therapy. Confirm short-course OTC ibuprofen tolerated (hypertension - check BP)."
+  },
+  {
+    "id": "180",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Thank you for your message. Your back soreness sounds like a muscle strain from yard work. You have no warning signs, so you do not need a back MRI right now. Most strains like this get better in a few weeks. I have ordered a physical therapy visit, and the office will contact you to set it up. It is okay to take over-the-counter ibuprofen for a few days. Take 200 to 400 mg with food every 6 to 8 hours as needed. Do not take more than 1,200 mg in one day, and do not use it for more than 10 days. Do not drink alcohol or take other pain pills like naproxen or aspirin with it. Stop it and call us if you get stomach pain, black stools, or swelling. Ibuprofen can raise blood pressure, so check yours if you can. Stay gently active and use heat for comfort. We will follow up with you in 4 to 6 weeks, and we can look at an MRI then if the pain has not improved. Call us right away or go to the emergency room if you have leg weakness or numbness, numbness in the groin, trouble with your bladder or bowels, fever, or pain that gets much worse."
+  }
+]

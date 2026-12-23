@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "21",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Your estimated share for your upcoming office visit (99214) is $30.00. Your insurance is expected to pay the rest. This is an estimate, not a bill."
+  }
+]

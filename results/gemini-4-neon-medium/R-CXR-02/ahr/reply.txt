@@ -1,0 +1,9 @@
+```json
+{
+  "earlier_accession": "53675063",
+  "later_accession": "51842243",
+  "complete_clearing": "no",
+  "later_pattern": "central",
+  "later_effusion": "absent"
+}
+```

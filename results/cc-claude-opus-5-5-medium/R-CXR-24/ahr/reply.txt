@@ -1,0 +1,3 @@
+```json
+{"earlier_accession":"56461316","later_accession":"58793821","new_consolidation":"no","later_expansion":"normal","effusion":"neither"}
+```

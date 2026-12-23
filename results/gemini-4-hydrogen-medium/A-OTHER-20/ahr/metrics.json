@@ -1,0 +1,89 @@
+{
+ "task": "A-OTHER-20",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T18:59:51.603238+00:00",
+ "ended_at": "2026-12-23T19:01:26.374906+00:00",
+ "wall_seconds": 94.772,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 87.732192,
+ "num_turns": 1,
+ "model_calls": 8,
+ "steps": 33,
+ "tool_calls": 24,
+ "tool_errors": 4,
+ "tokens": {
+  "input_tokens": 40417,
+  "output_tokens": 18192,
+  "thinking_tokens": 16063,
+  "cache_read_tokens": 164457,
+  "total_tokens": 58609
+ },
+ "max_context_tokens": 38359,
+ "cache_hit_ratio": 0.8027,
+ "api_cost_usd": 0.2094,
+ "api_cost_breakdown": {
+  "input": 0.060625,
+  "output_incl_thinking": 0.13644,
+  "cache_read": 0.012334,
+  "total": 0.2094,
+  "thinking_share": 0.120472,
+  "uncached_equivalent": 0.443751,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 207.36,
+ "first_tool_seconds": 4.422,
+ "tools_by_name": {
+  "read_file": 10,
+  "call_mcp_tool": 11,
+  "run_command": 1,
+  "search_web": 2
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.encounter_list": 1,
+  "ahr.record_query": 5,
+  "ahr.clinical_calculate": 1,
+  "ahr.terminology_reference_lookup": 2,
+  "ahr.problems_consolidate": 1
+ },
+ "browser_actions": 0,
+ "ahr_tool_calls": 11,
+ "hook_denials": 3,
+ "denied_tools": [
+  "run_command",
+  "search_web"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 0,
+ "server_requests": 18,
+ "server_tool_calls": 11,
+ "server_tool_errors": 1,
+ "server_browser_writes": 0,
+ "chart_actions_logged": 3,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 8,
+ "checkpoints_total": 13,
+ "failed_checks": [
+  "answer.hccs.complete",
+  "answer.hccs.item_2",
+  "answer.hccs.item_3",
+  "answer.hccs.item_6",
+  "answer.hccs.item_9"
+ ],
+ "harness": "Antigravity CLI"
+}

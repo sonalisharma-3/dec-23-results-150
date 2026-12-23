@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4246",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Your insurance request (AU9E971D56) for your chest CT scan without contrast is still pending. We sent it to Plan 1 (Medicare Advantage) on February 14, 2026. The plan has not made a decision yet. The review deadline of February 28, 2026 has passed. Our team will contact your plan to follow up on this request. We will update you as soon as we hear back or let you know if any next steps are needed."
+  }
+]

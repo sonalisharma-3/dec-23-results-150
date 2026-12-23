@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3217",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Your MRI of the brain with and without contrast has not been approved yet. Your insurance plan needs more information first. They asked for your recent clinical notes and your prior imaging results. Our team will send these to the plan. Once they review them, they will make a decision. We will message you when we hear back. Please call us if you have questions."
+  }
+]

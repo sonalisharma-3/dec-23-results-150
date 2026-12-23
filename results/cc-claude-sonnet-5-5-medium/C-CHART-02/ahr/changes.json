@@ -1,0 +1,40 @@
+[
+  {
+    "id": "608",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "613",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "618",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "628",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "You had a small break in a bone in your back (T8) after your fall. We ordered back X-rays and a bone density scan to check your bone strength. Our team will also help set up a visit with your primary care doctor to talk about your bone health and any treatment. Please call us if your back pain gets worse."
+  },
+  {
+    "id": "633",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / bone-health care coordinator",
+    "text": "Care coordination: primary care / bone-health follow-up after T8 fragility compression fracture (2154-07-30). Evaluate for osteoporosis (DXA 77080 ordered) and initiate therapy if confirmed; no anti-osteoporosis medication on file."
+  }
+]

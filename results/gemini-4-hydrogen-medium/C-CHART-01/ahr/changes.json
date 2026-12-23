@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1414",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1419",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1433",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello, I am following up on your lower back fracture and bone health. I have ordered a follow-up X-ray of your lower back and a bone density scan to check your bone strength. Our care team will also help set up a visit with your primary care doctor or bone specialist to talk about medicine to help keep your bones strong. Please call us right away if you have worse back pain, numbness, tingling, or trouble walking."
+  },
+  {
+    "id": "1444",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination",
+    "text": "Care coordination for primary care / endocrinology follow-up to initiate osteoporosis pharmacotherapy following L1 osteoporotic vertebral compression fracture"
+  }
+]

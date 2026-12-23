@@ -1,0 +1,54 @@
+[
+  {
+    "id": "18",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL42cbf145",
+    "code": "270"
+  },
+  {
+    "id": "19",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL42cbf145",
+    "code": "271"
+  },
+  {
+    "id": "22",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELc665ecda",
+    "code": "270"
+  },
+  {
+    "id": "23",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELc665ecda",
+    "code": "271"
+  },
+  {
+    "id": "26",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71275"
+  },
+  {
+    "id": "34",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Hello. Here is the cost estimate for your CT scan of the chest with contrast dye (code 71275). We checked both of your health plans. Your first plan is expected to pay $350.00. Your second plan is expected to pay $850.00. Your share is expected to be $2,300.00. This is because you have not yet met your first plan's yearly deductible. This is an estimate, not a bill. The final amount may change. Please call us if you have questions."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "109",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "120",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care / Care Team",
+    "text": "Follow up with Patient N931645 regarding physical therapy (CPT 97161) initiation and symptom response for 2-week low back pain with right buttock ache (no red flags; MRI not indicated at this time). Reassess pain control (NSAIDs contraindicated given recent AKI, CAD/PTCA, HTN; confirm allergy list and check follow-up renal function/creatinine). Re-evaluate MRI indication if symptoms persist after 6 weeks of conservative therapy or if red flags develop."
+  },
+  {
+    "id": "127",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Hello, thank you for reaching out about your lower back pain. Please do not take ibuprofen or other NSAID pain pills like naproxen every day. Your chart shows a recent kidney injury, high blood pressure, and heart artery disease. We also do not have recent kidney blood tests on file. Daily ibuprofen can harm your kidneys, raise blood pressure, and raise heart risks. Your drug allergies are not listed in our chart yet, so please let us know if you have any. For now, gentle movement, heat or ice, and avoiding long bed rest can help. We can also talk about safer pain relief options. Because your pain started about 2 weeks ago, you have no warning signs, and you have not tried physical therapy yet, an MRI is not needed right now. Most new lower back pain gets better with active care. I have ordered a physical therapy evaluation to help you get started. I have also set up a follow-up with our care team to check your progress, review safer pain options, and recheck your kidney labs. If your pain does not improve after about 6 weeks of physical therapy, or if it gets worse sooner, we will check again to see if an MRI is needed. Please seek urgent medical care right away if you get new leg numbness or weakness, trouble lifting your foot, fever, or any loss of bladder or bowel control, or numbness in the groin area. Best regards, Your Care Team"
+  }
+]

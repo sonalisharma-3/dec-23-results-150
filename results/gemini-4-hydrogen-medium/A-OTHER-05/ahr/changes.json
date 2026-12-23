@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL83e50343",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL83e50343",
+    "code": "271"
+  },
+  {
+    "id": "27",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "35",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello, your estimated cost for your chest CT scan is $288.00. Your Medicare plan will pay $124.00 of the $412.00 total. You owe $288.00 toward your $257.00 deductible and your 20% share ($31.00). Please reply if you have questions."
+  }
+]

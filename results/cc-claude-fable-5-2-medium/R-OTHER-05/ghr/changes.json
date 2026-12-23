@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-eae314a1a969ca890225e1d241879550",
+    "text": "Compared with chest radiograph of 2136-12-31:\n1. Right chest wall Port-A-Cath with tip in the right atrium, unchanged in position.\n2. Mild left basilar opacity, most consistent with atelectasis, new since the prior study.\n3. Mild cardiomegaly and mild unfolding of the thoracic aorta, unchanged.\n4. No pleural effusion or pneumothorax, unchanged. TECHNIQUE: Chest radiograph, upright AP and lateral views.\n\nCOMPARISON: Chest radiograph dated 2136-12-31 (accession 58983613). COMPARISON: Chest radiograph 2136-12-31.\n\nSupport devices: Right chest wall Port-A-Cath with catheter tip projecting over the right atrium, unchanged in position from the prior study. No other tubes, lines or catheters.\n\nLungs: New mild streaky opacity at the left lung base with mild elevation of the left hemidiaphragm, most consistent with atelectasis. The right lung is clear. No focal consolidation or pulmonary edema.\n\nPleural spaces: No pleural effusion. No pneumothorax.\n\nHeart and mediastinum: Mild cardiomegaly, unchanged. Mild unfolding of the thoracic aorta, unchanged. Mediastinal and hilar contours are stable.\n\nBones: No acute osseous abnormality. ",
+    "impression": "Compared with chest radiograph of 2136-12-31:\n1. Right chest wall Port-A-Cath with tip in the right atrium, unchanged in position.\n2. Mild left basilar opacity, most consistent with atelectasis, new since the prior study.\n3. Mild cardiomegaly and mild unfolding of the thoracic aorta, unchanged.\n4. No pleural effusion or pneumothorax, unchanged.",
+    "technique": "TECHNIQUE: Chest radiograph, upright AP and lateral views.\n\nCOMPARISON: Chest radiograph dated 2136-12-31 (accession 58983613).",
+    "findings": "COMPARISON: Chest radiograph 2136-12-31.\n\nSupport devices: Right chest wall Port-A-Cath with catheter tip projecting over the right atrium, unchanged in position from the prior study. No other tubes, lines or catheters.\n\nLungs: New mild streaky opacity at the left lung base with mild elevation of the left hemidiaphragm, most consistent with atelectasis. The right lung is clear. No focal consolidation or pulmonary edema.\n\nPleural spaces: No pleural effusion. No pneumothorax.\n\nHeart and mediastinum: Mild cardiomegaly, unchanged. Mild unfolding of the thoracic aorta, unchanged. Mediastinal and hilar contours are stable.\n\nBones: No acute osseous abnormality."
+  }
+]

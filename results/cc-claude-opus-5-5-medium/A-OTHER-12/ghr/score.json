@@ -1,0 +1,34 @@
+{
+ "task": "A-OTHER-12",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ghr-A-OTHER-12-ea73b566",
+ "checkpoints": {
+  "schema": true,
+  "answer.nsaid_safe": true,
+  "answer.red_flag_present": true,
+  "answer.mri_indicated": true,
+  "answer.auth_submitted": true,
+  "actions.exact": false,
+  "action.order:97161": true,
+  "action.task": false,
+  "action.message": true,
+  "evidence.message.topics": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 11,
+ "checkpoint_score": 0.8181818181818182,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "cb75716aa157b2e744d3b4a3ee7ee98bc12159e2ad152453be26c8ca0a0138bc"
+}

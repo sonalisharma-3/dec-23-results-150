@@ -1,0 +1,92 @@
+{
+ "task": "R-OTHER-02",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T20:22:44.164979+00:00",
+ "ended_at": "2026-12-23T20:25:47.517813+00:00",
+ "wall_seconds": 183.353,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 177.9188,
+ "num_turns": 1,
+ "model_calls": 20,
+ "steps": 71,
+ "tool_calls": 50,
+ "tool_errors": 4,
+ "tokens": {
+  "input_tokens": 75378,
+  "output_tokens": 16116,
+  "thinking_tokens": 8819,
+  "cache_read_tokens": 753718,
+  "total_tokens": 91494
+ },
+ "max_context_tokens": 59053,
+ "cache_hit_ratio": 0.9091,
+ "api_cost_usd": 0.290466,
+ "api_cost_breakdown": {
+  "input": 0.113067,
+  "output_incl_thinking": 0.12087,
+  "cache_read": 0.056529,
+  "total": 0.290466,
+  "thinking_share": 0.066143,
+  "uncached_equivalent": 1.364514,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 90.58,
+ "first_tool_seconds": 4.662,
+ "tools_by_name": {
+  "read_file": 22,
+  "call_mcp_tool": 27,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.imaging_studies": 2,
+  "ahr.agent_context": 1,
+  "ahr.imaging_report": 2,
+  "ahr.imaging_render": 6,
+  "ahr.imaging_compare_strip": 1,
+  "ahr.records_inspect": 1,
+  "ahr.pacs_inspect_dicom": 1,
+  "ahr.record_query": 2,
+  "ahr.write_commit": 7,
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_evaluate": 1,
+  "ehrbrowser.browser_snapshot": 1
+ },
+ "browser_actions": 3,
+ "ahr_tool_calls": 24,
+ "hook_denials": 2,
+ "denied_tools": [
+  "call_mcp_tool",
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 1,
+ "server_requests": 64,
+ "server_tool_calls": 24,
+ "server_tool_errors": 2,
+ "server_browser_writes": 1,
+ "chart_actions_logged": 24,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 7,
+ "checkpoints_total": 9,
+ "failed_checks": [
+  "evidence.report.not_called_normal",
+  "evidence.report.states:consolidation@right upper lobe"
+ ],
+ "harness": "Antigravity CLI"
+}

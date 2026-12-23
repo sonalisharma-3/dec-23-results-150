@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1119",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "We reviewed your chart against your plan's criteria for epoetin alfa (J0885). Your recent results do not meet the plan requirements at this time: there is no documented chronic kidney disease, your lowest hemoglobin in the past 30 days was 13.4 g/dL, your ferritin was 27 ng/mL, and your transferrin saturation was about 19.95% (iron 84 / TIBC 421). Your blood pressure criterion was met. Because the criteria were not met, no prior authorization request was sent to your insurer. Please contact our office if you have questions.\n\nStatus: Request not submitted"
+  }
+]

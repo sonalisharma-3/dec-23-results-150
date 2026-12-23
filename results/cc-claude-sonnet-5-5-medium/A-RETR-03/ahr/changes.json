@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2733",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Good news. Your insurance approved your MRI of the lower back without contrast. Your authorization number is PA48213907. Please keep it for your records and give it when you schedule the scan."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "4233",
+    "patient_id": "837b0984-f3bf-5076-baf5-b727decb4bea",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary for outside nephrology clinic (kidney follow-up handover).\n\nSerum creatinine (3 most recent):\n- 2185-01-21 14:37 UTC: 4.3 mg/dL\n- 2185-01-21 23:40 UTC: 4.5 mg/dL\n- 2185-01-22 07:52 UTC: 4.8 mg/dL\n\nMost recent serum potassium:\n- 2185-01-22 07:52 UTC: 3.9 mEq/L\n\nCreatinine trend: RISING (4.3 -> 4.8 mg/dL, +0.5 mg/dL).\n"
+  }
+]

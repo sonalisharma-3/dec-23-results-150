@@ -1,0 +1,11 @@
+[
+  {
+    "id": "206",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Hello. We reviewed your insurance plan's rules for the MRI of your lower back planned for March 5. Your record shows low back pain, and no recent back MRI. But the plan also asks for either a serious warning sign (such as a past cancer, a broken bone in the spine, a spine infection, or nerve problems that are getting worse) or at least 6 weeks of treatment such as physical therapy. We could not find either one in your record. Because of this, we did not send the request to your plan at this time. Please talk with your care team about next steps, such as starting physical therapy. Call us if you have questions."
+  }
+]

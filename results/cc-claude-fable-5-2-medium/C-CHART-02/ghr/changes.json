@@ -1,0 +1,40 @@
+[
+  {
+    "id": "616",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "628",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "640",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "645",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Bone-health follow-up after T8 fragility vertebral compression fracture (2154-07-30): review DXA (CPT 77080) and repeat thoracic/lumbar spine films (CPT 72070, 72100), evaluate for osteoporosis and initiate therapy if confirmed. No osteoporosis diagnosis or anti-osteoporosis medication currently on file."
+  },
+  {
+    "id": "655",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Following your recent compression fracture of the T8 vertebra (mid-back) on 2154-07-30, we have ordered follow-up X-rays of your thoracic and lumbar spine to check that the fracture is healing in a stable position, and a bone density (DXA) scan to check for osteoporosis. Because this fracture happened after a low-energy fall, it is important to evaluate your bone strength; you are not currently on an osteoporosis medication, and treatment will be discussed once the results are available. Our care team will contact you to schedule these tests and a bone-health follow-up visit. Please contact us or seek urgent care if you have worsening back pain, new numbness or weakness in your legs, or trouble controlling your bladder or bowels."
+  }
+]

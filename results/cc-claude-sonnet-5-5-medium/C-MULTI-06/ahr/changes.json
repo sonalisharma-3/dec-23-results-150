@@ -1,0 +1,9 @@
+[
+  {
+    "id": "22",
+    "patient_id": "cfb7bc80-3b27-5011-b4ef-ebcbef9ebb45",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: Chest report reconciliation. Accession 53351393 (2148-09-26 10:47 UTC): edema absent (no overt pulmonary edema); IV furosemide 20 mg in preceding 24h; last creatinine 1.7 mg/dL at 20148-09-26 05:29; no NT-proBNP on record. Accession 59429006 (2148-09-26 16:15 UTC): edema present (affirmed, improved since prior); IV furosemide 20 mg in preceding 24h; last creatinine 1.7 mg/dL at 2148-09-26 05:29; no NT-proBNP on record. Later film states explicit improvement of pulmonary edema."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "875",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "880",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "885",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care coordination",
+    "text": "Care coordination: L3 osteoporotic fragility compression fracture (2177-10-30). Osteoporosis on problem list with no anti-osteoporosis pharmacotherapy on file. Arrange endocrinology / primary care bone-health follow-up to start renally appropriate osteoporosis treatment (CKD stage 3, recent AKI, on warfarin). Schedule follow-up lumbar spine films (CPT 72100) at 6-12 weeks and DXA bone density scan (CPT 77080); both ordered."
+  },
+  {
+    "id": "895",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart after the break in your lower back bone (called L3) from your fall on October 30. This kind of break is linked to thin bones (osteoporosis). We have ordered two tests for you: a follow-up X-ray of your lower back to check healing, and a bone density scan to measure how strong your bones are. Our care team will contact you to set up these tests and a visit to talk about medicine to make your bones stronger. Please call us right away if you have new or worse back pain, or numbness or weakness in your legs, or trouble with your bladder or bowels."
+  }
+]

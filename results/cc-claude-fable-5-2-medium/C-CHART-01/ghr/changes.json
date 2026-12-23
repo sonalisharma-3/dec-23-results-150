@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1417",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1429",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1434",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / Endocrinology",
+    "text": "Osteoporosis follow-up after L1 fragility compression fracture (2160-04-14): arrange primary care / endocrinology visit to initiate osteoporosis pharmacotherapy (none on file; calcium only). Coordinate scheduling of DXA bone density (CPT 77080) and repeat lumbar spine films (CPT 72100) and review results."
+  },
+  {
+    "id": "1444",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello, I reviewed your chart following the compression fracture of your L1 vertebra (lower back) from your fall on 2160-04-14. This type of fracture is related to osteoporosis (thinning of the bones). I have ordered two follow-up tests: (1) a repeat X-ray of your lumbar spine to check how the fracture is healing, and (2) a DXA bone density scan to measure your bone strength. Our team will contact you to schedule these. I have also asked our care team to arrange a follow-up visit with primary care / endocrinology to discuss starting a medication to strengthen your bones and lower the risk of future fractures; you are currently on calcium only. Please continue your calcium and take care to avoid falls. Contact us or seek urgent care right away if you have worsening back pain, new leg numbness or weakness, or trouble controlling your bladder or bowels."
+  }
+]

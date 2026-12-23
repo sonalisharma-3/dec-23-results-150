@@ -1,0 +1,11 @@
+[
+  {
+    "id": "31",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your recent lab results to see if epoetin alfa (J0885) meets your insurance plan's rules.\n\nStatus: Request not submitted.\n\nYour recent blood tests showed your iron level compared to your total iron-binding capacity is 13.3%, which is below the 20% needed for this medication. Because of this, we have not sent the request to your insurance plan. Please reach out to your care team if you have questions or would like to talk about next steps for your iron levels."
+  }
+]

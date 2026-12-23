@@ -1,0 +1,18 @@
+[
+  {
+    "id": "19",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "27",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance for your upcoming office visit. Your plan will pay $138.00. You will owe $30.00, which is your office visit copay. This is an estimate, not a bill. Please call us if you have questions."
+  }
+]

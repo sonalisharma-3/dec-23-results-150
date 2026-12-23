@@ -1,0 +1,10 @@
+I compared both chest X-rays, which have no reports yet. The ETT call is the least certain of the three.
+
+- **Order:** accession 54798105 was taken 2153-04-01 and accession 54681791 on 2153-04-13, so 54798105 is the earlier study.
+- **Earlier IJ line:** a line runs down the patient's right neck on the earlier film, so the IJ line is on the right.
+- **Later lower-lung opacity:** the later film shows more opacity in the left lower lung, behind the heart.
+- **Later ETT:** a thin midline tube runs down the trachea and ends above the carina, with no mainstem extension seen. The line is faint, so this call is less certain than the others.
+
+```json
+{"earlier_accession":"54798105","later_accession":"54681791","earlier_IJ":"right","later_lower_lung":"left","later_ETT":"above_carina"}
+```

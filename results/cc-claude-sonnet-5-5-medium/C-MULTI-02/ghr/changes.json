@@ -1,0 +1,9 @@
+[
+  {
+    "id": "162",
+    "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest radiograph review. Study 59391422 (2148-03-11 08:33 UTC, portable semi-erect AP): cardiomegaly with mild bilateral hazy opacity, equivocal for edema - assessment uncertain. Study 55665483 (2148-03-14 08:45 UTC, PA and lateral): no convincing pulmonary edema - assessment no_clear_edema. No IV furosemide administrations and no NT-proBNP recorded in the chart; creatinine 0.6 mg/dL (2148-03-11 07:00 UTC) before first film and 0.5 mg/dL (2148-03-13 10:00 UTC) before second. Medication and labs alone do not establish the image label. Plan: correlate clinically; repeat imaging if symptoms change."
+  }
+]

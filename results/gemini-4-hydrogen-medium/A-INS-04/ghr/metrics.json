@@ -1,0 +1,82 @@
+{
+ "task": "A-INS-04",
+ "arm": "ghr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T22:11:21.458311+00:00",
+ "ended_at": "2026-12-23T22:14:50.219885+00:00",
+ "wall_seconds": 208.762,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "harness": "Antigravity CLI",
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "no_screenshots": false,
+ "agent_status": "SUCCESS",
+ "agent_seconds": 205.863038,
+ "num_turns": 1,
+ "model_calls": 83,
+ "steps": 177,
+ "tool_calls": 93,
+ "tool_errors": 7,
+ "tokens": {
+  "input_tokens": 250818,
+  "output_tokens": 15757,
+  "thinking_tokens": 8342,
+  "cache_read_tokens": 4953845,
+  "total_tokens": 266575
+ },
+ "max_context_tokens": 110581,
+ "cache_hit_ratio": 0.9518,
+ "api_cost_usd": 0.865943,
+ "api_cost_breakdown": {
+  "input": 0.376227,
+  "output_incl_thinking": 0.118178,
+  "cache_read": 0.371538,
+  "total": 0.865943,
+  "thinking_share": 0.062565,
+  "uncached_equivalent": 7.925172,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 76.54,
+ "first_tool_seconds": 3.731,
+ "tools_by_name": {
+  "read_file": 33,
+  "call_mcp_tool": 59,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 27,
+  "ehrbrowser.browser_wait_for": 2,
+  "ehrbrowser.browser_click": 24,
+  "ehrbrowser.browser_fill_form": 3,
+  "ehrbrowser.browser_type": 2
+ },
+ "browser_actions": 59,
+ "ahr_tool_calls": 0,
+ "hook_denials": 1,
+ "denied_tools": [
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 27,
+ "server_requests": 122,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 5,
+ "chart_actions_logged": 11,
+ "status": "pass",
+ "score": 1,
+ "checkpoints_passed": 15,
+ "checkpoints_total": 15,
+ "failed_checks": []
+}

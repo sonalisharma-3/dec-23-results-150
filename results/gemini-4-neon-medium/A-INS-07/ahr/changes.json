@@ -1,0 +1,26 @@
+[
+  {
+    "id": "45",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUC5DF7062-statement",
+      "lab-155842",
+      "lab-155738",
+      "lab-155742",
+      "lab-155743"
+    ]
+  },
+  {
+    "id": "54",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "message",
+    "recipient": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your health record and insurance coverage for epoetin alfa (J0885). You meet the health plan rules for this medicine, and your plan requires approval before treatment.\n\nRequest submitted\n\nWe sent the approval request along with your lab results to your health plan. We will let you know as soon as they reply. Please reply to this message if you have any questions."
+  }
+]

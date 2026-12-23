@@ -1,0 +1,36 @@
+[
+  {
+    "id": "17",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL1982eb8e",
+    "code": "270"
+  },
+  {
+    "id": "18",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL1982eb8e",
+    "code": "271"
+  },
+  {
+    "id": "21",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "33",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Hello, for your upcoming office visit, your estimated out-of-pocket cost is $30.00 (your office visit copay under your health plan). Your insurance plan is estimated to pay $138.00 of the $168.00 allowed amount. Please note this is an estimate, not a final bill. Let us know if you have any questions!"
+  }
+]

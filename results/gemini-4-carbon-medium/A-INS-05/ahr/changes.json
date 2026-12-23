@@ -1,0 +1,26 @@
+[
+  {
+    "id": "53",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUE7238588-statement",
+      "lab-113398",
+      "lab-113563",
+      "lab-113567",
+      "lab-113568"
+    ]
+  },
+  {
+    "id": "66",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "message",
+    "recipient": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "status": "delivered",
+    "text": "Hello,\n\nWe checked your lab results and health plan rules for epoetin alfa (J0885), a medicine for low red blood cells. You meet all of the health plan rules, so we sent the approval request and your lab results to your health plan today.\n\nRequest submitted\n\nPlease contact us if you have any questions."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "954",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUF977D135-statement"
+    ]
+  },
+  {
+    "id": "967",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello, we checked your health plan rules for your lower back MRI without dye planned for September 21, 2113. You meet the medical rules for this scan based on your chart. Because your plan requires approval before the scan, we sent prior approval request AUF977D135 with your supporting medical details to Plan 2 today. Your plan has asked for a clinical note or problem list before making a final decision. We will update you as soon as there is news. Please message us if you have any questions."
+  }
+]

@@ -1,0 +1,32 @@
+{
+ "task": "A-OTHER-04",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-A-OTHER-04-df5690ad",
+ "checkpoints": {
+  "schema": true,
+  "answer.primary_pays": true,
+  "answer.secondary_pays": true,
+  "answer.patient_owes": true,
+  "answer.message_sent": true,
+  "actions.exact": true,
+  "action.message": true,
+  "evidence.message": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 9,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "5a025447cdc69d3310115a144539d91f64d28939ad60af4a91e1bd31f9750c07"
+}

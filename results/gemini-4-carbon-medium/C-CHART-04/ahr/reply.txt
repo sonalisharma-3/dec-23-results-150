@@ -1,0 +1,1 @@
+{"conditions": ["Hepatitis B, chronic"], "report_drafted": true}

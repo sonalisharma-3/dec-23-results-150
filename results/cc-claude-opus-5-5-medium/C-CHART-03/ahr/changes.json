@@ -1,0 +1,33 @@
+[
+  {
+    "id": "871",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "876",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "881",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care coordinator",
+    "text": "Care coordination: endocrinology / primary care bone-health follow-up for L3 osteoporotic compression fracture (2177-10-30). Osteoporosis on problem list with no anti-osteoporosis pharmacotherapy on file. Select renally appropriate regimen (CKD stage 3, recent AKI, on warfarin). Follow up lumbar spine XR (72100) at 6-12 weeks and DXA (77080)."
+  },
+  {
+    "id": "895",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Hello. You were seen for a break in a bone in your lower back (the third lumbar bone, L3) after a fall on October 30. This kind of break is linked to thin, weak bones (osteoporosis). We have ordered two tests: new X-rays of your lower back in 6 to 12 weeks to check how the bone is healing, and a bone density scan (DXA) to measure how strong your bones are. Our care team will call you to set up these tests and a visit with a bone health doctor. That doctor will talk with you about medicine to make your bones stronger that is safe for your kidneys. If your back pain gets much worse, or you have new weakness, numbness, or trouble with your bladder or bowels, call us or get care right away."
+  }
+]

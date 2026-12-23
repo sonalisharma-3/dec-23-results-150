@@ -1,0 +1,9 @@
+[
+  {
+    "id": "26",
+    "patient_id": "cfb7bc80-3b27-5011-b4ef-ebcbef9ebb45",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: reconciliation of signed chest radiograph reports with medication and lab timeline (report text only; no image interpretation).\n\nFilm 1 - accession 53351393, 2148-09-26 10:47 UTC (portable AP, final). Report: \"Mild fluid overload but no overt pulmonary edema.\" Edema assessment: ABSENT (explicitly negated). IV furosemide in preceding 24 h: 20 mg (single completed dose 09:35 UTC). Last creatinine 1.7 mg/dL (2148-09-26 05:29 UTC). NT-proBNP: none on record.\n\nFilm 2 - accession 59429006, 2148-09-26 16:15 UTC (portable AP, final). Report: \"Since prior study from earlier today, the degree of pulmonary edema has improved.\" Edema assessment: PRESENT (affirmed, improved). IV furosemide in preceding 24 h: 20 mg (same 09:35 UTC dose). Last creatinine 1.7 mg/dL (2148-09-26 05:29 UTC; no repeat since). NT-proBNP: none on record.\n\nSummary: The later film explicitly states improvement of pulmonary edema after 20 mg IV furosemide. Note the reports are not fully concordant: the earlier report described mild fluid overload without overt edema, while the later report describes edema as improved. Creatinine 1.8-1.7 mg/dL with no value after diuresis; no NT-proBNP available. Consider repeat renal function after diuresis."
+  }
+]

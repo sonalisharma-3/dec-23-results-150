@@ -1,0 +1,33 @@
+[
+  {
+    "id": "885",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "897",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "902",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Endocrinology / Primary care",
+    "text": "Bone health follow-up for L3 osteoporotic compression fracture (2177-10-30): review DXA (77080) and lumbar films (72100), initiate renally appropriate osteoporosis pharmacotherapy (CKD stage 3, recent AKI, on warfarin). No osteoporosis Rx currently on file."
+  },
+  {
+    "id": "912",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Hello. After your fall, you were found to have a compression fracture of a bone in your lower back (the L3 vertebra). This kind of fracture is linked to osteoporosis (thin, weak bones). We have ordered follow-up X-rays of your lower back to check how the fracture is healing, plus a bone density (DXA) scan. We have also asked our endocrinology and primary care team to contact you about starting a bone-strengthening medicine that is safe for your kidneys and works with your warfarin. Please schedule these tests. Call us if your back pain gets worse, or if you have any new numbness, weakness, or trouble controlling your bladder or bowels."
+  }
+]

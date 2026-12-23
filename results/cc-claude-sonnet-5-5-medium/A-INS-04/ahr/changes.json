@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1110",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Your care team reviewed a request for epoetin alfa (J0885), a medicine for anemia. Your recent blood tests do not meet the plan's rules for this medicine right now. Your hemoglobin was 13.4, your ferritin was 27, and your iron saturation was just under 20 percent. Status: Request not submitted. Please talk with your care team about next steps."
+  }
+]

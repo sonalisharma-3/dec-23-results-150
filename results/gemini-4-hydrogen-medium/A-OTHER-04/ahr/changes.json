@@ -1,0 +1,11 @@
+[
+  {
+    "id": "25",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello, we are writing to share the estimated cost for your upcoming brain MRI scan. Because you are listed as self-pay, the total estimated amount you will owe is $980.00. Please reply to this message or call our office if you have any questions or would like to discuss payment options."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3237",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Hello. Thank you for calling about the insurance check for your brain MRI with and without contrast (request AUF9CE8020 with Plan 1 Medicare Advantage). Your plan has not made a final decision yet because it asked for more information. No approval or authorization number has been issued yet. Your plan asked for your recent clinical notes and prior imaging results (past scan reports). Next, our care team will send your recent visit notes and past scan results to your plan so it can finish the review. Once your plan makes a decision, we will contact you right away with the update and your authorization number if approved. You do not need to do anything right now. If you had past scans done at an outside clinic, please reply to let us know where they were done, or call us with any questions."
+  }
+]

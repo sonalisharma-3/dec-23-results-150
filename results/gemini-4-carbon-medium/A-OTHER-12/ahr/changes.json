@@ -1,0 +1,26 @@
+[
+  {
+    "id": "138",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "145",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Hello, thank you for reaching out. Please do not take ibuprofen every day. Because of your recent kidney problem in the hospital, high blood pressure, diabetes, and heart history, daily ibuprofen is not safe for your kidneys or heart. Also, your drug allergies are not yet on file.\n\nYou do not need a lower back MRI right away. Because your pain started 2 weeks ago and you have no warning signs like leg numbness, leg weakness, fever, or bladder or bowel trouble, physical therapy is the safest and best first step.\n\nWe placed an order for physical therapy for you today. Gentle walking and heat or ice packs may also help. We have set up follow-up with our care team to check your progress, allergies, and kidney health. Please seek care right away if you get leg numbness or weakness, fever, or bladder or bowel trouble."
+  },
+  {
+    "id": "150",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Nurse",
+    "text": "Ongoing lower back pain and right buttock ache: Follow up on lower back pain and PT (CPT 97161) progress in 4-6 weeks (sooner if red flags), document drug allergies, and arrange post-AKI renal function follow-up; daily ibuprofen/NSAIDs unsafe."
+  }
+]

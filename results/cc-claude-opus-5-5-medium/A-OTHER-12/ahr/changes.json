@@ -1,0 +1,26 @@
+[
+  {
+    "id": "99",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "104",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care team",
+    "text": "Follow up patient's 2-week low back pain with mild right buttock radiation. No red flags reported. PT evaluation (97161) ordered; MRI not indicated at this time. Daily ibuprofen not advised (CAD s/p PCI, HTN, diabetes, prior AKI, no recent creatinine) - review analgesic plan and check BMP. Reassess in 4-6 weeks or sooner if red flags develop."
+  },
+  {
+    "id": "111",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Hi, thank you for your message. Back pain like yours, with no numbness, weakness, fever, or bladder or bowel trouble, usually gets better with time and activity. You do not need an MRI right now. An MRI is most helpful when there are warning signs or when pain does not improve after about 6 weeks of treatment. We have sent a referral for physical therapy. Please do not take ibuprofen every day. With your heart disease, blood pressure, diabetes, and past kidney problem, daily ibuprofen can harm your kidneys and heart. Acetaminophen (Tylenol), heat, gentle walking, and stretching are safer choices. Our team will follow up with you, and we may check your kidney blood test. Call us or go to the emergency room right away if you get leg numbness or weakness, numbness in the groin area, trouble controlling your bladder or bowels, fever, or pain that gets much worse."
+  }
+]

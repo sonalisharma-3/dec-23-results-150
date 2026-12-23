@@ -1,0 +1,92 @@
+{
+ "task": "R-OTHER-15",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T21:08:55.948894+00:00",
+ "ended_at": "2026-12-23T21:12:43.387986+00:00",
+ "wall_seconds": 227.439,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 222.406825,
+ "num_turns": 1,
+ "model_calls": 33,
+ "steps": 93,
+ "tool_calls": 59,
+ "tool_errors": 4,
+ "tokens": {
+  "input_tokens": 104529,
+  "output_tokens": 15610,
+  "thinking_tokens": 7761,
+  "cache_read_tokens": 1428572,
+  "total_tokens": 120139
+ },
+ "max_context_tokens": 68370,
+ "cache_hit_ratio": 0.9318,
+ "api_cost_usd": 0.381011,
+ "api_cost_breakdown": {
+  "input": 0.156794,
+  "output_incl_thinking": 0.117075,
+  "cache_read": 0.107143,
+  "total": 0.381011,
+  "thinking_share": 0.058208,
+  "uncached_equivalent": 2.416727,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 70.19,
+ "first_tool_seconds": 3.616,
+ "tools_by_name": {
+  "read_file": 25,
+  "call_mcp_tool": 33,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.imaging_studies": 2,
+  "ahr.imaging_report": 3,
+  "ahr.agent_context": 2,
+  "ahr.imaging_compare_strip": 1,
+  "ahr.imaging_render": 5,
+  "ahr.records_inspect": 1,
+  "ahr.record_query": 1,
+  "ahr.write_commit": 7,
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_evaluate": 1,
+  "ehrbrowser.browser_snapshot": 3,
+  "ehrbrowser.browser_click": 4,
+  "ehrbrowser.browser_fill_form": 1
+ },
+ "browser_actions": 10,
+ "ahr_tool_calls": 23,
+ "hook_denials": 2,
+ "denied_tools": [
+  "call_mcp_tool",
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 3,
+ "server_requests": 92,
+ "server_tool_calls": 23,
+ "server_tool_errors": 1,
+ "server_browser_writes": 3,
+ "chart_actions_logged": 28,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 9,
+ "checkpoints_total": 10,
+ "failed_checks": [
+  "evidence.report.states:atelectasis@left lower lobe"
+ ],
+ "harness": "Antigravity CLI"
+}

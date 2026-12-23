@@ -1,0 +1,1 @@
+{"nsaid_safe": false, "red_flag_present": true, "mri_indicated": true, "auth_submitted": true}

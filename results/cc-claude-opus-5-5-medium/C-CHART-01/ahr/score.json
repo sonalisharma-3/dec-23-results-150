@@ -1,0 +1,36 @@
+{
+ "task": "C-CHART-01",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-C-CHART-01-fd971e96",
+ "checkpoints": {
+  "schema": true,
+  "answer.fracture_level": true,
+  "answer.fracture_date": true,
+  "answer.osteoporosis_present": true,
+  "answer.osteoporosis_rx_on_file": true,
+  "answer.imaging_orders": true,
+  "actions.exact": true,
+  "action.task": true,
+  "action.message": true,
+  "action.order:72100": true,
+  "action.order:77080": true,
+  "evidence.message.topics": true,
+  "export.valid": true
+ },
+ "passed": 13,
+ "total": 13,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "3314c24a87ab54c7ae13f6ca4e3b1647dc1fa013cbd39ecd53d91cb1b77f8d53"
+}

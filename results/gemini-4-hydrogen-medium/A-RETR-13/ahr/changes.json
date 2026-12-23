@@ -1,0 +1,9 @@
+[
+  {
+    "id": "3513",
+    "patient_id": "8d7b633e-0f92-5448-a56d-36c69210e860",
+    "committed": true,
+    "kind": "note",
+    "text": "Records Summary Note - Patient N931674\nSerum Creatinine (UTC):\n2175-04-09 17:05: 2.5 mg/dL\n2175-02-14 22:05: 2.6 mg/dL\n2174-12-21 15:15: 2.5 mg/dL\nTrend: stable\nSerum Potassium (UTC):\n2175-04-09 17:05: 5.1 mEq/L\n"
+  }
+]

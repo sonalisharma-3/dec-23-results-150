@@ -1,0 +1,11 @@
+[
+  {
+    "id": "12",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello. This is your good faith estimate for your upcoming brain MRI. You do not have insurance on file, so you will pay the full price. Your cost is $980.00. Please call us if you have any questions."
+  }
+]

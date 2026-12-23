@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2740",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Your insurance authorization (request AU831491C1) for the MRI of the lumbar spine without contrast (CPT 72148) has been approved. Your authorization number is PA48213907. Please keep this number for your records and reference it when scheduling your MRI."
+  }
+]

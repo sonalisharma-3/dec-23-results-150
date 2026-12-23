@@ -1,0 +1,9 @@
+[
+  {
+    "id": "581",
+    "patient_id": "adde1635-3110-5e92-b9f0-7a6d845a1784",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note - chest radiograph review with medication and lab timeline (Patient N931701).\n\nStudy 1: accession 57798724, chest radiograph (PA and lateral), 2145-10-19 21:33 UTC.\nEdema assessment: no_clear_edema. Lungs are clear and well aerated; no interstitial or alveolar edema, no convincing pleural effusion.\nIV furosemide completed in the preceding 24 h: 0 mg (no recorded dose; first IV furosemide 40 mg of this admission was charted 2145-10-20 12:52 UTC, after the film).\nMost recent preceding labs: creatinine 2.7 mg/dL (2145-07-31 09:55 UTC); NT-proBNP 2393 pg/mL (2145-07-24).\n\nStudy 2: accession 56874940, chest radiograph (PA and lateral), 2146-09-28 11:36 UTC. Comparison: 57798724.\nEdema assessment: uncertain. Mildly increased interstitial/perihilar markings versus the prior film with left basilar/retrocardiac opacity and possible small left effusion; equivocal for mild edema/volume overload, not convincing pulmonary edema.\nIV furosemide completed in the preceding 24 h: 0 mg (no administrations recorded after 2145-10-24).\nMost recent preceding labs: creatinine 1.9 mg/dL (2145-10-23 17:00 UTC); NT-proBNP 1210 pg/mL (2145-10-20 02:15 UTC). No labs near the time of this film.\n\nPlan: Image labels are based on the films themselves, not on diuretic use or BNP. Suggest clinical correlation and current renal function/NT-proBNP if overload is suspected; formal radiology report pending for both studies."
+  }
+]

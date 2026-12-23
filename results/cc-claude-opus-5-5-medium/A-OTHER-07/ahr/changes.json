@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL4c9d694b",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL4c9d694b",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "27",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "message",
+    "recipient": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance for your upcoming CT scan of the chest. You have not yet met your yearly deductible, so your plan will pay $0.00 for this scan. Your estimated cost is $412.00. This is an estimate, not a bill. Please call us if you have any questions."
+  }
+]

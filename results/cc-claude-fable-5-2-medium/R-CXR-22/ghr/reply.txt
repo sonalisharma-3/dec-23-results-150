@@ -1,0 +1,5 @@
+Both studies are reviewed; finalising the answer now.
+
+```json
+{"earlier_accession": "52437868", "later_accession": "57607776", "earlier_tip": "stomach", "later_tube": "absent", "larger_effusion": "right"}
+```

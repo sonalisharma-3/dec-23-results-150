@@ -1,0 +1,82 @@
+{
+ "task": "R-CXR-12",
+ "arm": "ghr",
+ "model": "cc-claude-sonnet-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T19:36:37.249682+00:00",
+ "ended_at": "2026-12-23T19:38:03.335428+00:00",
+ "wall_seconds": 86.086,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 84.246,
+ "num_turns": 34,
+ "model_calls": 27,
+ "steps": 60,
+ "tool_calls": 33,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 54,
+  "output_tokens": 3836,
+  "thinking_tokens": 1124,
+  "cache_read_tokens": 644202,
+  "total_tokens": 3890,
+  "cache_write_tokens": 37423
+ },
+ "max_context_tokens": 42317,
+ "cache_hit_ratio": 0.9999,
+ "api_cost_usd": 0.25258,
+ "api_cost_breakdown": {
+  "input": 0.000108,
+  "output_incl_thinking": 0.03836,
+  "cache_read": 0.06442,
+  "cache_write": 0.149692,
+  "total": 0.25258,
+  "prices_per_mtok": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_read": 0.1
+  }
+ },
+ "tokens_per_second": 45.53,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 33
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 3,
+  "ehrbrowser.browser_wait_for": 1,
+  "ehrbrowser.browser_click": 5,
+  "ehrbrowser.browser_take_screenshot": 11,
+  "ehrbrowser.browser_mouse_click_xy": 6,
+  "ehrbrowser.browser_find": 2,
+  "ehrbrowser.browser_mouse_wheel": 1,
+  "ehrbrowser.browser_mouse_drag_xy": 3
+ },
+ "browser_actions": 33,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 11,
+ "screenshot_files": 11,
+ "page_snapshots": 3,
+ "server_requests": 39,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 5,
+ "chart_actions_logged": 6,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 7,
+ "checkpoints_total": 8,
+ "failed_checks": [
+  "answer.gastric_tips"
+ ],
+ "harness": "Claude Code"
+}

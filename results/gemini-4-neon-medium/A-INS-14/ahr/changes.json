@@ -1,0 +1,11 @@
+[
+  {
+    "id": "218",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Hello. We reviewed your request for a lower back MRI without dye for March 5, 2133. Your Plan 2 Medicaid plan requires prior approval for this scan. At this time, we cannot submit the request because your chart does not meet all of the plan's rules. You have low back pain on file and no lower back MRI in the past 6 months. However, the plan also needs either a warning sign (such as cancer history, a spine break, a spine infection, or new nerve symptoms) or at least 6 weeks of care like physical therapy. Since those details are not in your chart yet, we did not submit the request. Please call our office to talk about next steps or share any outside records."
+  }
+]

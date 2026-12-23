@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1405",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1417",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1422",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / Endocrinology",
+    "text": "Osteoporosis follow-up after L1 fragility fracture: initiate osteoporosis pharmacotherapy; review DXA and lumbar films"
+  },
+  {
+    "id": "1432",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Your records show a compression fracture of the L1 vertebra from your fall in April and a diagnosis of osteoporosis. We have ordered a lumbar spine X-ray and a bone density (DXA) scan. Our care team will contact you to arrange follow-up with primary care/endocrinology to discuss osteoporosis treatment. Please call us if you have new or worsening back pain, numbness or weakness."
+  }
+]

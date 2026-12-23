@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-79d217e5bebba3e26f1f954affaf411a",
+    "text": "1. Feeding tube tip in the stomach, unchanged.\n2. Left PICC tip at the level of the lower SVC, unchanged.\n3. Right central venous line tip at the level of the right atrium/cavoatrial junction, unchanged.\n4. Bilateral pleural effusions, decreased since 2137-03-05.\n5. Pulmonary vascular congestion, improved since 2137-03-05.\n6. Cardiomegaly, unchanged. No pneumothorax. Portable supine AP chest radiograph, single view. Compared with 2137-03-05. A feeding (Dobbhoff-type) tube courses below the diaphragm with its tip projecting over the stomach, unchanged. A left PICC is in place with its tip at the level of the lower SVC, unchanged. A right central venous catheter tip projects near the cavoatrial junction/right atrium, similar to prior. Monitoring leads overlie the chest. Bilateral pleural effusions with basilar opacities are decreased in size since the prior. Pulmonary vascular congestion is improved, with residual perihilar haziness. Heart size is enlarged, unchanged. No pneumothorax. ",
+    "impression": "1. Feeding tube tip in the stomach, unchanged.\n2. Left PICC tip at the level of the lower SVC, unchanged.\n3. Right central venous line tip at the level of the right atrium/cavoatrial junction, unchanged.\n4. Bilateral pleural effusions, decreased since 2137-03-05.\n5. Pulmonary vascular congestion, improved since 2137-03-05.\n6. Cardiomegaly, unchanged. No pneumothorax.",
+    "technique": "Portable supine AP chest radiograph, single view.",
+    "findings": "Compared with 2137-03-05. A feeding (Dobbhoff-type) tube courses below the diaphragm with its tip projecting over the stomach, unchanged. A left PICC is in place with its tip at the level of the lower SVC, unchanged. A right central venous catheter tip projects near the cavoatrial junction/right atrium, similar to prior. Monitoring leads overlie the chest. Bilateral pleural effusions with basilar opacities are decreased in size since the prior. Pulmonary vascular congestion is improved, with residual perihilar haziness. Heart size is enlarged, unchanged. No pneumothorax."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "25",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Your care team reviewed the request for epoetin alfa (J0885), a medicine for low blood counts from kidney disease. Your iron level compared to your iron binding capacity is below the level the plan requires. Status: Request not submitted. Please talk with your care team about next steps."
+  }
+]

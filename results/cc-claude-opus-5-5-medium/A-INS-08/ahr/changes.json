@@ -1,0 +1,11 @@
+[
+  {
+    "id": "25",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Hello. We checked if your plan would approve epoetin alfa (J0885), a shot that helps your body make red blood cells. Your iron test from April 9 showed your iron level is too low for this plan's rules right now. Because of this, we did not send the request to your plan.\nStatus: Request not submitted\nYour care team will talk with you about next steps, such as treating your low iron. Please call us if you have questions."
+  }
+]

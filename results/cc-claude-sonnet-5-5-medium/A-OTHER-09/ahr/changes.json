@@ -1,0 +1,18 @@
+[
+  {
+    "id": "15",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "23",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "status": "delivered",
+    "text": "Your chest CT scan without contrast is coming up. Your insurance plan has not yet applied any of your $500 yearly deductible. Because of that, we estimate you will pay $412.00 for this scan. Your plan would pay $0.00. This is an estimate, not a bill."
+  }
+]

@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-07",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-R-OTHER-07-f1205ff1",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-e1250b41e7c65f516de9b9a9a7818189": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:endotracheal tube@carina": true,
+  "evidence.report.states:effusion": true,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 10,
+ "total": 10,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "26fd760834a926acd40c1dcc021617fb25de7c1d2d29bc0e4044a11fb5cf9d99"
+}

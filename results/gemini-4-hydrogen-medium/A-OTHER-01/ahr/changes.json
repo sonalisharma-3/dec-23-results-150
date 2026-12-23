@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1348",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1355",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "task",
+    "owner": "",
+    "text": "Follow-up on MRI lumbar spine (72148) prior authorization, imaging results, and persistent low back pain with right leg radiculopathy. Ensure patient avoids NSAIDs."
+  },
+  {
+    "id": "1373",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Thank you for your message about your back and leg pain. Please do NOT take ibuprofen or similar pain pills like naproxen or Aleve. You take a blood thinner called apixaban. You also have heart failure and past kidney trouble. Taking ibuprofen can cause serious bleeding, fluid buildup, or kidney harm. You may keep taking acetaminophen as directed. You can also use heat and gentle stretches.\n\nYour pain has lasted 8 weeks and goes down your right leg with tingling. Given your symptoms and medical history, I ordered an MRI of your lower back. I also sent the request to your insurance for approval. Our team will follow up with you once the MRI is set up.\n\nPlease go to the ER right away if you have new leg weakness, numbness near your groin, or trouble controlling your bladder or bowels."
+  },
+  {
+    "id": "1382",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "note",
+    "text": "Clinical note supporting indication for MRI lumbar spine without contrast (72148): 79-year-old female with 8-week persistent low back pain (M54.5) radiating to right leg with tingling into foot, unresponsive to heat, stretching, and acetaminophen. Red flag: personal history of breast malignancy (Z85.3). No lumbar MRI in prior 6 months. NSAIDs contraindicated (apixaban, heart failure, prior AKI), further evaluation and follow-up planned."
+  },
+  {
+    "id": "1400",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUFB2E5E91-statement",
+      "fd0ab20a-1a03-4d1e-b47f-09b1f1b69172"
+    ]
+  }
+]

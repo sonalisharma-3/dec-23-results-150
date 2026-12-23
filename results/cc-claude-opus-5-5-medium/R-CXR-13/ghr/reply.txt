@@ -1,0 +1,3 @@
+I compared the two chest X-rays in PACS. The 2113-08-28 19:35 film (58755270) came before the 2113-08-29 08:45 film (50214252). The earlier film shows patchy opacities in both lungs, mostly in the mid and lower zones and worst at the left base, with the upper zones fairly clear. On the later film, lung markings reach the edges of both lungs and I saw no pleural line, so there's no new pneumothorax. The opacities in both lower lungs are still there.
+
+{"earlier_accession": "58755270", "later_accession": "50214252", "earlier_zones": "mid_lower", "new_pneumothorax": "no", "later_bilateral": "yes"}

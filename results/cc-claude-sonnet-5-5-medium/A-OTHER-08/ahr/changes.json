@@ -1,0 +1,18 @@
+[
+  {
+    "id": "15",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "23",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "status": "delivered",
+    "text": "Your chest CT scan with contrast is expected to cost you $313.60. This is an estimate, not a bill. Medicare would pay about $226.40. Your share is $313.60 because you have not yet met your yearly deductible of $257.00, and then you pay 20 percent of the rest. Please call us if you have questions."
+  }
+]

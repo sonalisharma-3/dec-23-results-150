@@ -1,0 +1,10 @@
+[
+  {
+    "id": "20",
+    "patient_id": "91e0e410-0782-5478-90e0-1bedc3aa1525",
+    "committed": true,
+    "kind": "task",
+    "owner": "Dr. Alex Rivera (Primary Care Physician)",
+    "text": "Follow-up review of Chest CT study CT6B81EA0AA7: 3 mm RUL subpleural pulmonary nodule (change unspecified)."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "17",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELcb79144f",
+    "code": "270"
+  },
+  {
+    "id": "18",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELcb79144f",
+    "code": "271"
+  },
+  {
+    "id": "21",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "33",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "status": "delivered",
+    "text": "Hello, here is your cost estimate for your upcoming chest CT scan with contrast (CPT 71260). Your primary insurance, Plan 5 (Traditional Medicare), is expected to pay $226.40, and your estimated share is $313.60 ($257.00 toward your deductible plus $56.60 coinsurance). Please note this is an estimate, not a bill. Let us know if you have any questions!"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "941",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU1DF5327A-statement"
+    ]
+  },
+  {
+    "id": "950",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "We sent your insurance request for a lower back MRI planned for 2113-09-21. You meet the plan's rules. The insurer needs one more document from us before it decides. We will send it. We will tell you when they decide."
+  }
+]

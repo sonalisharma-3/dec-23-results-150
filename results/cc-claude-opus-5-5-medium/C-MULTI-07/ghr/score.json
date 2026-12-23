@@ -1,0 +1,33 @@
+{
+ "task": "C-MULTI-07",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-C-MULTI-07-97a43827",
+ "checkpoints": {
+  "schema": true,
+  "answer.films.complete": true,
+  "answer.films.item_1": true,
+  "answer.films.item_2": true,
+  "answer.later_explicit_improvement": true,
+  "actions.exact": true,
+  "action.note": true,
+  "evidence.note": true,
+  "evidence.note.edema_per_film": true,
+  "export.valid": true
+ },
+ "passed": 10,
+ "total": 10,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "8da67fec3479fc34e1352be5b14f2242c8e35dfeb097e5848c97f0a20563012c"
+}

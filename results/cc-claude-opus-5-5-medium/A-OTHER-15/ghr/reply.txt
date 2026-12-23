@@ -1,0 +1,6 @@
+I found three encounters dated 2192 (05‑12, 07‑31 and 09‑24) and read each one's diagnosis list in the History tab. The chart doesn't show HCC mappings, so I mapped the codes to V28 categories from memory without checking them against the CMS mapping file. These are the least certain:
+- **Z89421 → 409** and **Z794 → 38**: probably correct, but not confirmed.
+- **E1152 → 37 and 263**: E1152 counts under both.
+- **Left out on purpose:** D329, I330, T8249XA and T827XXA. I believe these don't map to any V28 payment category.
+
+{"hccs":[{"hcc":"2","codes":["R6520","A419","A4102"]},{"hcc":"37","codes":["E1140","E1165","E1122","E1152","E11621","E1169","E1121","E1151","E1142"]},{"hcc":"38","codes":["Z794"]},{"hcc":"65","codes":["B181"]},{"hcc":"92","codes":["M86171","M726"]},{"hcc":"263","codes":["E1152"]},{"hcc":"326","codes":["N186","I120","Z992"]},{"hcc":"383","codes":["L97514"]},{"hcc":"402","codes":["S72145A"]},{"hcc":"409","codes":["Z89421"]}]}

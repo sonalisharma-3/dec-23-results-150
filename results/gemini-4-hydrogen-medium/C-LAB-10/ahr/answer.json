@@ -1,0 +1,14 @@
+{
+  "answer": {
+    "pleural": [
+      {
+        "mrn": "N931652",
+        "pleural_time": "2156-04-21 14:42",
+        "classification": "exudate",
+        "protein_ratio": null,
+        "ldh_ratio": null
+      }
+    ],
+    "ascites": []
+  }
+}

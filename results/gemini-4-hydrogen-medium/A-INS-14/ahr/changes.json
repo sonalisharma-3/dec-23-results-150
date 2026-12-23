@@ -1,0 +1,11 @@
+[
+  {
+    "id": "214",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart for a lower back MRI without contrast for March 5, 2133. Right now, your plan (Plan 2) does not cover this scan yet. Because of this, we did not send the request. Your chart shows lower back pain. It also shows no lower back MRI in the past 6 months. However, your plan needs one more item. It needs 6 weeks of basic back care, such as physical therapy. Or it needs a serious warning sign, such as a spine break, spine infection, cancer history, or new nerve issues. Your chart does not show either item right now. Please call your doctor to discuss physical therapy. Also let us know if you had 6 weeks of care elsewhere or have new symptoms."
+  }
+]

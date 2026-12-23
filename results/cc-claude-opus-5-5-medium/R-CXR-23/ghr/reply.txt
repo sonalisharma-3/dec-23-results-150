@@ -1,0 +1,11 @@
+I compared the two chest X-rays side by side in PACS. Both were taken on 2140-02-02: accession 53731428 at 05:15 UTC and accession 52420354 at 19:31 UTC.
+
+- **Airspace opacity:** Both lungs show patchy airspace opacity on both exams, so "both".
+- **Mediastinal shift (later image):** The trachea and mediastinum look midline, so "none".
+- **Enteric tube (later image):** The tube runs down the midline, passes below the left hemidiaphragm and ends in the left upper abdomen, consistent with the stomach.
+
+I created no orders and sent no messages.
+
+```json
+{"earlier_accession": "53731428", "later_accession": "52420354", "bilateral": "both", "later_shift": "none", "later_tip": "stomach"}
+```

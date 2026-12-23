@@ -1,0 +1,20 @@
+[
+  {
+    "id": "943",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": []
+  },
+  {
+    "id": "952",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "We reviewed your health plan's rules for the MRI of your lower back (without contrast). Your plan needs to approve this test before it is done. Based on your chart, you meet the plan's rules, so we sent the request to your plan today. The plan has asked us for one more record before it decides. This is not a denial. We will let you know when the plan makes its decision. Please do not schedule the MRI until you hear from us. If you have questions, send us a message."
+  }
+]

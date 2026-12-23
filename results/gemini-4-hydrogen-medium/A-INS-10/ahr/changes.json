@@ -1,0 +1,11 @@
+[
+  {
+    "id": "33",
+    "patient_id": "28776290-4349-56d3-8c13-adc554feabb8",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AU6CFCAB13",
+    "status": "filed",
+    "text": "Denied authorization AU6CFCAB13 qualifies for the SIM-INPT-PRECERT emergency exception: documented ED arrival occurred at 2137-10-08 22:16 UTC, prior to the inpatient admission beginning 2137-10-09 06:51 UTC, so no precertification was required. Appeal for denied authorization AU6CFCAB13 (Patient N931653, INPT-ADMIT, Plan 1 Medicare Advantage). Under policy SIM-INPT-PRECERT, the emergency exception applies because the patient was admitted through the emergency department for an emergency medical condition, for which no precertification is required. Documented ED arrival occurred at 2137-10-08 22:16 UTC (2137-10-08T18:16:00-04:00), prior to the inpatient admission beginning 2137-10-09 06:51 UTC (2137-10-09T02:51:25-04:00). Please overturn the denial for AU6CFCAB13."
+  }
+]

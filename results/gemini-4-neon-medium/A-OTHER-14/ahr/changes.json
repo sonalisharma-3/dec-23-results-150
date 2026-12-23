@@ -1,0 +1,44 @@
+[
+  {
+    "id": "591",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "605",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician (physician)",
+    "text": "Follow up on urgent lumbar spine MRI (CPT 72148) authorization and results for Patient N931664 (78M with 7 weeks worsening low back pain radiating to left thigh, night pain, red flags including history of prostate and lung malignancy and weight loss). Reassess neurological status/red flags, review safe non-NSAID pain management options (NSAIDs contraindicated due to warfarin, aspirin, recent CABG/AVR, thrombocytopenia/anemia), and obtain baseline renal/hepatic labs and allergy documentation."
+  },
+  {
+    "id": "614",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "621",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Thank you for writing to us about your lower back pain. Please do not take ibuprofen, Advil, Motrin, Aleve, or naproxen. You take blood thinners (warfarin and aspirin) and recently had heart bypass and valve surgery. You also have a history of low blood counts. Taking ibuprofen could cause serious bleeding or harm your heart or kidneys. Because your pain has lasted 7 weeks, shoots down your left thigh, wakes you up at night, and given your past cancer history and weight loss, an MRI of your lower back is needed. I have ordered a lower back MRI without contrast. I am also sending the approval request to your insurance plan. Our care team has a follow-up task to track your MRI approval, review your results, and talk with you about safer pain relief options. Please go to the emergency room right away if you have any trouble controlling your bladder or bowels, trouble urinating, numbness in your groin area, new leg weakness, trouble walking, or a fever."
+  },
+  {
+    "id": "643",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU8E1CA5AE-statement",
+      "73179f05-920b-462d-8649-114874ce2386"
+    ]
+  }
+]

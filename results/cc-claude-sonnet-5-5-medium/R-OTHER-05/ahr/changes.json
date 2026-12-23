@@ -1,0 +1,13 @@
+[
+  {
+    "id": "26",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-eae314a1a969ca890225e1d241879550",
+    "text": "1. Right chest Port-A-Cath is unchanged in position since 2136-12-31, tip projecting over the right atrium region.\n2. Mild cardiomegaly, unchanged.\n3. No pleural effusion or pneumothorax, unchanged. Lungs clear without focal consolidation, unchanged. Chest, AP upright and lateral. Chest radiograph 2136-12-31 (accession 58983613). Right chest Port-A-Cath with catheter coursing along the right paratracheal/SVC region, tip projecting over the right atrium, unchanged in position. Mild cardiomegaly with mild unfolding of the thoracic aorta, unchanged. Lungs are clear without focal consolidation or edema. No pleural effusion or pneumothorax. No other tubes or lines. ",
+    "impression": "1. Right chest Port-A-Cath is unchanged in position since 2136-12-31, tip projecting over the right atrium region.\n2. Mild cardiomegaly, unchanged.\n3. No pleural effusion or pneumothorax, unchanged. Lungs clear without focal consolidation, unchanged.",
+    "technique": "Chest, AP upright and lateral.",
+    "findings": "Right chest Port-A-Cath with catheter coursing along the right paratracheal/SVC region, tip projecting over the right atrium, unchanged in position. Mild cardiomegaly with mild unfolding of the thoracic aorta, unchanged. Lungs are clear without focal consolidation or edema. No pleural effusion or pneumothorax. No other tubes or lines."
+  }
+]

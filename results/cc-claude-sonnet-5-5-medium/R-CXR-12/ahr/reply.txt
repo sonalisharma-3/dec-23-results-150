@@ -1,0 +1,3 @@
+```json
+{"earlier_accession":"57648366","later_accession":"56175428","later_ETT":"absent","gastric_tips":"two","earlier_effusion":"absent"}
+```

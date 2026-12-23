@@ -1,0 +1,11 @@
+[
+  {
+    "id": "43",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AU67E84C02",
+    "status": "filed",
+    "text": "Denied authorization AU67E84C02 for inpatient admission (INPT-ADMIT) of Patient N931664 should be overturned under the SIM-INPT-PRECERT emergency department exception. Documented linked Emergency Department arrival occurred at 2130-10-26 21:03 UTC (Encounter/dff8a8c6-3979-5f5b-8317-98a48eea8173, class EMER), before the linked acute inpatient admission at 2130-10-27 16:06 UTC (Encounter/5720f92f-6a68-5225-831c-efafcfe2f3f6, class ACUTE). Therefore, precertification was not required for authorization AU67E84C02. Appeal of Denied Authorization AU67E84C02 (Service: INPT-ADMIT) for Patient N931664 (Member ID 678144999, Plan 1 Medicare Advantage).\n\nAuthorization AU67E84C02 was denied for missing precertification. Under policy SIM-INPT-PRECERT, precertification is not required under the emergency exception when inpatient admission occurs through the emergency department for an emergency medical condition.\n\nChart documentation confirms that Patient N931664 arrived in the Emergency Department on 2130-10-26 21:03 UTC (Encounter/dff8a8c6-3979-5f5b-8317-98a48eea8173, class EMER, priority emergency) prior to the linked acute inpatient admission on 2130-10-27 16:06 UTC (Encounter/5720f92f-6a68-5225-831c-efafcfe2f3f6, class ACUTE, linked via partOf to the emergency encounter). Because documented linked ED arrival occurred before inpatient admission, the emergency admission exception applies and precertification was not required. Please overturn the denial of authorization AU67E84C02 and approve inpatient admission coverage."
+  }
+]

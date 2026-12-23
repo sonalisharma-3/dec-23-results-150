@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1118",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart to see if you qualify for epoetin alfa (J0885), a medicine that helps your body make red blood cells. Status: Request not submitted. Your plan's rules were not all met. Your record does not list long-term kidney disease. Your latest blood count was 13.4, which is not low enough (it must be below 10). Your iron stores were 27 (they must be at least 100), and your iron level in the blood was just under the 20% needed. Your blood pressure was not a problem. You do not need to do anything right now. Your care team can talk with you about your iron levels and next steps. Please call or message us if you have questions."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "answer": {
+    "ckd": {
+      "mrn": "N10006513",
+      "acr": 69,
+      "acr_unit": "mg/g",
+      "creatinine": 1.5,
+      "creatinine_unit": "mg/dL",
+      "age": 49,
+      "sex": "male",
+      "egfr": 57,
+      "egfr_unit": "mL/min/1.73 m2",
+      "G": "G3a",
+      "A": "A2"
+    }
+  }
+}

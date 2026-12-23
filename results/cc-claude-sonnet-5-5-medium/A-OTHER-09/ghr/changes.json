@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "21",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "status": "delivered",
+    "text": "Your chest CT without contrast is estimated to cost you $412.00. Your plan's $500 deductible has not been met yet this year, so you would pay the full allowed amount. This is an estimate, not a bill."
+  }
+]

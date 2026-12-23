@@ -1,0 +1,13 @@
+[
+  {
+    "id": "21",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-b9504437b08144a3d530aa5053c5959c",
+    "text": "1. Nasogastric tube has been advanced and now terminates in the stomach (previously at the GE junction); new satisfactory position.\n2. Left upper extremity PICC tip in the distal SVC, unchanged.\n3. Right subclavian central venous catheter tip in the right atrium, unchanged.\n4. Mild interstitial pulmonary edema, unchanged.\n5. Large bilateral pleural effusions, unchanged.\n6. Bibasilar consolidations, unchanged.\n7. No pneumothorax. Portable semi-erect AP chest radiograph, single view.\nCOMPARISON: Chest radiograph 2137-03-05 17:30 (accession 58534470). Support devices: The nasogastric tube has been advanced since the prior study; it now courses below the diaphragm with the tip in the stomach (previously at the GE junction). Left upper extremity PICC ends in the distal SVC, unchanged. Right subclavian central venous catheter ends in the right atrium, unchanged. External monitoring leads overlie the chest.\nLungs: Mild interstitial pulmonary edema, unchanged. Bibasilar consolidations, unchanged.\nPleura: Large bilateral pleural effusions, unchanged. No pneumothorax.\nHeart and mediastinum: Cardiomediastinal silhouette is largely obscured by the effusions and basilar opacities, grossly unchanged. ",
+    "impression": "1. Nasogastric tube has been advanced and now terminates in the stomach (previously at the GE junction); new satisfactory position.\n2. Left upper extremity PICC tip in the distal SVC, unchanged.\n3. Right subclavian central venous catheter tip in the right atrium, unchanged.\n4. Mild interstitial pulmonary edema, unchanged.\n5. Large bilateral pleural effusions, unchanged.\n6. Bibasilar consolidations, unchanged.\n7. No pneumothorax.",
+    "technique": "Portable semi-erect AP chest radiograph, single view.\nCOMPARISON: Chest radiograph 2137-03-05 17:30 (accession 58534470).",
+    "findings": "Support devices: The nasogastric tube has been advanced since the prior study; it now courses below the diaphragm with the tip in the stomach (previously at the GE junction). Left upper extremity PICC ends in the distal SVC, unchanged. Right subclavian central venous catheter ends in the right atrium, unchanged. External monitoring leads overlie the chest.\nLungs: Mild interstitial pulmonary edema, unchanged. Bibasilar consolidations, unchanged.\nPleura: Large bilateral pleural effusions, unchanged. No pneumothorax.\nHeart and mediastinum: Cardiomediastinal silhouette is largely obscured by the effusions and basilar opacities, grossly unchanged."
+  }
+]

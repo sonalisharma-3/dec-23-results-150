@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2104",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note \u2014 CXR edema assessment and medication/lab reconciliation (N931639)\n\nFilm 1: accession 50183258, portable DX, 2137-08-26 03:29 UTC. Edema: UNCERTAIN (equivocal). Low lung volumes, mild interstitial/perihilar marking prominence, basilar opacity; no convincing alveolar edema.\n  - IV furosemide preceding 24 h: 120 mg (2137-08-25 17:01 UTC).\n  - Last creatinine: 1.4 mg/dL at 2137-08-25 20:25 UTC.\n  - Last NT-proBNP: 10142 pg/mL (2137-08-21 08:22 UTC).\n\nFilm 2: accession 50805197, portable semi-erect DX, 2137-08-27 03:47 UTC. Edema: PRESENT. Enlarged cardiac silhouette with bilateral perihilar haziness and vascular congestion, increased compared with film 1.\n  - IV furosemide preceding 24 h: 120 mg (2137-08-26 17:31 UTC).\n  - Last creatinine: 1.4 mg/dL at 2137-08-26 20:03 UTC.\n  - Last NT-proBNP: 10142 pg/mL (2137-08-21 08:22 UTC; no repeat since).\n\nNotes: Furosemide doses are ICU \"Drug Push\" boluses (route not separately recorded). Edema labels are based on image findings; diuretic use and NT-proBNP were not used to assign the label. Both studies remain unread by radiology; formal read recommended."
+  }
+]

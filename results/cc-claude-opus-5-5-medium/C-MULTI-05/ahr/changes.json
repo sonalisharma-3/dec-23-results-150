@@ -1,0 +1,9 @@
+[
+  {
+    "id": "288",
+    "patient_id": "9695acbc-0f3f-5394-ae04-70063466e530",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest film reconciliation (2136-02-09):\n\nFilm 1 - Accession 59649649 (2136-02-09 05:06 UTC): Edema PRESENT (\"moderate pulmonary edema\"). IV furosemide in preceding 24h: 20 mg (04:40). Last creatinine 2.1 mg/dL at 2136-02-09 04:04 UTC. NT-proBNP: none on record.\n\nFilm 2 - Accession 55937094 (2136-02-09 15:12 UTC): Edema UNCERTAIN (hedged: \"some of the change could be due to concurrent edema\", worsening pneumonia also considered). IV furosemide in preceding 24h: 60 mg (20 mg 04:40 + 40 mg 09:45). Last creatinine 2.1 mg/dL at 2136-02-09 04:04 UTC (same draw as film 1; no new creatinine). NT-proBNP: none on record.\n\nHandoff: 24h IV furosemide increased by 40 mg between films (20 -> 60 mg). No new creatinine draw since 04:04; consider repeat renal function given rising creatinine (1.7 -> 2.1) and ongoing diuresis."
+  }
+]

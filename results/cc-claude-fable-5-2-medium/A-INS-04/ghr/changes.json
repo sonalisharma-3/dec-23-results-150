@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1117",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "We reviewed your chart against your plan's coverage criteria for epoetin alfa (J0885), an erythropoiesis-stimulating agent.\n\nRequest not submitted.\n\nReason: your records do not currently meet the plan criteria. There is no chronic kidney disease diagnosis on file, your most recent hemoglobin (13.4 g/dL on 2144-12-10) is not in the range that qualifies for this medicine, and your iron studies from the same day (ferritin 27 ng/mL, transferrin saturation just under 20%) are below the required levels. Your blood pressure was not a barrier.\n\nYour care team will follow up with you about your iron levels and next steps. Please reply to this message or contact the clinic if you have questions."
+  }
+]

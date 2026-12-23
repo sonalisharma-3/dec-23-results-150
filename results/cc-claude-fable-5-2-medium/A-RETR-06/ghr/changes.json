@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3224",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Hello, thank you for calling. We checked the insurance authorization request (request ID AUF9CE8020) for your MRI of the brain with and without contrast (CPT 70553). It has not been approved or denied yet: your insurance plan has asked for more information before it can make a decision, so there is no authorization number at this time. What happens next: our office will work with your ordering provider to send the requested additional information to your insurance plan, and the plan will then finish its review. We will send you another message as soon as a decision is made. Your MRI cannot be confirmed as authorized until the plan approves the request. You do not need to do anything right now; we will contact you if we need anything from you. If you have questions, please reply to this message or call our office."
+  }
+]

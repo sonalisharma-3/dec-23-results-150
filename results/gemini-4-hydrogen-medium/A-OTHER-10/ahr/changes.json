@@ -1,0 +1,54 @@
+[
+  {
+    "id": "20",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELbeaed69d",
+    "code": "270"
+  },
+  {
+    "id": "21",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELbeaed69d",
+    "code": "271"
+  },
+  {
+    "id": "24",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELfc77e3af",
+    "code": "270"
+  },
+  {
+    "id": "25",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELfc77e3af",
+    "code": "271"
+  },
+  {
+    "id": "28",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "estimate",
+    "code": "72148"
+  },
+  {
+    "id": "40",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "message",
+    "recipient": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "status": "delivered",
+    "text": "Hello, we checked your insurance benefits for your upcoming MRI of the lower back without contrast. Your primary insurance plan will pay $240.00, and your secondary Medicaid plan will pay $410.00. Because you have Medicaid as your secondary coverage, you will not be billed for any remaining balance. Your share is $0.00. Please let us know if you have any questions."
+  }
+]

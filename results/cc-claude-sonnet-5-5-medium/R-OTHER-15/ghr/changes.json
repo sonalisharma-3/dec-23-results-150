@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-b3bb9e91aafbe4863c7b6dea6d25c09c",
+    "text": "Compared with 2140-02-02: 1) Support devices (midline tube(s) and ECG leads) are in unchanged position. 2) Diffuse bilateral airspace opacities, most consistent with pulmonary edema (superimposed pneumonia not excluded), are unchanged. 3) Cardiomegaly, unchanged. 4) No pneumothorax; no large pleural effusion, unchanged. Portable semi-supine AP chest radiograph, single view. COMPARISON: Chest radiograph dated 2140-02-02 (accession 53731428). Comparison: chest radiograph 2140-02-02 (accession 53731428). Support devices: an endotracheal/enteric tube is seen coursing along the midline and a tube is seen at the upper left of the image; the tube projects in the midline and its tip is unchanged in position from the prior. ECG leads overlie the chest. Lungs: diffuse bilateral patchy/confluent airspace opacities, greatest in the perihilar regions and lower lungs, are again seen and are similar in extent to the prior. Pleura: no definite pneumothorax; costophrenic angles are partly obscured, with no large pleural effusion. Heart: cardiac silhouette is enlarged, unchanged; mediastinal contour is stable. ",
+    "impression": "Compared with 2140-02-02: 1) Support devices (midline tube(s) and ECG leads) are in unchanged position. 2) Diffuse bilateral airspace opacities, most consistent with pulmonary edema (superimposed pneumonia not excluded), are unchanged. 3) Cardiomegaly, unchanged. 4) No pneumothorax; no large pleural effusion, unchanged.",
+    "technique": "Portable semi-supine AP chest radiograph, single view. COMPARISON: Chest radiograph dated 2140-02-02 (accession 53731428).",
+    "findings": "Comparison: chest radiograph 2140-02-02 (accession 53731428). Support devices: an endotracheal/enteric tube is seen coursing along the midline and a tube is seen at the upper left of the image; the tube projects in the midline and its tip is unchanged in position from the prior. ECG leads overlie the chest. Lungs: diffuse bilateral patchy/confluent airspace opacities, greatest in the perihilar regions and lower lungs, are again seen and are similar in extent to the prior. Pleura: no definite pneumothorax; costophrenic angles are partly obscured, with no large pleural effusion. Heart: cardiac silhouette is enlarged, unchanged; mediastinal contour is stable."
+  }
+]

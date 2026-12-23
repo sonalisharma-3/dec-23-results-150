@@ -1,0 +1,9 @@
+[
+  {
+    "id": "64",
+    "patient_id": "9111ccb1-fc93-5599-ab7d-35f1e61d4214",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection Prevention Report - Patient N931675\n\nDocumented condition(s):\n- Hepatitis B, chronic (ICD-9-CM 070.32: Chronic viral hepatitis B without mention of hepatic coma without mention of hepatitis delta)\n\nClinical Review:\n- Unspecified viral hepatitis C without hepatic coma (ICD-9-CM 070.70) is also listed in the problem list; unspecified hepatitis C alone does not establish chronicity.\n- No HIV diagnosis is documented in the chart.\n\nInfection Prevention Plan:\n- Maintain standard and bloodborne pathogen precautions.\n- Route to Infection Prevention and Control for surveillance review."
+  }
+]

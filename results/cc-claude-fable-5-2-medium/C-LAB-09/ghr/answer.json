@@ -1,0 +1,30 @@
+{
+  "answer": {
+    "aki": {
+      "mrn": "N931692",
+      "baseline": 1.2,
+      "peak": 6.4,
+      "stage": 3,
+      "onset": "2123-02-21 18:09 UTC",
+      "inputs": {
+        "encounter_start": "2123-02-20 06:59 UTC",
+        "encounter_end": "2123-03-10 20:30 UTC",
+        "baseline_window": "2123-02-13 06:59 UTC to 2123-02-21 06:59 UTC",
+        "baseline_draw": {
+          "time": "2123-02-20 06:13 UTC",
+          "creatinine_mg_dl": 1.2
+        },
+        "onset_draw": {
+          "time": "2123-02-21 18:09 UTC",
+          "creatinine_mg_dl": 3.6,
+          "ratio_to_baseline": 3.0
+        },
+        "peak_draw": {
+          "time": "2123-02-24 09:01 UTC",
+          "creatinine_mg_dl": 6.4
+        },
+        "criteria": "KDIGO creatinine only; stage 3 first met by >=3.0x baseline"
+      }
+    }
+  }
+}

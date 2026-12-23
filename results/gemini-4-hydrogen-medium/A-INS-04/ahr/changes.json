@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1124",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your recent lab results and health records for epoetin alfa (code J0885).\n\nRequest not submitted\n\nYour care team did not send an insurance approval request for J0885 because your recent blood counts and iron levels do not meet the plan's rules for this medicine, and your plan does not require prior approval for it.\n\nPlease reach out if you have any questions."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "134",
+    "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection Prevention Report\nPatient: N931707\n\nDocumented Conditions:\n- HIV infection (ICD-10-CM: B20, Z21; ICD-9-CM: V08)\n- Hepatitis C, chronic (ICD-9-CM: 07054 - Chronic hepatitis C without mention of hepatic coma)\n\nInfection Prevention Measures:\n- Maintain Standard Precautions and bloodborne pathogen precautions.\n- Notify Infection Prevention and Control for surveillance and follow-up."
+  }
+]

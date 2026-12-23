@@ -1,0 +1,33 @@
+[
+  {
+    "id": "887",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "892",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "897",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination / Bone Health & Endocrinology",
+    "text": "Coordinate endocrinology and primary care follow-up for patient N931683 after acute L3 osteoporotic vertebral compression fracture (2177-10-30). Ensure completion of follow-up upright lumbar spine radiographs (CPT 72100) at 6-12 weeks and DXA bone density scan (CPT 77080), and arrange specialist review to initiate renally safe osteoporosis pharmacotherapy given Stage 3 CKD, recent AKI, and warfarin anticoagulation."
+  },
+  {
+    "id": "907",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Hello, I am writing to follow up on your lower back (L3) spine fracture from October 30, 2177. This break is linked to bone thinning (osteoporosis). We want to protect your bones and help prevent another break. I have ordered two tests for you. First, you will need a follow-up lower back X-ray in 6 to 12 weeks to check healing. Second, you will need a bone density scan (DXA) to check your bone strength. Because you also have kidney disease and take a blood thinner, our care team will help set up follow-up with your primary doctor and a bone health specialist. They will help pick a safe bone medicine for you. Please contact us right away if your back pain gets worse, or if you have new leg weakness, numbness, or bowel or bladder changes."
+  }
+]

@@ -1,0 +1,8 @@
+```json
+{
+  "ed_arrival": null,
+  "admitted": "2159-06-06 07:15",
+  "exception_applies": false,
+  "appealed": false
+}
+```

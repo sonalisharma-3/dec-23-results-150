@@ -1,0 +1,13 @@
+[
+  {
+    "id": "35",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-63d8b37cc2217b89187712140d2e2c85",
+    "text": "1. Right PICC (tip in right atrium on prior) is no longer seen - removed. No support devices; external ECG leads only. 2. Persistent diffuse bilateral pulmonary edema, no significant change since 2140-01-27. 3. Unchanged cardiomegaly. No pneumothorax or definite pleural effusion. The right PICC seen on the prior study (tip in the right atrium) is no longer visualized; it has been removed. No other tubes, lines or catheters are present; overlying lines are external ECG leads and cables. Diffuse bilateral airspace and interstitial opacities consistent with pulmonary edema persist, similar to the prior study. No definite pleural effusion or pneumothorax. Cardiomegaly is unchanged. Portable AP chest radiograph. TECHNIQUE: Portable AP chest radiograph.\nCOMPARISON: Chest radiograph 2140-01-27 (accession 54897888).\nFINDINGS: Right PICC from the prior is no longer visible. Persistent diffuse bilateral pulmonary edema. Cardiomegaly unchanged. No pneumothorax.\nIMPRESSION: Right PICC removed; no support devices. Persistent bilateral pulmonary edema, unchanged. ",
+    "impression": "1. Right PICC (tip in right atrium on prior) is no longer seen - removed. No support devices; external ECG leads only. 2. Persistent diffuse bilateral pulmonary edema, no significant change since 2140-01-27. 3. Unchanged cardiomegaly. No pneumothorax or definite pleural effusion.",
+    "technique": "Portable AP chest radiograph.",
+    "findings": "The right PICC seen on the prior study (tip in the right atrium) is no longer visualized; it has been removed. No other tubes, lines or catheters are present; overlying lines are external ECG leads and cables. Diffuse bilateral airspace and interstitial opacities consistent with pulmonary edema persist, similar to the prior study. No definite pleural effusion or pneumothorax. Cardiomegaly is unchanged."
+  }
+]

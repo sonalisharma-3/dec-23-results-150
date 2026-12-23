@@ -1,0 +1,11 @@
+[
+  {
+    "id": "34",
+    "patient_id": "22a3e422-663a-561c-b305-a0c04bf42235",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AUD9D8850D",
+    "status": "filed",
+    "text": "Denial of AUD9D8850D for missing precertification is incorrect because documented ED arrival (2172-03-13 00:52 UTC) occurred before inpatient admission (2172-03-13 05:46 UTC). Under policy SIM-INPT-PRECERT, emergency department admissions are exempt from precertification. Appeal of denied authorization AUD9D8850D for Patient N931714 (service: INPT-ADMIT). Documented Emergency Department arrival occurred at 2172-03-13 00:52 UTC (Encounter a5abbf72-4903-5bde-b63b-0b1568b4c7da), prior to the inpatient admission at 2172-03-13 05:46 UTC (Encounter ffce7398-83de-5c56-833d-dfcb02d1abac). Per policy SIM-INPT-PRECERT, admission through the emergency department is exempt from precertification. Please overturn the denial for AUD9D8850D."
+  }
+]

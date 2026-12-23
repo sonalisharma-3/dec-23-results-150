@@ -1,0 +1,1 @@
+{"pleural":[{"mrn":"N931651","pleural_time":"2125-03-20 17:50","classification":"exudate","protein_ratio":0.87,"ldh_ratio":1.91,"missing":[]}],"ascites":[]}

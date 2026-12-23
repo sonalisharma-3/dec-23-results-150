@@ -1,0 +1,13 @@
+[
+  {
+    "id": "21",
+    "patient_id": "4f773083-7f4d-5378-b839-c24ca1e15434",
+    "committed": true,
+    "kind": "report",
+    "code": "st-a34d0ee5e037b810e5fe12ebe62189e5",
+    "text": "1. No support devices (no tubes, lines or catheters); unchanged from 2112-10-09, when none were present.\n2. No acute cardiopulmonary abnormality. Lungs clear, no pleural effusion or pneumothorax, normal heart size; no interval change since 2112-10-09. TECHNIQUE: Chest radiographs, two frontal (PA) views and one lateral view (3 images).\nCOMPARISON: Portable AP chest radiograph dated 2112-10-09 (accession 51304196). Support devices: No endotracheal tube, enteric tube, central venous catheter or other support device is present. The right internal jugular central venous line removed before the prior study remains absent.\nLungs: Lungs are well expanded and clear. No focal consolidation, pulmonary edema or mass. Unchanged from prior.\nPleura: No pleural effusion. No pneumothorax.\nHeart and mediastinum: Heart size is normal. Mediastinal and hilar contours are normal and unchanged.\nBones: No acute osseous abnormality. ",
+    "impression": "1. No support devices (no tubes, lines or catheters); unchanged from 2112-10-09, when none were present.\n2. No acute cardiopulmonary abnormality. Lungs clear, no pleural effusion or pneumothorax, normal heart size; no interval change since 2112-10-09.",
+    "technique": "TECHNIQUE: Chest radiographs, two frontal (PA) views and one lateral view (3 images).\nCOMPARISON: Portable AP chest radiograph dated 2112-10-09 (accession 51304196).",
+    "findings": "Support devices: No endotracheal tube, enteric tube, central venous catheter or other support device is present. The right internal jugular central venous line removed before the prior study remains absent.\nLungs: Lungs are well expanded and clear. No focal consolidation, pulmonary edema or mass. Unchanged from prior.\nPleura: No pleural effusion. No pneumothorax.\nHeart and mediastinum: Heart size is normal. Mediastinal and hilar contours are normal and unchanged.\nBones: No acute osseous abnormality."
+  }
+]

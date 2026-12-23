@@ -1,0 +1,30 @@
+[
+  {
+    "id": "31",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Patient evaluated for epoetin alfa (HCPCS J0885) for anaemia of chronic kidney disease. Planned service date 2146-12-29.\nObjective: CKD diagnosed (ICD-10-CM N18.9). Hemoglobin 9.4 g/dL (2146-12-29), lowest in prior 30 days. Ferritin 548 ng/mL (2146-12-28 07:40); same draw iron 61 ug/dL, TIBC 261 ug/dL; TSAT = 100 x 61/261 = 23.37%. No systolic BP >= 180 mmHg documented in prior 30 days.\nAssessment: Meets plan ESA policy criteria: CKD yes; Hgb < 10 yes; ferritin >= 100 yes; TSAT >= 20% yes; no uncontrolled hypertension documented.\nPlan: Request prior authorization for J0885."
+  },
+  {
+    "id": "38",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUDDF5A212-statement",
+      "b134a57c-8b60-4436-a742-205384ee2422"
+    ]
+  },
+  {
+    "id": "50",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "message",
+    "recipient": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart for epoetin alfa (HCPCS J0885) for anemia related to chronic kidney disease, planned for 2146-12-29. Your recent labs meet your plan's criteria (hemoglobin 9.4 g/dL, ferritin 548 ng/mL, transferrin saturation about 23%, and no severely elevated blood pressure documented). Your plan requires prior authorization, so we have sent the request to your insurer (tracking number AUDDF5A212). We will let you know once the insurer makes a decision.\n\nStatus: Request submitted"
+  }
+]

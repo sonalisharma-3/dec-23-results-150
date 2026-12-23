@@ -1,0 +1,9 @@
+[
+  {
+    "id": "3514",
+    "patient_id": "8d7b633e-0f92-5448-a56d-36c69210e860",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary for outside nephrology clinic (times UTC).\nSerum creatinine: 2.5 mg/dL at 2174-12-21 15:15; 2.6 mg/dL at 2175-02-14 22:05; 2.5 mg/dL at 2175-04-09 17:05.\nMost recent serum potassium: 5.1 mEq/L at 2175-04-09 17:05.\nCreatinine trend: stable (latest minus earliest = 0.0 mg/dL)."
+  }
+]

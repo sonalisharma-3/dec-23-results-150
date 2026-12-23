@@ -1,0 +1,10 @@
+I compared both chest films in PACS, ordered by their study dates.
+
+- **Order:** Accession 52437868 was taken 2137-03-09 20:29 UTC, so it is the earlier film. Accession 57607776 was taken 2137-08-05 11:14 UTC, so it is the later one.
+- **Earlier feeding catheter:** It runs below the diaphragm and its weighted tip sits in the left upper abdomen, which is the stomach.
+- **Later film, feeding catheter:** No tube crosses into the stomach. The one line I could see runs from the right side of the neck down beside the spine and stops in the chest. That looks like a central venous line rather than a feeding tube.
+- **Later film, effusion:** The right lung base is hazy and blunted. On the left the diaphragm outline over the stomach gas is clear, so the right effusion is the larger one. This is a visual read of a single portable film, so treat it as moderately confident.
+
+```json
+{"earlier_accession": "52437868", "later_accession": "57607776", "earlier_tip": "stomach", "later_tube": "absent", "larger_effusion": "right"}
+```

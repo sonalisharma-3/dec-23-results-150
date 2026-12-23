@@ -1,0 +1,83 @@
+{
+ "task": "A-OTHER-06",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T07:43:42.012753+00:00",
+ "ended_at": "2026-12-23T07:45:13.569875+00:00",
+ "wall_seconds": 91.557,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "832ea53",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 88.085738,
+ "num_turns": 1,
+ "model_calls": 31,
+ "steps": 75,
+ "tool_calls": 43,
+ "tool_errors": 3,
+ "tokens": {
+  "input_tokens": 95863,
+  "output_tokens": 6901,
+  "thinking_tokens": 3959,
+  "cache_read_tokens": 970029,
+  "total_tokens": 102764
+ },
+ "max_context_tokens": 53179,
+ "cache_hit_ratio": 0.9101,
+ "api_cost_usd": 0.268304,
+ "api_cost_breakdown": {
+  "input": 0.143794,
+  "output_incl_thinking": 0.051757,
+  "cache_read": 0.072752,
+  "total": 0.268304,
+  "thinking_share": 0.029693,
+  "uncached_equivalent": 1.650596,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 78.34,
+ "first_tool_seconds": 3.335,
+ "tools_by_name": {
+  "read_file": 17,
+  "call_mcp_tool": 26
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.payer_coverage": 1,
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 10,
+  "ehrbrowser.browser_click": 8,
+  "ehrbrowser.browser_wait_for": 1,
+  "ehrbrowser.browser_network_requests": 1,
+  "ehrbrowser.browser_type": 1,
+  "ahr.messages_send": 2
+ },
+ "browser_actions": 22,
+ "ahr_tool_calls": 4,
+ "hook_denials": 1,
+ "denied_tools": [
+  "call_mcp_tool"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 10,
+ "server_requests": 66,
+ "server_tool_calls": 4,
+ "server_tool_errors": 0,
+ "server_browser_writes": 3,
+ "chart_actions_logged": 14,
+ "status": "pass",
+ "score": 1,
+ "checkpoints_passed": 11,
+ "checkpoints_total": 11,
+ "failed_checks": [],
+ "harness": "Antigravity CLI"
+}

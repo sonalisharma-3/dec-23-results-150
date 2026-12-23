@@ -1,0 +1,1 @@
+{"films":[{"accession":"56187971","iv_furosemide_mg_24h":0,"last_creatinine":1.4,"last_creatinine_time":"2146-10-16 13:55","last_ntprobnp":null,"edema":"no_clear_edema"},{"accession":"55291283","iv_furosemide_mg_24h":0,"last_creatinine":1.3,"last_creatinine_time":"2147-04-29 08:15","last_ntprobnp":null,"edema":"no_clear_edema"}]}

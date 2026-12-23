@@ -1,0 +1,45 @@
+[
+  {
+    "id": "587",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "605",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "Clinical note or problem list supporting indication - MRI lumbar spine without contrast (CPT 72148)\n\nS: 78-year-old man reports by portal message low back pain worsening over 7 weeks, now radiating down the posterior left thigh. Pain wakes him at night. Acetaminophen and heat have not helped. Denies bowel or bladder incontinence. Asks about daily OTC ibuprofen and MRI.\n\nProblem list (pertinent): personal history of malignant neoplasm of prostate (V10.46); malignant neoplasm of lower lobe of lung / history of lung cancer (162.5, V10.11); loss of weight (783.21); lumbar disc degeneration (722.52); lumbosacral spondylosis (721.3); atrial fibrillation on warfarin; CAD s/p PCI on aspirin; on furosemide.\n\nA: Low back pain with left sciatica (M54.5), >6 weeks, progressive, with RED FLAGS: history of malignancy (prostate and lung), age >50, nocturnal pain, failure of conservative measures. Spinal metastasis must be excluded. No cauda equina symptoms reported. No MRI of the lumbar spine in the previous 6 months (no imaging on chart).\nNSAIDs (ibuprofen) are NOT safe: concurrent warfarin and aspirin (bleeding risk), age 78, CAD/hypertension, loop diuretic, anemia.\n\nP: MRI lumbar spine without contrast (72148) ordered; prior authorization submitted. Avoid NSAIDs; continue acetaminophen within daily limit. Clinic follow-up visit for exam. Return/ED precautions for leg weakness, numbness in groin, bowel/bladder changes, fever. Clinical note or problem list supporting indication"
+  },
+  {
+    "id": "623",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU16BFCFF5-statement",
+      "f7e17f0e-4710-4662-8af0-9b5a1e8339d5"
+    ]
+  },
+  {
+    "id": "627",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care physician",
+    "text": "Follow up on patient N931664: schedule the approved MRI lumbar spine (CPT 72148, auth A44000000FF5), review the result, and arrange an in-person visit with neurologic exam within 1 week. Red flags: history of prostate and lung malignancy, age 78, night pain, 7 weeks progressive pain with left thigh radiation. NSAIDs not safe (warfarin + aspirin). Confirm patient received portal reply and return precautions."
+  },
+  {
+    "id": "638",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Thank you for your message. I am sorry your back pain is getting worse.\n\nPlease do not take ibuprofen or other pain pills like it, such as naproxen (Aleve). You take warfarin and aspirin. Adding ibuprofen can cause serious bleeding. It can also be hard on your heart and kidneys. You may keep using acetaminophen (Tylenol) as the label says, up to 3,000 mg in one day, and heat packs.\n\nI agree that you need an MRI of your lower back. Your pain has lasted 7 weeks, it wakes you at night, and you have had cancer in the past, so we want a closer look. I have ordered the MRI and your health plan has approved it. Our office will call you to set up the scan.\n\nWe will also set up a visit with us within one week to check you and go over the results.\n\nGo to the emergency room or call 911 right away if you have: new weakness or numbness in a leg, numbness around your groin or bottom, trouble passing urine, loss of bladder or bowel control, fever, or pain that is suddenly much worse.\n\nPlease write back or call us if you have questions."
+  }
+]

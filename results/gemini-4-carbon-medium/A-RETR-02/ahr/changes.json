@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2760",
+    "patient_id": "568cb149-804c-59e8-bdf5-816e8151cd22",
+    "committed": true,
+    "kind": "note",
+    "text": "Records Summary Note - Outside Nephrology Clinic Follow-Up\nPatient: N931730\n\nRecent Laboratory Results (Collection Times in UTC):\n\nSerum Creatinine (three most recent results):\n- 2196-06-22 09:37 UTC: 1.2 mg/dL (Reference range: 0.5 - 1.2 mg/dL)\n- 2196-06-21 10:10 UTC: 1.3 mg/dL (Reference range: 0.5 - 1.2 mg/dL)\n- 2196-06-21 03:55 UTC: 1.3 mg/dL (Reference range: 0.5 - 1.2 mg/dL)\n\nCreatinine Trend: stable (latest result 1.2 mg/dL at 2196-06-22 09:37 UTC vs earliest of the three 1.3 mg/dL at 2196-06-21 03:55 UTC; change of -0.1 mg/dL, within +/- 0.3 mg/dL threshold).\n\nSerum Potassium (most recent result):\n- 2196-06-22 09:37 UTC: 3.6 mEq/L (Reference range: 3.3 - 5.1 mEq/L)"
+  }
+]

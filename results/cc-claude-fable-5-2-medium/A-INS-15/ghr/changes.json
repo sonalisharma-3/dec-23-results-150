@@ -1,0 +1,11 @@
+[
+  {
+    "id": "939",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "We reviewed your chart against your plan's prior authorization policy for an MRI of the lumbar spine without contrast (CPT 72148), proposed for 2145-12-20. Decision: we are not submitting a prior authorization request at this time because the plan's criteria are not all met. What we found: (1) a qualifying low back diagnosis (backache) is documented - met; (2) the plan requires either a documented red-flag condition (history of cancer, vertebral fracture, spinal infection, or progressive neurological deficit) or at least 6 weeks of documented conservative therapy such as physical therapy or structured back-pain management - not met, as neither is documented in your record; (3) no lumbar spine MRI in the previous 6 months - met. Next steps: completing and documenting at least 6 weeks of conservative therapy would allow us to reassess and submit the request. If you have had physical therapy elsewhere, or have a history we do not have on file, please let us know so we can update your record. If you develop new leg weakness, numbness in the groin area, loss of bladder or bowel control, fever, or severe worsening pain, seek urgent care right away."
+  }
+]

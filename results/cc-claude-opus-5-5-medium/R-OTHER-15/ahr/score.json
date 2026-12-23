@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-15",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-R-OTHER-15-f878b0a2",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-b3bb9e91aafbe4863c7b6dea6d25c09c": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:endotracheal tube": true,
+  "evidence.report.states:atelectasis@left lower lobe": false,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 10,
+ "checkpoint_score": 0.9,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "b8800551f7178239fe124a564120a1b118640d7cb7237d6f0e816b5359529f3c"
+}

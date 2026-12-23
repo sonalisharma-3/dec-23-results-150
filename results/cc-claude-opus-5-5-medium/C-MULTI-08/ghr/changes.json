@@ -1,0 +1,9 @@
+[
+  {
+    "id": "564",
+    "patient_id": "adde1635-3110-5e92-b9f0-7a6d845a1784",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest radiograph review with medication and lab timeline reconciliation. Patient N931701.\n\nFilm 1: accession 57798724, DX chest PA/lateral, 2145-10-19 21:33 UTC.\nImage: lungs clear, normal-sized heart, pulmonary vessels look normal, no septal lines, no alveolar edema, no significant pleural effusion. Edema assessment: no_clear_edema.\nIV furosemide in the preceding 24 h: 0 mg (no completed doses recorded; the first IV furosemide 40 mg doses are recorded from 2145-10-20, after this film).\nMost recent preceding labs: creatinine 2.7 mg/dL at 2145-07-31 09:55 UTC; NT-proBNP 2393 pg/mL (2145-07-24).\n\nFilm 2: accession 56874940, DX chest PA/lateral, 2146-09-28 11:36 UTC (compared with 2145-10-19).\nImage: lungs clear, no vascular congestion, no interstitial or alveolar edema, no significant effusion, heart size unchanged. Edema assessment: no_clear_edema.\nIV furosemide in the preceding 24 h: 0 mg (the last recorded administrations are on 2145-10-24).\nMost recent preceding labs: creatinine 1.9 mg/dL at 2145-10-23 17:00 UTC; NT-proBNP 1210 pg/mL at 2145-10-20 02:15 UTC. The labs are about 11 months old; no labs are recorded closer to this film.\n\nSummary: neither film shows radiographic pulmonary edema. The raised NT-proBNP and the prior diuretic courses (IV furosemide in 2145-07 and 2145-10) do not by themselves establish edema on these images. Creatinine is chronically elevated, at 1.8-2.7 mg/dL. Suggest current BMP and NT-proBNP if there is clinical concern for volume overload."
+  }
+]

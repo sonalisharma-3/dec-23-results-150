@@ -1,0 +1,9 @@
+[
+  {
+    "id": "288",
+    "patient_id": "9695acbc-0f3f-5394-ae04-70063466e530",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: Chest report reconciliation. Accession 59649649 (CXR 02:06 050642Z): edema present (moderate pulmonary edema); IV furosemide 20 mg in preceding 24h; last creatinine 2.1 mg/dL (2136-02-09 04:04 UTC); NT-proBNP not available. Accession 55937094 (AP chest 15:12): edema uncertain (\"could be due to concurrent edema\", hedged); IV furosemide 60 mg in preceding 24h (+40 mg); same creatinine 2.1 (no new draw); NT-proBNP not available."
+  }
+]

@@ -1,0 +1,83 @@
+{
+ "task": "R-CXR-06",
+ "arm": "ghr",
+ "model": "cc-claude-sonnet-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T19:33:37.471916+00:00",
+ "ended_at": "2026-12-23T19:35:05.817263+00:00",
+ "wall_seconds": 88.345,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 86.14,
+ "num_turns": 24,
+ "model_calls": 22,
+ "steps": 45,
+ "tool_calls": 23,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 44,
+  "output_tokens": 2758,
+  "thinking_tokens": 827,
+  "cache_read_tokens": 423493,
+  "total_tokens": 2802,
+  "cache_write_tokens": 24966
+ },
+ "max_context_tokens": 30346,
+ "cache_hit_ratio": 0.9999,
+ "api_cost_usd": 0.169881,
+ "api_cost_breakdown": {
+  "input": 8.8e-05,
+  "output_incl_thinking": 0.02758,
+  "cache_read": 0.042349,
+  "cache_write": 0.099864,
+  "total": 0.169881,
+  "prices_per_mtok": {
+   "input": 2.0,
+   "output": 10.0,
+   "cache_read": 0.1
+  }
+ },
+ "tokens_per_second": 32.02,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 23
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 2,
+  "ehrbrowser.browser_wait_for": 1,
+  "ehrbrowser.browser_select_option": 1,
+  "ehrbrowser.browser_take_screenshot": 8,
+  "ehrbrowser.browser_click": 2,
+  "ehrbrowser.browser_mouse_click_xy": 6,
+  "ehrbrowser.browser_mouse_wheel": 1,
+  "ehrbrowser.browser_mouse_drag_xy": 1
+ },
+ "browser_actions": 23,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 8,
+ "screenshot_files": 8,
+ "page_snapshots": 2,
+ "server_requests": 68,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 4,
+ "chart_actions_logged": 6,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 6,
+ "checkpoints_total": 8,
+ "failed_checks": [
+  "answer.later_inspiration",
+  "answer.later_tip"
+ ],
+ "harness": "Claude Code"
+}

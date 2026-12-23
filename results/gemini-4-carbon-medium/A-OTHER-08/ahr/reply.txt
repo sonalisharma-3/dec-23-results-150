@@ -1,0 +1,6 @@
+{
+  "primary_pays": 226.40,
+  "secondary_pays": null,
+  "patient_owes": 313.60,
+  "message_sent": true
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "25",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Hello. We checked your health plan's rules for epoetin alfa (J0885), a medicine for low red blood cells. Your blood tests show your iron level is too low to meet the plan's rules right now. Your iron saturation was about 11 percent, and the plan needs at least 20 percent. Your other checks met the rules. Your care team will talk with you about treating the low iron first and then checking again.\n\nStatus: Request not submitted"
+  }
+]

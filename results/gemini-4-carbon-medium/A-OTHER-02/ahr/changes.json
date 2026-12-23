@@ -1,0 +1,36 @@
+[
+  {
+    "id": "21",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELf307e21a",
+    "code": "270"
+  },
+  {
+    "id": "22",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELf307e21a",
+    "code": "271"
+  },
+  {
+    "id": "29",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "49",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "message",
+    "recipient": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "status": "delivered",
+    "text": "Hello, your estimated out-of-pocket cost for your scheduled chest CT scan is $508.00 after insurance. This good faith estimate is based on your current plan benefits and yearly deductible, and it is not a bill. Please reach out to our office if you have any questions."
+  }
+]

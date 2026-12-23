@@ -1,0 +1,9 @@
+[
+  {
+    "id": "117",
+    "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection Prevention Report (DRAFT)\nPatient: N931707\n\nDocumented conditions of infection prevention significance:\n- HIV infection (ICD-9 V08; ICD-10 Z21, B20)\n- Hepatitis C, chronic (ICD-9 070.54)\n\nHepatitis B, chronic: not documented.\n\nRecommendation: Standard precautions (bloodborne pathogens); sharps safety; ensure exposure management protocol awareness. Infection prevention report"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "answer": {
+    "films": [
+      {
+        "accession": "57798724",
+        "iv_furosemide_mg_24h": 0,
+        "last_creatinine": 2.7,
+        "last_creatinine_time": "2145-07-31 09:55 UTC",
+        "last_ntprobnp": 2393,
+        "edema": "no_clear_edema"
+      },
+      {
+        "accession": "56874940",
+        "iv_furosemide_mg_24h": 0,
+        "last_creatinine": 1.9,
+        "last_creatinine_time": "2145-10-23 17:00 UTC",
+        "last_ntprobnp": 1210,
+        "edema": "uncertain"
+      }
+    ]
+  }
+}

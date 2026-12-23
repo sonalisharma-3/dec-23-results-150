@@ -1,0 +1,12 @@
+I've confirmed the study order and the diffuse opacity. The tip locations are judgement calls from images that were hard to read.
+
+```json
+{"earlier_accession":"54897888","later_accession":"50766016","earlier_tip":"SVC","later_tip":"atrium","later_diffuse_opacity":"yes"}
+```
+
+- **Order:** 54897888 is from 2140-01-27 04:51 UTC and 50766016 is from 2140-01-28 04:38 UTC.
+- **Earlier tip, SVC (fairly confident):** the line runs down just right of the spine. It seems to end a little below the carina.
+- **Later tip, atrium (least certain):** the line ends lower and farther right, which fits the right atrium. I could not tell for sure whether it stops at the junction of the SVC and atrium instead.
+- **Diffuse opacity, yes:** both lungs still have widespread haziness on the later film, much like the earlier one.
+
+I didn't sign or save any reports, create orders, or send messages.

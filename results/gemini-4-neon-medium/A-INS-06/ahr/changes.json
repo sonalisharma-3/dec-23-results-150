@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4132",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Update on your epoetin alfa (J0885) insurance request.\n\nRequest not submitted\n\nWe reviewed your recent lab tests and your health plan rules for epoetin alfa (J0885). This medicine helps treat low red blood cells in people with kidney disease. Your iron test from May 13, 2192 showed your iron saturation level is 11.1%. Your health plan requires this level to be at least 20% before we can ask for approval.\n\nBecause this level is too low right now, we did not send the request to your health plan. Your care team will look at your iron levels and talk with you about next steps, such as iron treatment, before we recheck your blood tests. Please reply here or call our clinic if you have questions."
+  }
+]

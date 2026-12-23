@@ -1,0 +1,26 @@
+[
+  {
+    "id": "39",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU9785A7CD-statement",
+      "lab-113398",
+      "lab-113563",
+      "lab-113567",
+      "lab-113568"
+    ]
+  },
+  {
+    "id": "48",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "message",
+    "recipient": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "status": "delivered",
+    "text": "Request submitted\n\nWe have sent a prior authorization request to your health plan for epoetin alfa (J0885) to help treat your low red blood cell count from chronic kidney disease. Your recent lab tests meet your plan's rules, and we attached those results to the request. Your health plan will review it and send a decision. Please let us know if you have any questions."
+  }
+]

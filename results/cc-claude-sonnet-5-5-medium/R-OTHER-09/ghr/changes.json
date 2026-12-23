@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "report",
+    "code": "st-b3599be1426b3c17bfde0d9eed3fa3d3",
+    "text": "1. Support devices: right IJ central venous catheter seen on 2153-04-01 (tip at cavoatrial junction) is no longer present - removed. No tubes or lines currently; only external monitoring leads.\n2. Pulmonary edema: improved since 2153-04-01.\n3. Left basilar opacity, likely atelectasis, with possible small left pleural effusion: persistent/not improved since prior; right basilar atelectasis improved.\n4. No pneumothorax. Cardiac size top normal, unchanged. Single portable AP chest radiograph. Comparison is made with the chest radiograph of 2153-04-01. The previously seen right internal jugular central venous catheter (tip at the cavoatrial junction) is no longer visualized; no central venous catheter, endotracheal tube or enteric tube is seen. Overlying external monitoring leads and wires project over the chest. Mild pulmonary edema seen on the prior has improved/largely cleared, with the right lung now relatively clear. Left lower lung / retrocardiac opacity persists, favoring atelectasis, with possible small left pleural effusion. Right basilar atelectasis has improved. No pneumothorax. Cardiac size is top normal, unchanged. Mediastinal contours are unchanged. ",
+    "impression": "1. Support devices: right IJ central venous catheter seen on 2153-04-01 (tip at cavoatrial junction) is no longer present - removed. No tubes or lines currently; only external monitoring leads.\n2. Pulmonary edema: improved since 2153-04-01.\n3. Left basilar opacity, likely atelectasis, with possible small left pleural effusion: persistent/not improved since prior; right basilar atelectasis improved.\n4. No pneumothorax. Cardiac size top normal, unchanged.",
+    "technique": "Single portable AP chest radiograph.",
+    "findings": "Comparison is made with the chest radiograph of 2153-04-01. The previously seen right internal jugular central venous catheter (tip at the cavoatrial junction) is no longer visualized; no central venous catheter, endotracheal tube or enteric tube is seen. Overlying external monitoring leads and wires project over the chest. Mild pulmonary edema seen on the prior has improved/largely cleared, with the right lung now relatively clear. Left lower lung / retrocardiac opacity persists, favoring atelectasis, with possible small left pleural effusion. Right basilar atelectasis has improved. No pneumothorax. Cardiac size is top normal, unchanged. Mediastinal contours are unchanged."
+  }
+]

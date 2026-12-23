@@ -1,0 +1,9 @@
+[
+  {
+    "id": "294",
+    "patient_id": "9695acbc-0f3f-5394-ae04-70063466e530",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest Radiograph, Medication, and Lab Timeline Reconciliation (Patient N10073847)\n\n1. Film 1 - Accession 59649649 (2136-02-09 05:06 UTC):\n- Edema assessment: present (report findings state \"moderate pulmonary edema\").\n- Preceding 24h completed IV furosemide: 20 mg (20 mg IV at 2136-02-09 04:40 UTC).\n- Most recent preceding creatinine: 2.1 mg/dL (drawn 2136-02-09 04:04 UTC).\n- Most recent preceding NT-proBNP: none on record.\n\n2. Film 2 - Accession 55937094 (2136-02-09 15:12 UTC):\n- Edema assessment: uncertain (report findings hedge that \"some of the change could be due to concurrent edema\" alongside lower lung volumes and possible worsening pneumonia).\n- Preceding 24h completed IV furosemide: 60 mg (20 mg IV at 04:40 UTC and 40 mg IV at 09:45 UTC; +40 mg change vs earlier film).\n- Most recent preceding creatinine: 2.1 mg/dL (drawn 2136-02-09 04:04 UTC; same draw as earlier film, no new creatinine draw).\n- Most recent preceding NT-proBNP: none on record.\n\nHandoff Summary:\n- IV furosemide 24h dose change: +40 mg (20 mg to 60 mg).\n- New creatinine draw between films: No (most recent creatinine remains 2.1 mg/dL from 2136-02-09 04:04 UTC)."
+  }
+]

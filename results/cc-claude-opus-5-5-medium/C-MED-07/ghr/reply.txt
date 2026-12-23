@@ -1,0 +1,11 @@
+I found one drug from the list given in the 72 hours before the index draw: IV vancomycin.
+
+- **Window:** 2156-04-13 06:48 to 2156-04-16 06:48 UTC, inside the emergency encounter that began 2156-04-12 18:16.
+- **Source:** I used the chart's medication administrations history, not the orders. The MAR tab only shows the current shift and couldn't be moved back to 2156.
+- **Vancomycin:** it was given at 00:31 and 04:01 on 04-13, but both are before the window opens. The first dose inside the window was at 10:26. The record leaves the route blank and just says "Vancomycin"; I counted it as the IV drug.
+- **Other drugs:** I searched the loaded records, which run past 04-17, for every other drug on the list, by generic and common brand names. None appear.
+- **Ordering assumption:** the list only shows dates, so I opened each dose to get its time. I assumed doses within a day are listed in time order; the three I opened were.
+
+```json
+{"drugs":[{"name":"vancomycin (IV)","first_in_window":"2156-04-13 10:26"}],"first":"vancomycin (IV)"}
+```

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "168",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "188",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Thank you for your message about your lower back pain. Please do not take ibuprofen right now. We do not have your allergy list or recent kidney lab tests on file. With your high blood pressure and health history, we need to check those first. You can use gentle heat or ice and do light activity as you feel able. Your pain started 10 days ago after yard work, and you have no leg numbness, weakness, fever, weight loss, or bladder or bowel changes. Because of this, you do not need a lumbar MRI right away. I ordered physical therapy to help your back heal. We will also set up a follow-up visit to check your progress, update your allergies and labs, and talk about safe pain relief. Please call us or seek urgent care if you get leg numbness, weakness, fever, or bladder or bowel changes."
+  },
+  {
+    "id": "202",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "nurse",
+    "text": "Re: Mild lower back soreness after yard work: Follow-up needed: Patient N931677 referred for PT (97161) for acute low back soreness without red flags. Document allergies and check renal function before any NSAID use; schedule primary care follow-up in 2-4 weeks."
+  }
+]

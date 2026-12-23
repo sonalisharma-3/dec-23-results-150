@@ -1,0 +1,5 @@
+I read the ECG from 2177-03-26 05:14 UTC as atrial fibrillation with a fast heart rate. The lead II rhythm strip is irregularly irregular: the gaps between beats on screen ranged from about 48 to 77 pixels with no repeating pattern. I couldn't see clear P waves, the baseline looks like fibrillation waves, and the machine left the PR interval blank. The recorded rate is 138/min. I didn't record anything in the chart.
+
+```json
+{"rhythm": "atrial_fibrillation"}
+```

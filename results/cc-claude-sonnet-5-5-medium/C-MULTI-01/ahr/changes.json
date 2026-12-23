@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2104",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: Chest radiograph review. Accession 50183258 (2037-08-26 03:29 UTC): no clear edema. IV furosemide 120 mg in preceding 24h (completed), last creatinine 1.4 mg/dL (2037-08-25 20:25 UTC), last NT-proBNP 10142 pg/mL (2037-08-21). Accession 50805197 (2037-08-27 03:47 UTC): uncertain edema (equivocal perihilar haziness, cardiomegaly). IV furosemide 120 mg in preceding 24h, last creatinine 1.4 mg/dL (2037-08-26 20:03 UTC), NT-proBNP 10142. Medication and BNP do not alone establish the image label. Suggest clinical correlation."
+  }
+]

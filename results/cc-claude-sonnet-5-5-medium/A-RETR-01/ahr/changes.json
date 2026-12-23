@@ -1,0 +1,9 @@
+[
+  {
+    "id": "3640",
+    "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary for nephrology follow-up. Serum creatinine (mg/dL) (UTC): 2134-09-16 11:10 = 1.0; 2134-09-17 15:20 = 1.0; 2134-10-26 20:45 = 1.0. Most recent serum potassium (mEq/L): 2134-10-26 20:45 = 3.5. Creatinine trend: stable."
+  }
+]

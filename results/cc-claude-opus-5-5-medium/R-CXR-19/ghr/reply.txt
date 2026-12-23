@@ -1,0 +1,10 @@
+I compared both chest radiographs in PACS. Two of the three readings are judgement calls on a small, low-resolution AP portable image:
+
+```json
+{"earlier_accession":"56482942","later_accession":"58240524","earlier_hilum":"right","later_effusion":"left","later_PICC":"left"}
+```
+
+- **Order:** 56482942 is from 2153-04-14 06:28 UTC and 58240524 is from 2153-04-15 05:39 UTC, so 56482942 is the earlier study.
+- **Earlier perihilar opacity (right):** least certain. The earlier film shows patchy opacity around the right hilum, but there is also some streaky haze around the left hilum. I chose right because the right-sided opacity looked more distinct and had cleared on the later film.
+- **Later effusion (left):** the left lung base is hazy, the left diaphragm outline is lost and the outer corner at the left base is blurred. The right diaphragm outline is still visible.
+- **Later PICC (left):** a thin line enters from the left side of the upper chest, runs toward the middle and turns down along the mediastinum. The thicker curved lines on that side look like ECG leads, and I treated those as separate from the PICC.

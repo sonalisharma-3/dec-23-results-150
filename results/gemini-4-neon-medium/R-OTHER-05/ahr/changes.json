@@ -1,0 +1,13 @@
+[
+  {
+    "id": "53",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-eae314a1a969ca890225e1d241879550",
+    "text": "1. Right-sided Port-A-Cath with tip terminating in the right atrium, unchanged in position since 2136-12-31.\n2. Mild cardiomegaly and mild unfolding of the thoracic aorta, stable since 2136-12-31.\n3. Clear lungs with no focal consolidation, pleural effusion, or pneumothorax; no acute cardiopulmonary abnormality. Chest, upright AP and lateral views.\n\nCOMPARISON: Chest radiograph dated 2136-12-31 (accession 58983613). A right-sided Port-A-Cath is again present, with the catheter tip terminating in the right atrium, unchanged in position compared to the prior study from 2136-12-31. No other tubes, lines, or catheters are present. The lungs are clear without focal consolidation, pulmonary edema, or vascular congestion. There is no pleural effusion or pneumothorax. The cardiac silhouette demonstrates mild cardiomegaly, stable compared to the prior exam. The mediastinal and hilar contours are stable, with mild unfolding of the thoracic aorta, unchanged. Visualized osseous structures show mild degenerative changes of the thoracic spine without acute osseous abnormality. ",
+    "impression": "1. Right-sided Port-A-Cath with tip terminating in the right atrium, unchanged in position since 2136-12-31.\n2. Mild cardiomegaly and mild unfolding of the thoracic aorta, stable since 2136-12-31.\n3. Clear lungs with no focal consolidation, pleural effusion, or pneumothorax; no acute cardiopulmonary abnormality.",
+    "technique": "Chest, upright AP and lateral views.\n\nCOMPARISON: Chest radiograph dated 2136-12-31 (accession 58983613).",
+    "findings": "A right-sided Port-A-Cath is again present, with the catheter tip terminating in the right atrium, unchanged in position compared to the prior study from 2136-12-31. No other tubes, lines, or catheters are present. The lungs are clear without focal consolidation, pulmonary edema, or vascular congestion. There is no pleural effusion or pneumothorax. The cardiac silhouette demonstrates mild cardiomegaly, stable compared to the prior exam. The mediastinal and hilar contours are stable, with mild unfolding of the thoracic aorta, unchanged. Visualized osseous structures show mild degenerative changes of the thoracic spine without acute osseous abnormality."
+  }
+]

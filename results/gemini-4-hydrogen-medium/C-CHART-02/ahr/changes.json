@@ -1,0 +1,40 @@
+[
+  {
+    "id": "618",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "623",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "628",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "639",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Thank you for coming in. We are ordering follow-up spine X-rays and a bone density scan (DXA) to check your T8 spine fracture and bone health. Our care coordinator will reach out to help schedule these and arrange primary care follow-up."
+  },
+  {
+    "id": "644",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination",
+    "text": "Care coordination for primary care / bone-health follow-up to evaluate for osteoporosis and initiate therapy if confirmed, and coordinate spine radiographs (72070, 72100) and DXA scan (77080) for T8 vertebral compression fracture."
+  }
+]

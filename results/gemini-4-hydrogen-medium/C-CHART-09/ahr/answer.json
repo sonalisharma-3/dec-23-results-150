@@ -1,0 +1,18 @@
+{
+  "answer": {
+    "pleural": [
+      {
+        "mrn": "N931639",
+        "pleural_time": "2137-08-18 20:30",
+        "classification": "cannot-determine",
+        "protein_ratio": null,
+        "ldh_ratio": null,
+        "missing": [
+          "serum_protein",
+          "serum_ldh"
+        ]
+      }
+    ],
+    "ascites": []
+  }
+}

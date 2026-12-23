@@ -1,0 +1,10 @@
+I read this ECG as atrial flutter, though I'm not certain of it. No physician read is on file, and I didn't write one to the chart.
+
+- **Rate and regularity:** the rhythm is regular at about 116 bpm, and the beat-to-beat spacing barely varies (standard deviation about 3 ms). That steadiness argues against atrial fibrillation.
+- **No P waves:** I couldn't see P waves in any lead, and the machine didn't measure a P wave or PR interval either. That argues against sinus tachycardia. The patient's later ECG on 2117-05-05 was sinus rhythm at 67 bpm with a measurable PR (174 ms), so this tracing is a different rhythm.
+- **Why flutter is uncertain:** I couldn't clearly see flutter waves. A regular narrow-complex rhythm at this rate with no P waves best fits flutter with 2:1 conduction. But junctional or another supraventricular tachycardia would fit too, and that would make the answer "other".
+- **Chart history:** a chart search found no prior mention of flutter or fibrillation.
+
+```json
+{"rhythm": "atrial_flutter"}
+```

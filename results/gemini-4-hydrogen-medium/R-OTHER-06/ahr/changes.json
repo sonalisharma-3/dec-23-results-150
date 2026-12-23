@@ -1,0 +1,13 @@
+[
+  {
+    "id": "88",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-63d8b37cc2217b89187712140d2e2c85",
+    "text": "1. Right PICC terminates in the right atrium, unchanged. 2. Worsening bilateral pulmonary edema. 3. Persistent cardiomegaly and small bilateral pleural effusions, unchanged. No pneumothorax. Single frontal semi-erect portable view of the chest. Right PICC terminates in the right atrium, unchanged in position since 2140-01-27. No endotracheal or enteric tubes are present. Bilateral pulmonary edema has worsened since the prior study of 2140-01-27. Small bilateral pleural effusions are persistent and unchanged. No pneumothorax. Cardiomegaly is persistent and unchanged. TECHNIQUE:\nSingle frontal semi-erect portable view of the chest.\n\nCOMPARISON:\nChest radiograph dated 2140-01-27 (accession 54897888).\n\nFINDINGS:\nRight PICC terminates in the right atrium, unchanged in position. Bilateral pulmonary edema has worsened since 2140-01-27. Small bilateral pleural effusions are unchanged. No pneumothorax. Cardiomegaly is unchanged.\n\nIMPRESSION:\n1. Right PICC terminates in the right atrium, unchanged. 2. Worsening bilateral pulmonary edema. 3. Persistent cardiomegaly and small bilateral pleural effusions, unchanged. No pneumothorax. <div xmlns=\"http://www.w3.org/1999/xhtml\">TECHNIQUE: Single frontal semi-erect portable view of the chest.<br/>COMPARISON: Chest radiograph dated 2140-01-27 (accession 54897888).<br/>FINDINGS: Right PICC terminates in the right atrium, unchanged in position. Bilateral pulmonary edema has worsened since 2140-01-27. Small bilateral pleural effusions are unchanged. No pneumothorax. Cardiomegaly is unchanged.<br/>IMPRESSION: 1. Right PICC terminates in the right atrium, unchanged. 2. Worsening bilateral pulmonary edema. 3. Persistent cardiomegaly and small bilateral pleural effusions, unchanged. No pneumothorax.</div>",
+    "impression": "1. Right PICC terminates in the right atrium, unchanged. 2. Worsening bilateral pulmonary edema. 3. Persistent cardiomegaly and small bilateral pleural effusions, unchanged. No pneumothorax.",
+    "technique": "Single frontal semi-erect portable view of the chest.",
+    "findings": "Right PICC terminates in the right atrium, unchanged in position since 2140-01-27. No endotracheal or enteric tubes are present. Bilateral pulmonary edema has worsened since the prior study of 2140-01-27. Small bilateral pleural effusions are persistent and unchanged. No pneumothorax. Cardiomegaly is persistent and unchanged."
+  }
+]

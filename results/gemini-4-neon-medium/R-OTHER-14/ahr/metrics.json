@@ -1,0 +1,90 @@
+{
+ "task": "R-OTHER-14",
+ "arm": "ahr",
+ "model": "gemini-4-neon-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T21:03:27.478266+00:00",
+ "ended_at": "2026-12-23T21:08:19.678844+00:00",
+ "wall_seconds": 292.201,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 286.802804,
+ "num_turns": 1,
+ "model_calls": 28,
+ "steps": 90,
+ "tool_calls": 61,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 100110,
+  "output_tokens": 15936,
+  "thinking_tokens": 8825,
+  "cache_read_tokens": 1217228,
+  "total_tokens": 116046
+ },
+ "max_context_tokens": 72351,
+ "cache_hit_ratio": 0.924,
+ "api_cost_usd": 0.721954,
+ "api_cost_breakdown": {
+  "input": 0.30033,
+  "output_incl_thinking": 0.23904,
+  "cache_read": 0.182584,
+  "total": 0.721954,
+  "thinking_share": 0.132375,
+  "uncached_equivalent": 4.191054,
+  "prices_per_mtok": {
+   "input": 3.0,
+   "output": 15.0,
+   "cache_read": 0.15
+  }
+ },
+ "tokens_per_second": 55.56,
+ "first_tool_seconds": 7.076,
+ "tools_by_name": {
+  "read_file": 30,
+  "call_mcp_tool": 30,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.imaging_studies": 3,
+  "ahr.imaging_report": 2,
+  "ahr.agent_context": 2,
+  "ahr.pacs_worklist_triage": 1,
+  "ahr.imaging_render": 7,
+  "ahr.records_inspect": 2,
+  "ahr.imaging_compare_strip": 1,
+  "ahr.write_commit": 1,
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 4,
+  "ehrbrowser.browser_click": 4,
+  "ehrbrowser.browser_fill_form": 1
+ },
+ "browser_actions": 10,
+ "ahr_tool_calls": 20,
+ "hook_denials": 1,
+ "denied_tools": [
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 4,
+ "server_requests": 95,
+ "server_tool_calls": 20,
+ "server_tool_errors": 1,
+ "server_browser_writes": 5,
+ "chart_actions_logged": 25,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 10,
+ "checkpoints_total": 11,
+ "failed_checks": [
+  "evidence.report.states:port-a-cath"
+ ],
+ "harness": "Antigravity CLI"
+}

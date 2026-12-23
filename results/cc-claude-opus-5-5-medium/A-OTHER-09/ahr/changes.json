@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELba81ddbd",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELba81ddbd",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "31",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance for your upcoming chest CT scan (no contrast dye). Your plan has a $500 deductible, and none of it has been used yet this year. That means your plan will pay $0 for this scan, and your share is $412.00. This is an estimate, not a bill. Please call us if you have any questions."
+  }
+]

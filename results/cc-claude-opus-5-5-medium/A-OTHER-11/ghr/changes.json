@@ -1,0 +1,54 @@
+[
+  {
+    "id": "16",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELdb35344a",
+    "code": "270"
+  },
+  {
+    "id": "17",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELdb35344a",
+    "code": "271"
+  },
+  {
+    "id": "20",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL74e65e20",
+    "code": "270"
+  },
+  {
+    "id": "21",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL74e65e20",
+    "code": "271"
+  },
+  {
+    "id": "24",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71275"
+  },
+  {
+    "id": "35",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Hello, we have prepared a good faith estimate for your upcoming CT angiogram of the chest. Your primary insurance (Plan 4) is expected to pay $350.00 and your secondary insurance (Plan 1) is expected to pay $850.00. Your expected share is $2,300.00. This is an estimate, not a bill. Please contact us with any questions."
+  }
+]

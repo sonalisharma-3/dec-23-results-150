@@ -1,0 +1,31 @@
+{
+ "task": "R-OTHER-01",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-R-OTHER-01-6f859c47",
+ "checkpoints": {
+  "schema": true,
+  "answer.size_mm": true,
+  "answer.location": true,
+  "answer.change": true,
+  "actions.exact": true,
+  "action.task": true,
+  "evidence.task": true,
+  "export.valid": true
+ },
+ "passed": 8,
+ "total": 8,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "5e3146fded884d939112914ae2cb8caba6ebe62feb1d6340045a39737131a9aa"
+}

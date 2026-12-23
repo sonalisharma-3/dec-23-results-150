@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "ckd": {
+      "mrn": "N931699",
+      "acr": 9.1,
+      "acr_unit": "mg/g",
+      "acr_time": "2111-07-25T08:00:00-04:00",
+      "creatinine": 0.8,
+      "creatinine_unit": "mg/dL",
+      "creatinine_time": "2111-07-25T08:00:00-04:00",
+      "age": 47,
+      "sex": "female",
+      "egfr": 91,
+      "egfr_unit": "mL/min/1.73 m2",
+      "G": "G1",
+      "A": "A1"
+    }
+  }
+}

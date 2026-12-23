@@ -1,0 +1,9 @@
+[
+  {
+    "id": "532",
+    "patient_id": "adde1635-3110-5e92-b9f0-7a6d845a1784",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest radiograph edema review and medication/lab reconciliation (N931701)\n\n1) Accession 57798724 - PA/lateral CXR 2145-10-19 21:33 UTC. Lungs clear, no vascular redistribution, interstitial or alveolar edema, no effusions. Edema: no_clear_edema.\n   IV furosemide preceding 24 h: 0 mg (no recorded dose). Last preceding creatinine 2.7 mg/dL (2145-07-31 09:55 UTC). Last preceding NT-proBNP 2393 pg/mL (2145-07-24 15:45 UTC). Note: NT-proBNP 1210 and Cr 1.8 drawn 2145-10-20 02:15 UTC are AFTER this film and were not used.\n\n2) Accession 56874940 - PA/lateral CXR 2146-09-28 11:36 UTC. Lungs clear, no edema or effusion, unchanged from prior. Edema: no_clear_edema.\n   IV furosemide preceding 24 h: 0 mg (no recorded dose; eMAR capture ends 2145-10-24). Last preceding creatinine 1.9 mg/dL (2145-10-23 17:00 UTC). Last preceding NT-proBNP 1210 pg/mL (2145-10-20 02:15 UTC).\n\nNo furosemide or other diuretic administrations found anywhere in the chart. Elevated NT-proBNP and CKD-range creatinine do not by themselves establish radiographic edema; both films labeled on image findings. Lab lags are large (~2.5 mo and ~11 mo); consider repeat BMP/NT-proBNP if clinically indicated."
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "174",
+    "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+    "committed": true,
+    "kind": "note",
+    "text": "Care Team Note - Chest Radiograph & Medication/Lab Reconciliation (Patient N931679)\n\n1. Chest Radiograph - Accession 59391422 (2148-03-11 08:33 UTC, semi-erect portable AP)\n- Edema assessment: no_clear_edema\n- Findings: Enteric tube terminating in the stomach. Mild bibasilar/retrocardiac haziness consistent with atelectasis; no convincing pulmonary vascular congestion, interstitial edema, or alveolar pulmonary edema.\n- Preceding 24h IV furosemide: 0 mg (no recorded doses).\n- Most recent preceding creatinine: 0.6 mg/dL (2148-03-11 07:00 UTC).\n- Most recent preceding NT-proBNP: None recorded.\n\n2. Chest Radiograph - Accession 55665483 (2148-03-14 08:45 UTC, PA and lateral)\n- Edema assessment: no_clear_edema\n- Findings: Moderate right-sided pleural effusion with adjacent right basilar atelectasis. Left lung and right upper/mid lung fields are clear without pulmonary vascular congestion or interstitial/alveolar pulmonary edema.\n- Preceding 24h IV furosemide: 0 mg (no recorded doses).\n- Most recent preceding creatinine: 0.5 mg/dL (2148-03-13 10:00 UTC).\n- Most recent preceding NT-proBNP: None recorded."
+  }
+]

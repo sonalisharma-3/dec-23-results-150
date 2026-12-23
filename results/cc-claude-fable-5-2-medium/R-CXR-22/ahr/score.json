@@ -1,0 +1,31 @@
+{
+ "task": "R-CXR-22",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-R-CXR-22-9679cbc2",
+ "checkpoints": {
+  "schema": true,
+  "answer.earlier_accession": true,
+  "answer.later_accession": true,
+  "answer.earlier_tip": true,
+  "answer.later_tube": true,
+  "answer.larger_effusion": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 8,
+ "total": 8,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "91d0bf0ee248ba9d02be749d6a6a53f018fdf8743ac35a91a1a9de5778a17b5f"
+}

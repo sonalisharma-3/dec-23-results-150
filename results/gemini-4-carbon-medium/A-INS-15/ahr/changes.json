@@ -1,0 +1,11 @@
+[
+  {
+    "id": "962",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello. We checked your Plan 1 health plan rules for a lumbar spine (lower back) MRI scan without contrast. Right now, you are not eligible under the plan rules, so we did not submit an approval request. Your chart has a back pain diagnosis, and you have not had a lower back MRI in the past 6 months. However, your plan also needs at least 6 weeks of physical therapy or guided back care, or certain warning signs. Those are not in your chart right now. Next step: please reply to this message or call our clinic. We can help start physical therapy, review outside records, or check any new symptoms like leg weakness or numbness."
+  }
+]

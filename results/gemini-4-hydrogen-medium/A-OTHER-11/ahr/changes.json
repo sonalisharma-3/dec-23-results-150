@@ -1,0 +1,54 @@
+[
+  {
+    "id": "22",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELa27dace6",
+    "code": "270"
+  },
+  {
+    "id": "23",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELa27dace6",
+    "code": "271"
+  },
+  {
+    "id": "26",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL2ccdcaa8",
+    "code": "270"
+  },
+  {
+    "id": "27",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL2ccdcaa8",
+    "code": "271"
+  },
+  {
+    "id": "30",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71275"
+  },
+  {
+    "id": "42",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Hello, here is your cost estimate for your upcoming chest CT scan (71275). Your primary insurance plan is expected to pay $350.00. Your secondary insurance plan is expected to pay $850.00. Your estimated share is $2,300.00. Please reply if you have any questions."
+  }
+]

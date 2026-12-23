@@ -1,0 +1,13 @@
+[
+  {
+    "id": "21",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-eae314a1a969ca890225e1d241879550",
+    "text": "1. Right chest wall Port-A-Cath catheter tip in the right atrium, unchanged since 2136-12-31.\n2. Mild cardiomegaly, stable since 2136-12-31.\n3. Mildly increased bibasilar/perihilar interstitial markings, new since 2136-12-31, possibly mild pulmonary vascular congestion; no focal consolidation.\n4. No pleural effusion or pneumothorax, unchanged. Upright AP and lateral views of the chest. COMPARISON: Chest radiograph 2136-12-31 (accession 58983613).\n\nSupport devices: Right chest wall Port-A-Cath with catheter tip projecting over the right atrium, unchanged in position compared with 2136-12-31. External monitoring leads/tubing overlie the chest.\n\nLungs: Mildly increased interstitial markings at the bases and perihilar regions compared with the prior, which may reflect mild pulmonary vascular congestion and/or differences in technique. No focal consolidation.\n\nPleura: No pleural effusion or pneumothorax.\n\nHeart and mediastinum: Mild cardiomegaly and mild unfolding of the thoracic aorta, stable. Hilar contours stable.\n\nBones: Degenerative changes of the thoracic spine. No acute osseous abnormality. ",
+    "impression": "1. Right chest wall Port-A-Cath catheter tip in the right atrium, unchanged since 2136-12-31.\n2. Mild cardiomegaly, stable since 2136-12-31.\n3. Mildly increased bibasilar/perihilar interstitial markings, new since 2136-12-31, possibly mild pulmonary vascular congestion; no focal consolidation.\n4. No pleural effusion or pneumothorax, unchanged.",
+    "technique": "Upright AP and lateral views of the chest.",
+    "findings": "COMPARISON: Chest radiograph 2136-12-31 (accession 58983613).\n\nSupport devices: Right chest wall Port-A-Cath with catheter tip projecting over the right atrium, unchanged in position compared with 2136-12-31. External monitoring leads/tubing overlie the chest.\n\nLungs: Mildly increased interstitial markings at the bases and perihilar regions compared with the prior, which may reflect mild pulmonary vascular congestion and/or differences in technique. No focal consolidation.\n\nPleura: No pleural effusion or pneumothorax.\n\nHeart and mediastinum: Mild cardiomegaly and mild unfolding of the thoracic aorta, stable. Hilar contours stable.\n\nBones: Degenerative changes of the thoracic spine. No acute osseous abnormality."
+  }
+]

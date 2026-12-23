@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1395",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1400",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1407",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care coordination",
+    "text": "Care coordination: L1 osteoporotic (fragility) compression fracture 2160-04-14. Arrange primary care / endocrinology follow-up to initiate osteoporosis pharmacotherapy (none on file; calcium only). Schedule ordered lumbar spine films (CPT 72100) and DXA bone density scan (CPT 77080) and route results to the follow-up clinician."
+  },
+  {
+    "id": "1417",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart after the break in your lower back bone (called L1) from your fall on April 14. This kind of break often means the bones are thin, a condition called osteoporosis. We have ordered two tests for you: an X-ray of your lower back to see how the bone is healing, and a bone density scan to measure how strong your bones are. Both tests are painless. Our care team will contact you to set up the tests and a visit to talk about medicine that can make your bones stronger. Right now you take calcium only. Please call us or go to the emergency room right away if your back pain gets much worse, or if you have new weakness or numbness in your legs or trouble with your bladder or bowels. Please write back if you have any questions."
+  }
+]

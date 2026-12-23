@@ -1,0 +1,3 @@
+The dialog closed without an error, so I'm treating the task as created. I didn't open the chart's task list to confirm it.
+
+{"size_mm": 10, "location": "right lung base", "change": "unspecified"}

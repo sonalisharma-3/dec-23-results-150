@@ -1,0 +1,9 @@
+[
+  {
+    "id": "152",
+    "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note \u2014 Chest radiograph edema assessment (N931679)\n\n1) Accession 59391422 (2148-03-11 08:33 UTC, portable semi-erect AP): Enlarged cardiomediastinal silhouette and mild interstitial prominence on a low-volume portable film; no convincing alveolar edema. Edema: UNCERTAIN (equivocal). IV furosemide in preceding 24 h: 0 mg (none recorded). Last creatinine 0.6 mg/dL at 2148-03-11 07:00 UTC. NT-proBNP: none on record.\n\n2) Accession 55665483 (2148-03-14 08:45 UTC, PA): Lungs without convincing interstitial or alveolar edema; no clear vascular congestion. Edema: NO_CLEAR_EDEMA. IV furosemide in preceding 24 h: 0 mg (none recorded). Last creatinine 0.5 mg/dL at 2148-03-13 10:00 UTC. NT-proBNP: none on record.\n\nMeds reconciliation: no furosemide/loop diuretic administrations in the chart; IV fluids and 25% albumin given 3/10-3/13. Creatinine stable 0.5-0.6. No BNP/NT-proBNP on file. Image labels are based on the radiographs alone; formal radiology read pending (both studies unread)."
+  }
+]

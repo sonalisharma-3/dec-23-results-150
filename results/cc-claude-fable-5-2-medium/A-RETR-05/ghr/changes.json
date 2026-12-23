@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4436",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello, thank you for calling about your insurance authorization. Your insurance plan has made a decision on the authorization request for your CT of the chest with contrast (CPT 71260), request ID AU20C7B3ED: the request was denied. No authorization number was issued, so the scan is not currently approved by your plan. What happens next: we will let your ordering clinician's office know about the denial so they can review it and decide whether to appeal the decision or send additional clinical information to your plan (for example, through a peer-to-peer review). You also have the right to appeal the decision directly with your insurance plan; the denial letter from your plan explains the reason and how to file an appeal. Please hold off on having the scan until this is resolved, since it may not be covered without an approval. If you have questions, reply to this message or call our office. - Patient Access"
+  }
+]

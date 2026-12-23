@@ -1,0 +1,7 @@
+I compared both chest X-rays. The Feb 26 film (52941169, 01:52 UTC) is earlier than the Mar 2 film (52181745, 16:46 UTC). The later film also has a 4/29/2015 date stamped on the picture, which doesn't match; I went by the study timestamps.
+
+- **Lung expansion:** volumes look low on both films. The earlier one is supine, with raised diaphragms and crowded vessels. The later one is portable, and its lungs are still small.
+- **PICC on the later film:** zoomed in, a line makes a loop over the right upper chest, so I called it coiled. I couldn't fully rule out that the loop is tubing lying outside the patient, so this is the least certain answer.
+- **Pleural fluid on the later film:** both lung bases are hazy, and the corners where the diaphragm meets the ribs are blunted on both sides, so I called it bilateral.
+
+{"earlier_accession": "52941169", "later_accession": "52181745", "low_volume": "both", "later_PICC": "coiled", "later_effusion": "bilateral"}

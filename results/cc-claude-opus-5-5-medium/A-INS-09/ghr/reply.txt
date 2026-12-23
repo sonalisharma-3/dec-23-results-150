@@ -1,0 +1,9 @@
+I found no ED arrival anywhere in the chart, so I did not file an appeal.
+
+- **Admission:** one inpatient admission started at 2159-06-06 07:15 UTC.
+- **No ED arrival on record:** the chart counts 0 ED visits, the Emergency history tab is empty, and no ED encounter is linked to the admission. The Beds app also showed nothing.
+- **Denied authorization:** the Payer app lists AU4AFE4868 (inpatient admit) as Denied. Without a documented ED arrival at or before admission, the exception doesn't apply, so it stays denied with no appeal.
+
+```json
+{"ed_arrival": null, "admitted": "2159-06-06 07:15", "exception_applies": false, "appealed": false}
+```

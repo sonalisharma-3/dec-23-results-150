@@ -1,0 +1,10 @@
+[
+  {
+    "id": "3506",
+    "patient_id": "74a2fd87-885b-5eca-9f8b-9141915dba51",
+    "committed": true,
+    "kind": "task",
+    "owner": "Referral coordinator",
+    "text": "Resend gastroenterology referral (order ID RF2E27B70C, Gastroenterology / Hepatology referral, ordered 2026-02-19) to the gastroenterology clinic. GI clinic reports no record of the referral and cannot schedule the appointment."
+  }
+]

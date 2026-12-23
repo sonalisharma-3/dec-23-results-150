@@ -1,0 +1,11 @@
+[
+  {
+    "id": "43",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your health plan rules for epoetin alfa (J0885).\n\nRequest not submitted\n\nYour health plan requires five checks to pass before we can submit a coverage request for J0885. Your kidney condition, blood count, blood pressure record, and stored iron level all met the plan rules. However, your iron saturation level from your latest blood draw is 11.25%, which is below the 20% minimum required by your plan. Because all five rules must pass, we did not submit the request today. Please reach out if you have questions about next steps for your care."
+  }
+]

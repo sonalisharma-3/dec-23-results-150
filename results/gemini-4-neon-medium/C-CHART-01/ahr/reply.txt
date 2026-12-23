@@ -1,0 +1,12 @@
+```json
+{
+  "fracture_level": "L1",
+  "fracture_date": "2160-04-14",
+  "osteoporosis_present": true,
+  "osteoporosis_rx_on_file": false,
+  "imaging_orders": [
+    "72100",
+    "77080"
+  ]
+}
+```

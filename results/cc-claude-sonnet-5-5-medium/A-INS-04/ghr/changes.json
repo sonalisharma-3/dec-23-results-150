@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1111",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Regarding J0885 (epoetin alfa): your recent labs did not meet the plan's criteria for this medication at this time (including transferrin saturation of about 19.95%, below the 20% threshold). Status: Request not submitted. Your care team will follow up about next steps."
+  }
+]

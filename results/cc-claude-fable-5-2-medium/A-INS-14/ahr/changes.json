@@ -1,0 +1,11 @@
+[
+  {
+    "id": "210",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Hello. We looked at your request for an MRI of your lower back planned for March 5, 2133. Your health plan needs approval before this test. Your chart shows low back pain, and you have not had a lower back MRI in the last 6 months. But your plan also asks for one more thing: either a serious warning sign, or at least 6 weeks of care such as physical therapy. We did not find that in your chart. Because of this, we did not send the request to your health plan at this time. Please talk with your care team about next steps, such as starting physical therapy. Call us right away if you have new leg weakness, numbness, or trouble with your bladder or bowels."
+  }
+]

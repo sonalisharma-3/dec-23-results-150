@@ -1,0 +1,26 @@
+[
+  {
+    "id": "95",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "104",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Referral coordinator",
+    "text": "Follow-up: low back pain with right buttock ache. PT referral (97161) placed; MRI not indicated, no red flags. Daily NSAID not advised (history of AKI, CAD, diabetes, hypertension; no recent renal labs). Reassess response to PT in 4-6 weeks."
+  },
+  {
+    "id": "113",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Thank you for your message. Your back pain has lasted about 2 weeks and you have no warning signs, so an MRI is not needed right now. Most back pain gets better with physical therapy, and we have placed a referral for you. Please do not take ibuprofen every day. Your kidney and heart history make it risky. Acetaminophen, heat, and gentle walking are safer choices. Please call us right away if you have leg weakness or numbness, fever, or trouble with your bladder or bowels."
+  }
+]

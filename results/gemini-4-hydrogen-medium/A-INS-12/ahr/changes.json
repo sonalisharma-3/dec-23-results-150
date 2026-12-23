@@ -1,0 +1,11 @@
+[
+  {
+    "id": "35",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AU67E84C02",
+    "status": "filed",
+    "text": "Denial of authorization AU67E84C02 for missing precertification is incorrect because documented ED arrival (2130-10-26 21:04 UTC) occurred before inpatient admission (2130-10-27 16:06 UTC), so the emergency admission precertification exception under policy SIM-INPT-PRECERT applies. Appeal of denied authorization AU67E84C02 for Patient N931664 (INPT-ADMIT, Plan 1 Medicare Advantage).\n\nWe request reconsideration of the denial of authorization AU67E84C02 for missing precertification. Under policy SIM-INPT-PRECERT, admissions through the emergency department for an emergency medical condition are exempt from precertification.\n\nDocumented timeline:\n- ED arrival (Encounter dff8a8c6-3979-5f5b-8317-98a48eea8173, class EMER): 2130-10-26 21:04 UTC (2130-10-26T17:04:03-04:00)\n- Inpatient admission (Encounter 5720f92f-6a68-5225-831c-efafcfe2f3f6, class ACUTE, partOf ED encounter): 2130-10-27 16:06 UTC (2130-10-27T12:06:00-04:00)\n\nBecause ED arrival occurred prior to inpatient admission, the emergency exception applies and precertification was not required. Please overturn the denial for AU67E84C02 and approve the inpatient admission."
+  }
+]

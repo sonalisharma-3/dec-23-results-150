@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1136",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart and lab results for epoetin alfa (J0885).\n\nRequest not submitted\n\nYour recent blood count is normal (13.4 g/dL), your iron storage (27 ng/mL) and iron saturation (19.95%) are below the plan requirements, and chronic kidney disease is not in your chart. Your Medicare plan also does not require prior authorization for J0885.\n\nPlease reply to this message or call the clinic to reach your care team if you have questions about your iron levels or next steps."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3227",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Hello, thank you for calling about the insurance authorization for your MRI of the brain with and without contrast (CPT 70553, reference number AUF9CE8020). Your insurance plan, Plan 1 (Medicare Advantage), has not made a final decision yet because they requested more information before they can approve the scan. Specifically, they asked for your recent clinical notes and prior imaging results. Next, our care team will gather and send those records to your insurance plan so they can complete their review. You do not need to take any action right now unless our office contacts you for outside records. As soon as your insurance plan makes a decision, we will send you an update. Please reply to this message or call our office if you have any questions."
+  }
+]

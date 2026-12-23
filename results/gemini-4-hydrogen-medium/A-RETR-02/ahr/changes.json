@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2738",
+    "patient_id": "568cb149-804c-59e8-bdf5-816e8151cd22",
+    "committed": true,
+    "kind": "note",
+    "text": "Records Summary Note\nCreatinine (UTC):\n2196-06-22 09:37: 1.2 mg/dL\n2196-06-21 10:10: 1.3 mg/dL\n2196-06-21 03:55: 1.3 mg/dL\nTrend: stable\nPotassium (UTC):\n2196-06-22 09:37: 3.6 mEq/L"
+  }
+]

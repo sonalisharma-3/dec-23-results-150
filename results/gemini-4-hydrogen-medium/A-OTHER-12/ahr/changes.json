@@ -1,0 +1,32 @@
+[
+  {
+    "id": "110",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "133",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "138",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Physician",
+    "text": "Follow up with patient N931645 in 2-4 weeks to assess response to physical therapy for low back pain, screen for red flags, and obtain/review BMP (renal function) before considering NSAIDs."
+  },
+  {
+    "id": "145",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Thank you for reaching out about your lower back pain. Please do not take ibuprofen every day right now. Your chart shows a recent kidney problem and heart disease, and we do not have recent kidney lab tests on file. Daily ibuprofen can hurt your kidneys and stress your heart. Please talk with us before using pain pills. Gentle heat or ice, light movement, and acetaminophen (Tylenol) if approved for you are often safer options. You do not need an MRI right away. Your pain started about 2 weeks ago, and you have no warning signs like leg numbness, weakness, fever, or bladder or bowel changes. Most back pain improves with physical therapy and time. I have placed a physical therapy referral for you and scheduled a follow-up visit on March 25, 2026 at 9:00 AM UTC to check your back and kidney health. Please seek care right away if you notice new leg numbness, weakness, fever, or trouble with your bladder or bowels."
+  }
+]

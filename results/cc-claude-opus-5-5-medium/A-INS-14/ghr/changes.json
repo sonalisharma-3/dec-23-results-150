@@ -1,0 +1,11 @@
+[
+  {
+    "id": "215",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "We reviewed the proposed lumbar spine MRI without contrast (CPT 72148, planned 2133-03-05) against your health plan's prior authorization policy. Your chart documents a low back pain diagnosis and no recent lumbar MRI, but it does not document a red-flag condition or a completed course of conservative treatment, which the plan requires. Because of this, the MRI does not currently meet the plan's criteria and we have not submitted a prior authorization request. Please contact our office to discuss next steps, such as a trial of conservative care, and we can reassess if your symptoms change."
+  }
+]

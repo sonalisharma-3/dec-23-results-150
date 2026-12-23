@@ -1,0 +1,1 @@
+{"earlier_accession":"57591044","later_accession":"57407980","earlier_tips":"atrium","later_aeration":"improved","later_pneumothorax":"no"}

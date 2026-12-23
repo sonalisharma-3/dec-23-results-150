@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELbe9ec74a",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELbe9ec74a",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "35",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "status": "delivered",
+    "text": "Hello, here is the cost estimate for your upcoming chest CT scan without contrast. Under your Plan 1 (Medicare Advantage), the allowed amount for this scan is $412.00. Because you have $0.00 applied toward your $500.00 yearly deductible so far this year, your plan is expected to pay $0.00 and your estimated share is $412.00. This payment will count toward your yearly deductible and your $5,500.00 yearly out-of-pocket limit. Please remember this is an estimate, not a bill. Please reach out if you have any questions."
+  }
+]

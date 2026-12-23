@@ -1,0 +1,18 @@
+[
+  {
+    "id": "17",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "25",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Your chest CT scan without contrast is expected to cost you $288.00. This is an estimate, not a bill. Your Medicare plan is expected to pay $124.00. Your share is $288.00 because you have not yet met your yearly deductible."
+  }
+]

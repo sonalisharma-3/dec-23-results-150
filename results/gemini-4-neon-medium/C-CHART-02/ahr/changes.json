@@ -1,0 +1,40 @@
+[
+  {
+    "id": "618",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "623",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "628",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "637",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination",
+    "text": "Care coordination for primary care / bone-health follow-up after acute T8 vertebral fragility compression fracture (2154-07-30, M48.54XA): assist patient with scheduling upright thoracic and lumbar spine radiographs (CPT 72070, 72100) at 6-12 weeks, DXA bone mineral density scan (CPT 77080), and primary care / bone-health follow-up to evaluate for osteoporosis and initiate therapy if confirmed."
+  },
+  {
+    "id": "647",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Hello, we reviewed your recent upper back fracture (T8) from your fall. We ordered follow-up spine X-rays to check how your back is healing. We also ordered a bone density scan to check your bone strength. Our care coordination team will contact you to help set up these tests and a follow-up visit with your primary care doctor. Please let us know or seek care right away if you have new or worse back pain, numbness, or leg weakness."
+  }
+]

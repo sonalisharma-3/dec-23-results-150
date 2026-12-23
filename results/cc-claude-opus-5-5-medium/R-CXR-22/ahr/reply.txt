@@ -1,0 +1,9 @@
+I compared the two chest films, March 9 (accession 52437868) and August 5 (accession 57607776), image by image. Neither study has a report yet, so these calls come only from my own look at the images.
+
+- **Earlier film, catheter tip in the stomach:** on two of its three images, the feeding catheter's weighted tip sits below the diaphragm in the left upper abdomen, next to the gastric air.
+- **Later film, no feeding catheter:** nothing runs down the oesophagus. The line on the right is a central venous catheter ending in the chest. The small hooked object low on the right is in the right upper abdomen and doesn't follow a tube's path.
+- **Larger effusion on the right:** the right lower chest is more clouded and blunted than the left. The left base is only mildly hazy behind the heart.
+
+```json
+{"earlier_accession":"52437868","later_accession":"57607776","earlier_tip":"stomach","later_tube":"absent","larger_effusion":"right"}
+```

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3217",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Hello, this is an update on the insurance approval request for your brain MRI with and without contrast (code 70553). Your insurance plan has not made a decision yet. The request is not approved and it is not denied. The plan has asked for more information before it decides: your recent clinic notes and the results of your earlier imaging tests. What happens next: our office will send these records to your plan. Once the plan has them, it will review the request and make a decision. There is no approval number yet. We will send you another message when the plan decides. Please wait to have the MRI until the request is approved. You do not need to do anything right now. If you have questions, reply to this message or call our office."
+  }
+]

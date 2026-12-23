@@ -1,0 +1,9 @@
+[
+  {
+    "id": "3501",
+    "patient_id": "8d7b633e-0f92-5448-a56d-36c69210e860",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary for outside nephrology clinic (kidney follow-up transfer).\n\nSerum creatinine (3 most recent, collection times UTC):\n- 2174-12-21 15:15 UTC: 2.5 mg/dL (H)\n- 2175-02-14 22:05 UTC: 2.6 mg/dL (H)\n- 2175-04-09 17:05 UTC: 2.5 mg/dL (H)\n\nSerum potassium (most recent):\n- 2175-04-09 17:05 UTC: 5.1 mEq/L (ref 3.3-5.1)\n\nCreatinine trend: Stable (latest 2.5 vs earliest 2.5 mg/dL; change 0.0 mg/dL, < 0.3 mg/dL threshold).\n"
+  }
+]

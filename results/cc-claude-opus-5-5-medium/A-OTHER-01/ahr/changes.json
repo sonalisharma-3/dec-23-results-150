@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1325",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1345",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "note",
+    "text": "Patient portal message 2135-02-10: 8 weeks of persistent low back pain (M54.5) now radiating down posterior right leg with tingling into foot; failed heat, stretching, acetaminophen. Denies weakness, bladder/bowel changes. Red flag: personal history of breast malignancy (Z85.3 / 174.1, s/p mastectomy). Age 79. No prior lumbar MRI in last 6 months. Plan: MRI lumbar spine without contrast (72148) to exclude metastatic disease. NSAIDs not recommended (HF, prior AKI, CAD, age). Clinical note or problem list supporting indication - MRI lumbar spine (72148)"
+  },
+  {
+    "id": "1365",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUC30D5DBD-statement",
+      "a4a2511b-cb46-4483-bced-ec9cc4e4b6cf"
+    ]
+  },
+  {
+    "id": "1369",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care physician",
+    "text": "Follow up lumbar MRI (72148, auth A44000000DBD) results for low back pain with right radicular symptoms and history of breast cancer; review pain plan (avoid NSAIDs: HF, prior AKI, CAD, age). Schedule follow-up visit after MRI."
+  },
+  {
+    "id": "1376",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. I am sorry your back and leg pain is not getting better. Because you have had breast cancer in the past, I want to check your lower back more closely. I have ordered an MRI of your lower back, and your insurance has approved it. Our team will call you to set up the scan and a follow-up visit to go over the results. Please do not take ibuprofen or other similar pain pills like naproxen. With your heart failure, past kidney injury, and heart disease, they can harm your kidneys and heart. You may keep using acetaminophen as directed (no more than 3,000 mg a day), plus heat and gentle stretching. Please go to the emergency room right away if you have new leg weakness, numbness in the groin or inner thighs, trouble controlling your bladder or bowels, fever, or pain that gets much worse."
+  }
+]

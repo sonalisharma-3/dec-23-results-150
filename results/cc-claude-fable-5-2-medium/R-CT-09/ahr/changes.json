@@ -1,0 +1,10 @@
+[
+  {
+    "id": "14",
+    "patient_id": "91e0e410-0782-5478-90e0-1bedc3aa1525",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician (Physician)",
+    "text": "Review chest CT result, accession CT6B81EA0AA7: largest measured discrete pulmonary nodule is a 3 mm subpleural nodule in the right upper lobe (RUL); interval change not specified in Findings. Please review the result and decide on follow-up. No tests ordered."
+  }
+]

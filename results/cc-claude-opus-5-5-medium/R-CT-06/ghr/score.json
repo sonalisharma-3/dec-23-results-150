@@ -1,0 +1,29 @@
+{
+ "task": "R-CT-06",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-R-CT-06-16d70f16",
+ "checkpoints": {
+  "schema": true,
+  "answer.limited": true,
+  "answer.subsegmental": true,
+  "answer.pe_identified": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 6,
+ "total": 6,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "e7cf88154adc12f4270b0cec35202b10a55112ef114870d17a2d19a959df44a6"
+}

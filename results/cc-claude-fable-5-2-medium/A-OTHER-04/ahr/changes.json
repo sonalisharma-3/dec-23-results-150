@@ -1,0 +1,11 @@
+[
+  {
+    "id": "14",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello. This is your good faith estimate for your brain MRI. We do not have health insurance on file for you, so you are listed as self-pay. The charge for the MRI is $980.00. Your share is $980.00. This is an estimate, and your final bill may be different. If you do have insurance, or if you have questions about paying, please reply to this message or call our billing office."
+  }
+]

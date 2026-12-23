@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4245",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Your insurance authorization (request AUF6E9343C) for your transthoracic echocardiogram (CPT 93306) has been approved. Your authorization number is PA51770264. Please keep this number for your records and contact us if you have any questions."
+  }
+]

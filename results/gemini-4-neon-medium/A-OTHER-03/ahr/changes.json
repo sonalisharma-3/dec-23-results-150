@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL2e902a56",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL2e902a56",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "35",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Hello, here is the cost estimate for your upcoming office visit. Based on your insurance plan (Plan 3), your plan is expected to pay $138.00, and your share will be $30.00 for the office visit copay. This is an estimate, not a bill. Please reply if you have any questions."
+  }
+]

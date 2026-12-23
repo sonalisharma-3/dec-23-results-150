@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4246",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello,\n\nWe checked on your insurance authorization request (ID: AU9E971D56) for your CT scan of the chest without contrast (CPT 71250) with Plan 1 (Medicare Advantage). Your request is still pending. Your insurance plan has not made a decision yet, so no authorization number has been issued.\n\nThe request was submitted on February 14, 2026, and the plan's decision deadline of February 28, 2026 has passed.\n\nHere is what happens next. Our team will follow up directly with Insurer 1 to check on this overdue request before your planned March 24, 2026 scan date. Under Medicare Advantage rules, if a plan misses its deadline, we can also review appeal options if needed. We will send you an update here as soon as we receive a decision, including your authorization number if it is approved.\n\nPlease reply to this message or call our office if you have any questions.\n\nThank you,\nPatient Access Team"
+  }
+]

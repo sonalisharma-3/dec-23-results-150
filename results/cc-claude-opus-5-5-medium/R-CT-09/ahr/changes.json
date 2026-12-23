@@ -1,0 +1,10 @@
+[
+  {
+    "id": "14",
+    "patient_id": "91e0e410-0782-5478-90e0-1bedc3aa1525",
+    "committed": true,
+    "kind": "task",
+    "owner": "agent-ahr-physician",
+    "text": "Review CT chest report (accession CT6B81EA0AA7): largest measured pulmonary nodule 3 mm subpleural, right upper lobe (5:126), change unspecified. Review result and determine follow-up."
+  }
+]

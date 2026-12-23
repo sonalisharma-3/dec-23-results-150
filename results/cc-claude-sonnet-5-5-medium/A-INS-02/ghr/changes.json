@@ -1,0 +1,22 @@
+[
+  {
+    "id": "25",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU26A35FA0-statement"
+    ]
+  },
+  {
+    "id": "40",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Your prior authorization request for epoetin alfa (J0885) has been reviewed and meets the plan criteria. Request submitted. We will let you know the insurer's decision."
+  }
+]

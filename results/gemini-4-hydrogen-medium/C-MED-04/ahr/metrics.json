@@ -1,0 +1,81 @@
+{
+ "task": "C-MED-04",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T19:45:37.319195+00:00",
+ "ended_at": "2026-12-23T19:46:10.838275+00:00",
+ "wall_seconds": 33.519,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 29.876676,
+ "num_turns": 1,
+ "model_calls": 6,
+ "steps": 27,
+ "tool_calls": 20,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 47129,
+  "output_tokens": 5673,
+  "thinking_tokens": 3152,
+  "cache_read_tokens": 95021,
+  "total_tokens": 52802
+ },
+ "max_context_tokens": 45995,
+ "cache_hit_ratio": 0.6685,
+ "api_cost_usd": 0.120368,
+ "api_cost_breakdown": {
+  "input": 0.070694,
+  "output_incl_thinking": 0.042548,
+  "cache_read": 0.007127,
+  "total": 0.120368,
+  "thinking_share": 0.02364,
+  "uncached_equivalent": 0.255773,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 189.88,
+ "first_tool_seconds": 3.292,
+ "tools_by_name": {
+  "read_file": 10,
+  "call_mcp_tool": 8,
+  "run_command": 2
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.encounter_list": 1,
+  "ahr.medication_ledger": 2,
+  "ahr.meds_administrations": 2,
+  "ahr.labs_query": 1,
+  "ahr.meds_exposure_summary": 1
+ },
+ "browser_actions": 0,
+ "ahr_tool_calls": 8,
+ "hook_denials": 2,
+ "denied_tools": [
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 0,
+ "server_requests": 15,
+ "server_tool_calls": 8,
+ "server_tool_errors": 0,
+ "server_browser_writes": 0,
+ "chart_actions_logged": 5,
+ "status": "pass",
+ "score": 1,
+ "checkpoints_passed": 7,
+ "checkpoints_total": 7,
+ "failed_checks": [],
+ "harness": "Antigravity CLI"
+}

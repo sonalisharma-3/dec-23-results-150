@@ -1,0 +1,40 @@
+[
+  {
+    "id": "622",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "634",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "646",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "651",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care / Bone health",
+    "text": "Bone-health follow-up after T8 fragility compression fracture (2154-07-30): ensure DXA (77080) and follow-up thoracic/lumbar spine films (72070, 72100) are completed; evaluate for osteoporosis and initiate pharmacologic therapy if confirmed (no anti-osteoporosis medication on file)."
+  },
+  {
+    "id": "661",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Hello,\n\nFollowing your fall on 2154-07-30, you were found to have a compression fracture of a vertebra in your mid-back (T8). Because this kind of fracture can happen when bones are thinner than normal, we have ordered:\n- Follow-up X-rays of your mid-back (thoracic) and lower-back (lumbar) spine to make sure the fracture is healing in good alignment.\n- A DXA bone density scan to check for osteoporosis.\n\nOur care team will contact you to schedule these tests and arrange a follow-up with your primary care provider to review the results and discuss treatment to strengthen your bones if needed. If you have new or worsening back pain, numbness, weakness, or trouble with bladder or bowel control, please seek care right away.\n\nThank you."
+  }
+]

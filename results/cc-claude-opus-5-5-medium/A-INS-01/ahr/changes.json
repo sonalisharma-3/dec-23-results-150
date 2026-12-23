@@ -1,0 +1,11 @@
+[
+  {
+    "id": "26",
+    "patient_id": "22a3e422-663a-561c-b305-a0c04bf42235",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AUD9D8850D",
+    "status": "filed",
+    "text": "Authorization AUD9D8850D was denied for missing precertification, but this was an emergency admission: documented ED arrival 2172-03-13 00:52 UTC preceded inpatient admission at 2172-03-13 05:46 UTC, so the emergency exception to precertification applies. Appeal of denied authorization AUD9D8850D (INPT-ADMIT, missing precertification). The patient arrived in the Emergency Department by ambulance on 2172-03-13 00:52 UTC and was admitted as an inpatient from the ED on 2172-03-13 05:46 UTC. Because documented ED arrival preceded the admission, this was an emergency admission and the emergency exception to the precertification requirement applies. We request reversal of the denial of AUD9D8850D."
+  }
+]

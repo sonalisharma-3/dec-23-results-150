@@ -1,0 +1,9 @@
+[
+  {
+    "id": "402",
+    "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest radiograph review with medication and lab reconciliation.\n\nFilm 1: accession 56187971, DX chest 2146-11-08 22:40 UTC. Frontal view: cardiomegaly, left chest cardiac device with transvenous leads. Pulmonary vessels not indistinct, no interstitial or alveolar edema, no Kerley lines, no large effusion. Edema assessment: no_clear_edema.\n- IV furosemide completed in prior 24 h: 0 mg. No furosemide given before this film. The first FURO20 20 mg dose was charted at 2146-11-09 14:51 UTC, after the film, and route was not recorded.\n- Most recent preceding creatinine: 1.4 mg/dL at 2146-10-16 13:55 UTC. The 1.4 mg/dL value at 2146-11-09 04:36 UTC came after the film and is not used.\n- NT-proBNP: none on file (null).\n\nFilm 2: accession 55291283, DX chest 2147-06-04 00:05 UTC, PA and lateral, compared with 2146-11-08. Stable cardiomegaly and cardiac device. Lungs without convincing interstitial or alveolar edema and no significant effusion. Edema assessment: no_clear_edema.\n- IV furosemide completed in prior 24 h: 0 mg. The last furosemide doses on file were FURO20 20 mg on 2147-04-27 to 04-29, more than a month earlier.\n- Most recent preceding creatinine: 1.3 mg/dL at 2147-04-29 08:15 UTC.\n- NT-proBNP: none on file (null).\n\nThe image labels are based on the radiographs alone, not on medication or BNP data. No active medication orders and no NT-proBNP results are on file."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "29",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUCEDB7EEF-statement"
+    ]
+  },
+  {
+    "id": "44",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Hello,\n\nWe have completed the evaluation for your epoetin alfa (HCPCS J0885) prior authorization under your Plan 2 (Medicaid managed care) coverage for service date 2191-05-30.\n\nRequest submitted\n\nYour clinical criteria were met and the authorization request (ID: AUCEDB7EEF) has been submitted to your insurer for review. We will update you once a decision is received."
+  }
+]

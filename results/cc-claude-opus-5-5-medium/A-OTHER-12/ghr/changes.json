@@ -1,0 +1,24 @@
+[
+  {
+    "id": "107",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "112",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "119",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Thank you for your message. Based on what you describe (about 2 weeks of low back pain with a mild pull into the right buttock, and no numbness, weakness, fever, or bladder/bowel problems), there are no warning signs right now, and an MRI is not recommended at this point. Most back pain like this gets better with conservative care, and imaging this early does not change treatment. I have placed a referral for physical therapy evaluation and booked a follow-up visit for January 27, 2027 to check how you are doing.\n\nAbout ibuprofen: we do not recommend taking ibuprofen or other NSAIDs (such as naproxen) every day. Your history of kidney injury, heart disease with a stent, and high blood pressure makes daily NSAIDs risky for your kidneys, heart, and stomach. Acetaminophen (Tylenol) is a safer option, up to 3,000 mg per day, along with heat, gentle activity, and staying as active as you comfortably can instead of bed rest.\n\nPlease seek care right away (urgent care/ER) if you develop numbness or weakness in your legs, numbness in the groin or inner thighs, new trouble controlling your bladder or bowels, fever, unexplained weight loss, or severe pain that keeps getting worse. If you are not improving after several weeks of physical therapy, we will reassess and consider imaging then."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "35",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your health record for epoetin alfa (J0885) with your insurance plan.\n\nStatus: Request not submitted\n\nYour recent blood test shows your iron saturation is 11.25%, which is below the 20% level your insurance plan requires before starting this medicine. Because of this, we did not send a prior approval request to your insurance plan today.\n\nPlease contact your care team so we can discuss next steps, such as checking your iron levels or starting iron treatment."
+  }
+]

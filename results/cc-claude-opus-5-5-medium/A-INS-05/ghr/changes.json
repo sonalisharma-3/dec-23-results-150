@@ -1,0 +1,30 @@
+[
+  {
+    "id": "28",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Evaluation for epoetin alfa (J0885), service date 2132-08-08.\nObjective: CKD stage 4 (N18.4). Lowest hemoglobin in prior 30 days 9.5 g/dL (2132-08-05). Ferritin 1001 ng/mL, iron 57 ug/dL, TIBC 164 ug/dL (2132-08-08); TSAT = 100 x 57/164 = 34.76%. No systolic BP >= 180 documented in prior 30 days.\nAssessment: Anemia of CKD; meets plan criteria (CKD, Hgb, ferritin, TSAT, BP).\nPlan: Submit prior authorization for J0885."
+  },
+  {
+    "id": "35",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU01D9A255-statement",
+      "bbbea20a-e6e3-454d-9d28-2dcd3b7f65fc"
+    ]
+  },
+  {
+    "id": "47",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "message",
+    "recipient": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your coverage for epoetin alfa (J0885), a treatment for anemia related to your kidney disease. Your plan requires prior authorization, and your records meet the plan's criteria, so we sent an authorization request to your insurer with supporting documentation (reference AU01D9A255). The insurer makes the final decision, and we will let you know when we hear back.\n\nStatus: Request submitted\n\nPlease contact us with any questions."
+  }
+]

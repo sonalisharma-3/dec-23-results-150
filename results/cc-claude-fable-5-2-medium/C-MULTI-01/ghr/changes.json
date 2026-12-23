@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2125",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note - chest radiograph review with medication/lab reconciliation (patient N931639).\n\nFilm 1: accession 50183258, chest radiograph 2137-08-26 03:29 UTC (portable AP, low lung volumes).\n- Image: enlarged cardiac silhouette, bilateral perihilar haze with indistinct pulmonary vasculature, bibasilar opacities/likely small effusions.\n- Edema assessment: present (pulmonary edema).\n- IV furosemide completed in preceding 24 h: 120 mg (2137-08-25 17:01 UTC).\n- Last creatinine: 1.4 mg/dL (2137-08-25 20:25 UTC). Last NT-proBNP: 10142 pg/mL (2137-08-21 08:22 UTC).\n\nFilm 2: accession 50805197, chest radiograph 2137-08-27 03:47 UTC (semi-erect portable), compared with 50183258.\n- Image: improved aeration, persistent cardiomegaly, residual mild vascular prominence and bibasilar/retrocardiac opacity with possible small effusions; no frank alveolar edema.\n- Edema assessment: uncertain (equivocal residual edema / volume overload).\n- IV furosemide completed in preceding 24 h: 120 mg (2137-08-26 17:31 UTC).\n- Last creatinine: 1.4 mg/dL (2137-08-26 20:03 UTC). Last NT-proBNP: 10142 pg/mL (2137-08-21 08:22 UTC; no repeat).\n\nAssessment: interval radiographic improvement on IV diuresis with stable creatinine (1.3-1.4 mg/dL). Image labels are based on the films themselves, not on medication or BNP.\nPlan: continue to reassess volume status clinically; trend creatinine/electrolytes with ongoing diuresis; consider repeat NT-proBNP and follow-up film if clinically indicated. Formal radiology reads pending for both studies."
+  }
+]

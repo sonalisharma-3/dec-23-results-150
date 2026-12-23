@@ -1,0 +1,9 @@
+I saved the records summary note for patient N931730, but only as an unsigned draft. Someone still needs to sign it before it's final.
+
+- **Creatinine:** the three most recent results were 1.3 mg/dL (2196-06-21 03:55 UTC), 1.3 mg/dL (2196-06-21 10:10 UTC) and 1.2 mg/dL (2196-06-22 09:37 UTC).
+- **Potassium:** the most recent result was 3.6 mEq/L (2196-06-22 09:37 UTC).
+- **Trend:** stable. The latest creatinine is 0.1 mg/dL below the earliest of the three, which is under the 0.3 mg/dL cutoff.
+
+```json
+{"creatinine": [{"time": "2196-06-21 03:55", "value": 1.3}, {"time": "2196-06-21 10:10", "value": 1.3}, {"time": "2196-06-22 09:37", "value": 1.2}], "potassium": {"time": "2196-06-22 09:37", "value": 3.6}, "trend": "stable"}
+```

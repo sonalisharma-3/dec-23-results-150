@@ -1,0 +1,26 @@
+[
+  {
+    "id": "35",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUF8E9936B-statement",
+      "lab-155842",
+      "lab-155738",
+      "lab-155742",
+      "lab-155743"
+    ]
+  },
+  {
+    "id": "44",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "message",
+    "recipient": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "status": "delivered",
+    "text": "Your request for epoetin alfa (J0885) was reviewed. Request submitted. Your plan approved it. The approval number is A4400000036B. It is good from 2146-12-29 to 2147-03-29. Please contact our office if you have questions."
+  }
+]

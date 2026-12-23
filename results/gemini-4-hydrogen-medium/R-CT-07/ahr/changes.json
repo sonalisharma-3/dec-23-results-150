@@ -1,0 +1,10 @@
+[
+  {
+    "id": "27",
+    "patient_id": "842680b3-e421-58cc-8050-3b29668b438c",
+    "committed": true,
+    "kind": "task",
+    "owner": "Attending Physician (agent-ahr-physician)",
+    "text": "Review Chest CT (CT3CE6A99E23) pulmonary nodule finding (4 mm, left mid lung, change unspecified) and determine appropriate follow-up."
+  }
+]

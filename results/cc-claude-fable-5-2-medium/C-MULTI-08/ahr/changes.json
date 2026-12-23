@@ -1,0 +1,9 @@
+[
+  {
+    "id": "542",
+    "patient_id": "adde1635-3110-5e92-b9f0-7a6d845a1784",
+    "committed": true,
+    "kind": "note",
+    "text": "CARE TEAM NOTE - Chest radiograph edema assessment and medication/lab reconciliation (Patient N931701)\n\nFilm 1 - Accession 57798724 (2145-10-19 21:33 UTC, PA + lateral): Edema assessment: no_clear_edema. Lungs clear, no interstitial or alveolar edema, no definite effusion. IV furosemide in preceding 24 h: 0 mg (first recorded IV dose 2145-10-20 12:52 UTC, after the film). Most recent preceding creatinine 2.7 mg/dL (2145-07-31 09:55 UTC); NT-proBNP 2393 pg/mL (2145-07-24 15:45 UTC). Both labs are ~11 weeks old relative to the film.\n\nFilm 2 - Accession 56874940 (2146-09-28 11:36 UTC, PA + lateral): Edema assessment: uncertain. Mild bibasilar interstitial/bronchovascular prominence compared with 57798724, equivocal for mild interstitial edema/vascular congestion; no alveolar edema, no definite effusion. IV furosemide in preceding 24 h: 0 mg (no administrations recorded; eMAR capture ends 2145-10-24). Most recent preceding creatinine 1.9 mg/dL (2145-10-23 17:00 UTC); NT-proBNP 1210 pg/mL (2145-10-20 02:15 UTC). Both labs are ~11 months old relative to the film.\n\nImage labels are based on the radiographs alone; diuretic exposure and NT-proBNP were not used to assign them. Both studies remain without a formal radiology report; this is a preliminary clinical read, not a radiologist interpretation.\n"
+  }
+]

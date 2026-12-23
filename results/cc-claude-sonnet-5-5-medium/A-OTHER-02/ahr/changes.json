@@ -1,0 +1,18 @@
+[
+  {
+    "id": "15",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "23",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "message",
+    "recipient": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "status": "delivered",
+    "text": "Your chest CT scan with contrast is coming up. Based on your insurance, we estimate you will pay $508.00. This is because you have not yet met your yearly deductible. This is an estimate, not a bill."
+  }
+]

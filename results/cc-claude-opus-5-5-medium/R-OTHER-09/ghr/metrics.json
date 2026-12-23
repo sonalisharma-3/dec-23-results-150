@@ -1,0 +1,82 @@
+{
+ "task": "R-OTHER-09",
+ "arm": "ghr",
+ "model": "cc-claude-opus-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T20:02:36.491703+00:00",
+ "ended_at": "2026-12-23T20:05:00.941266+00:00",
+ "wall_seconds": 144.45,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 142.905,
+ "num_turns": 46,
+ "model_calls": 28,
+ "steps": 73,
+ "tool_calls": 45,
+ "tool_errors": 4,
+ "tokens": {
+  "input_tokens": 56,
+  "output_tokens": 6059,
+  "thinking_tokens": 1446,
+  "cache_read_tokens": 977561,
+  "total_tokens": 6115,
+  "cache_write_tokens": 50429
+ },
+ "max_context_tokens": 57053,
+ "cache_hit_ratio": 0.9999,
+ "api_cost_usd": 0.720348,
+ "api_cost_breakdown": {
+  "input": 0.000224,
+  "output_incl_thinking": 0.12118,
+  "cache_read": 0.195512,
+  "cache_write": 0.403432,
+  "total": 0.720348,
+  "prices_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 42.4,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 45
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 10,
+  "ehrbrowser.browser_wait_for": 4,
+  "ehrbrowser.browser_click": 11,
+  "ehrbrowser.browser_take_screenshot": 6,
+  "ehrbrowser.browser_find": 9,
+  "ehrbrowser.browser_mouse_click_xy": 1,
+  "ehrbrowser.browser_resize": 1,
+  "ehrbrowser.browser_fill_form": 2
+ },
+ "browser_actions": 45,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 6,
+ "screenshot_files": 6,
+ "page_snapshots": 10,
+ "server_requests": 93,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 5,
+ "chart_actions_logged": 10,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 9,
+ "checkpoints_total": 10,
+ "failed_checks": [
+  "evidence.report.states:endotracheal tube"
+ ],
+ "harness": "Claude Code"
+}

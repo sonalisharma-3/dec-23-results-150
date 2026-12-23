@@ -1,0 +1,54 @@
+[
+  {
+    "id": "24",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL59c4d819",
+    "code": "270"
+  },
+  {
+    "id": "25",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL59c4d819",
+    "code": "271"
+  },
+  {
+    "id": "28",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELfecea888",
+    "code": "270"
+  },
+  {
+    "id": "29",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "ELfecea888",
+    "code": "271"
+  },
+  {
+    "id": "34",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71275"
+  },
+  {
+    "id": "55",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Hello, we checked both of your insurance plans for your upcoming chest CT scan. Based on your coverage, your estimated out-of-pocket share is $2300.00. This is a good faith estimate, not a bill. Please let us know if you have any questions."
+  }
+]

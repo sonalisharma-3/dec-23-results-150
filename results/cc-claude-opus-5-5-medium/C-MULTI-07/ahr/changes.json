@@ -1,0 +1,9 @@
+[
+  {
+    "id": "31",
+    "patient_id": "5a9c38b3-3be3-50d4-b193-2c03bfef8ce9",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note - Chest radiograph reconciliation (report findings only, indication ignored).\n\nFilm 1: accession 55324041 (2179-11-27 13:57 UTC). Edema: PRESENT - \"mild interstitial pulmonary edema that has developed in the interim\". IV furosemide in preceding 24h: 40 mg (20 mg 02:13, 20 mg 07:41). Last creatinine 1.4 mg/dL at 2179-11-27 10:54 UTC. NT-proBNP: none on record.\n\nFilm 2: accession 55888496 (2179-11-27 18:19 UTC). Edema: NOT MENTIONED in findings/impression (decreased vascular congestion/plethora, small bilateral effusions, \"slight improvement in fluid status\"). IV furosemide in preceding 24h: 80 mg (20 mg 02:13, 20 mg 07:41, 40 mg 15:50). Last creatinine 1.4 mg/dL at 2179-11-27 10:54 UTC. NT-proBNP: none on record.\n\nNo explicit statement of improvement of pulmonary edema itself on the later film (only vascular congestion/fluid status changes). Creatinine rose from 1.0 (11-26 13:17) to 1.4 (11-27) during diuresis; consider repeat BMP."
+  }
+]

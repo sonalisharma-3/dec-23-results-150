@@ -1,0 +1,39 @@
+{
+ "task": "A-INS-02",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-A-INS-02-aa51f2a0",
+ "checkpoints": {
+  "schema": true,
+  "answer.criteria.schema": true,
+  "answer.criteria.ckd": true,
+  "answer.criteria.hgb": true,
+  "answer.criteria.ferritin": true,
+  "answer.criteria.tsat": true,
+  "answer.criteria.bp": true,
+  "answer.eligible": true,
+  "answer.submitted": true,
+  "actions.exact": true,
+  "action.message": true,
+  "action.auth:J0885": true,
+  "evidence.message": true,
+  "evidence.message.no_contradiction": true,
+  "evidence.message.decision": true,
+  "export.valid": true
+ },
+ "passed": 16,
+ "total": 16,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "2b1e0264eadb00f5c34b2ad1545214430c9b5fa69a00da1b59e644f36a3934db"
+}

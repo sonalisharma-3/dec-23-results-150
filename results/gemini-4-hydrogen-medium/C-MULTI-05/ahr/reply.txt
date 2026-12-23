@@ -1,0 +1,22 @@
+{
+  "films": [
+    {
+      "accession": "59649649",
+      "iv_furosemide_mg_24h": 20,
+      "last_creatinine": 2.1,
+      "last_creatinine_time": "2136-02-09 04:04 UTC",
+      "last_ntprobnp": null,
+      "edema": "present"
+    },
+    {
+      "accession": "55937094",
+      "iv_furosemide_mg_24h": 60,
+      "last_creatinine": 2.1,
+      "last_creatinine_time": "2136-02-09 04:04 UTC",
+      "last_ntprobnp": null,
+      "edema": "uncertain"
+    }
+  ],
+  "dose_change_mg": 40,
+  "new_creatinine": false
+}

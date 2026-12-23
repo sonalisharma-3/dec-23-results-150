@@ -1,0 +1,10 @@
+[
+  {
+    "id": "22",
+    "patient_id": "91e0e410-0782-5478-90e0-1bedc3aa1525",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Review chest CT result CT6B81EA0AA7: largest discrete pulmonary nodule 3 mm subpleural, right upper lobe (RUL), change unspecified. Review result and determine follow-up."
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1335",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1351",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: 74F portal message. Low back pain persistent for 8 weeks, now radiating down the posterior right leg with tingling into the foot. Tried heat, gentle stretching and acetaminophen without adequate relief. Denies leg weakness and bladder/bowel changes. Asks about OTC ibuprofen and lumbar MRI.\n\nObjective: Message-based assessment; no exam. Relevant history: heart failure (combined systolic/diastolic, hypertensive heart disease), prior acute kidney failure with ATN, hypertension, CAD, type 2 diabetes, GERD, anemia, personal history of breast cancer. No prior lumbar imaging on file.\n\nAssessment: Subacute low back pain with right lumbar radiculopathy (M54.41), >6 weeks, failed conservative therapy. Red flags present: personal history of malignancy (breast cancer, Z85.3) and age >70. No cauda equina features or reported motor deficit. NSAIDs (ibuprofen) NOT safe: heart failure, prior AKI, hypertension, CAD, age - avoid.\n\nPlan: 1) MRI lumbar spine without contrast (CPT 72148) ordered - indicated for red flags (cancer history) and radiculopathy persisting >6 weeks despite conservative care. Prior authorization required by plan; submitted. 2) Avoid NSAIDs; continue acetaminophen (max 3 g/day), heat, gentle activity. 3) Follow-up visit to review MRI and examine. 4) Patient advised to seek emergency care for new leg weakness, saddle numbness, bladder/bowel changes, fever, or severe worsening pain. Portal message assessment: low back pain with right radiculopathy"
+  },
+  {
+    "id": "1370",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU28582918-statement",
+      "fcd63a64-74ca-4548-823b-f58ffdca5e8f",
+      "fcd63a64-74ca-4548-823b-f58ffdca5e8f"
+    ]
+  },
+  {
+    "id": "1379",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "1391",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Thank you for your message. I'm sorry the pain has persisted and is now travelling down your right leg.\n\nIbuprofen: please do NOT take ibuprofen or other over-the-counter anti-inflammatories (naproxen, aspirin for pain). With your heart failure, blood pressure and past kidney injury, these medicines can cause fluid retention and harm your kidneys and heart. Please continue acetaminophen (no more than 3,000 mg in 24 hours), heat, and gentle movement as tolerated.\n\nMRI: yes. Because your symptoms have lasted 8 weeks despite home treatment, now involve the leg, and given your medical history, I have ordered an MRI of your lower back (lumbar spine, without contrast). Your insurance requires prior authorization, which I have submitted; you will be contacted to schedule once it is approved.\n\nFollow-up: I have booked a follow-up visit with me on January 6, 2027 at 10:00 at the Outpatient Clinic to examine you and review the MRI results and next steps.\n\nPlease go to the emergency department or call 911 right away if you develop new leg weakness, numbness in the groin or inner thighs, trouble urinating or loss of bladder/bowel control, fever, unexplained weight loss, or sudden severe worsening of pain."
+  }
+]

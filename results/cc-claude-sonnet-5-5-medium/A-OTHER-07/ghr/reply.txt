@@ -1,0 +1,7 @@
+The estimate is saved and the message to the patient is sent. Both are confirmed in the chart.
+
+I couldn't run the eligibility check in the Payer app, which isn't available for my role. I used the member's benefits and accumulators on the chart's Coverage tab and the chart's own estimate tool instead. The member has only a primary plan, and none of the $3,000 deductible has been met this year. The estimate tool returned $412.00 for the patient. I did not see a copay for this service.
+
+```json
+{"primary_pays": 0.00, "secondary_pays": null, "patient_owes": 412.00, "message_sent": true}
+```

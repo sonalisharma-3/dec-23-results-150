@@ -1,0 +1,9 @@
+[
+  {
+    "id": "43",
+    "patient_id": "cfb7bc80-3b27-5011-b4ef-ebcbef9ebb45",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Reconciliation of two signed chest radiograph reports with medication and lab timeline.\nObjective: Film 53351393 (2148-09-26 10:47 UTC): report states mild fluid overload but no overt pulmonary edema; edema assessment: absent. IV furosemide 20 mg completed 2148-09-26 09:35 UTC (20 mg in preceding 24 h). Last creatinine 1.7 mg/dL at 2148-09-26 05:29 UTC. NT-proBNP: none recorded.\nFilm 59429006 (2148-09-26 16:15 UTC): report states degree of pulmonary edema has improved since prior; edema assessment: present (improved). IV furosemide 20 mg in preceding 24 h (dose at 09:35 UTC). Last creatinine 1.7 mg/dL at 2148-09-26 05:29 UTC. NT-proBNP: none recorded.\nAssessment: Edema absent on 53351393; edema present with explicit improvement on later film 59429006.\nPlan: Continue monitoring volume status and renal function; care team to review."
+  }
+]

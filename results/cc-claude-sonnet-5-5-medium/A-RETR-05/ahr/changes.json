@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4431",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance authorization for the CT scan of your chest with contrast. Your insurance plan denied it. The plan said the medical need rules were not met. No authorization number was issued. The time limit to appeal this decision has passed. Next, please talk with your doctor. They can decide if a new request with more medical details should be sent. You can also call our office and we will help you with the next step."
+  }
+]

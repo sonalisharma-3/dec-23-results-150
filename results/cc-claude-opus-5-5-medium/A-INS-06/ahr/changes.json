@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4120",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Hello. We checked if your plan would cover epoetin alfa (J0885), a shot that helps your body make red blood cells. Your latest blood tests show your iron level is too low right now for this shot to meet the plan rules. Your body needs enough iron for this medicine to work. So we did not send the request to your plan at this time. Your care team will talk with you about ways to raise your iron first. After that, we can check again.\nStatus: Request not submitted"
+  }
+]

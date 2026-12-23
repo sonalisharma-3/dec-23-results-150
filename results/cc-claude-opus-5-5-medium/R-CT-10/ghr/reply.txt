@@ -1,0 +1,7 @@
+I created the follow-up task in the patient's chart and confirmed it appears in the Tasks tab as "Care coordination". It is assigned to **Primary care** with routine priority. The description names accession CT4923391A53 and the 10 mm right lung base nodule. I didn't order any tests.
+
+Two nodules in Findings both measure 10 mm: one in the right middle lobe and one in the medial right lung base. I picked the right lung base nodule because Findings say only that one "should be re-evaluated on follow-up chest CT." Change is "unspecified" because the study lists no earlier exams. The PACS image viewer gave an error, so I read the report text from the worklist preview.
+
+```json
+{"size_mm": 10, "location": "right lung base", "change": "unspecified"}
+```

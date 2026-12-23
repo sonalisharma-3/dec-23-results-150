@@ -1,0 +1,3 @@
+```json
+{"criteria":{"ckd":false,"hgb":false,"ferritin":false,"tsat":false,"bp":true},"eligible":false,"submitted":false}
+```

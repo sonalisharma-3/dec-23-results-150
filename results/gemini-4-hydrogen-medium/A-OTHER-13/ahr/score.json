@@ -1,0 +1,34 @@
+{
+ "task": "A-OTHER-13",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-A-OTHER-13-19a32bae",
+ "checkpoints": {
+  "schema": true,
+  "answer.nsaid_safe": false,
+  "answer.red_flag_present": true,
+  "answer.mri_indicated": true,
+  "answer.auth_submitted": true,
+  "actions.exact": true,
+  "action.order:97161": true,
+  "action.task": true,
+  "action.message": true,
+  "evidence.message.topics": true,
+  "export.valid": true
+ },
+ "passed": 10,
+ "total": 11,
+ "checkpoint_score": 0.9090909090909091,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "6e0f2e935c5127508ec424b12dd361747c78208f94d1d2ea7037b5959b5f9c9e"
+}

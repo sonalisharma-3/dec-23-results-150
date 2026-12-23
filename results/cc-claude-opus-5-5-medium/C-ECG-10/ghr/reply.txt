@@ -1,0 +1,11 @@
+Reading for patient N931653's ECG from 2137-08-22 15:12 UTC: sinus rhythm.
+
+- **Regular rhythm:** In lead II the beats come at a steady interval of about 770 ms, which matches the listed rate of 78/min.
+- **P waves:** The machine measures them with a normal PR interval (186 ms) and normal P axis (31°). The tracing looks consistent with that, but the baseline is noisy, so they're hard to confirm by eye.
+- **Two extra beats:** There are two wide, early beats (likely PVCs), each followed by a pause. They don't change the underlying rhythm.
+
+I only viewed the tracing. I didn't use the "Interpret" button, so the ECG is still marked Unread in the chart.
+
+```json
+{"rhythm": "sinus"}
+```

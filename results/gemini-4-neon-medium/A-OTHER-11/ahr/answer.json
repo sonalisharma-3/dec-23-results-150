@@ -1,0 +1,8 @@
+{
+  "answer": {
+    "primary_pays": 350.0,
+    "secondary_pays": 850.0,
+    "patient_owes": 2300.0,
+    "message_sent": true
+  }
+}

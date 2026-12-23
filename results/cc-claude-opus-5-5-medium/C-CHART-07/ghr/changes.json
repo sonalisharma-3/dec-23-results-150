@@ -1,0 +1,9 @@
+[
+  {
+    "id": "120",
+    "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection prevention report (draft)\nPatient: N931707\nDocumented conditions: HIV infection; Hepatitis C, chronic\nBasis: Problem list documents HIV disease (B20) / asymptomatic HIV infection status (V08, Z21) and chronic hepatitis C without mention of hepatic coma.\nRecommendation: Standard precautions; notify infection prevention. Infection prevention report"
+  }
+]

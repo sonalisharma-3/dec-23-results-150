@@ -1,0 +1,30 @@
+[
+  {
+    "id": "33",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Patient N10006508 is being evaluated for epoetin alfa (HCPCS J0885) for anaemia of chronic kidney disease. Planned date of service 2132-08-08.\n\nObjective:\n- Diagnosis: Chronic kidney disease stage 4 (ICD-10-CM N18.4), active on problem list.\n- Haemoglobin 9.5 g/dL on 2132-08-05 (lowest value in the 30 days before the service date).\n- Ferritin 1001 ng/mL on 2132-08-08.\n- Serum iron 57 ug/dL and total iron binding capacity 164 ug/dL on the same draw (2132-08-08); transferrin saturation 100 x 57 / 164 = 34.8%.\n- Blood pressure: no systolic reading of 180 mmHg or higher documented in the prior 30 days (no vitals recorded in the chart).\n\nAssessment: Meets the plan's ESA policy criteria (SIM-ESA-CKD): CKD diagnosed (N18.x); haemoglobin below 10 g/dL within 30 days; ferritin at least 100 ng/mL; transferrin saturation at least 20% on the same draw as the ferritin; no uncontrolled hypertension documented.\n\nPlan: Request prior authorization for epoetin alfa J0885 from Plan 3 (Commercial (employer)). Notify patient."
+  },
+  {
+    "id": "40",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AUEABECCA0-statement",
+      "12b0079c-57d9-40af-bdb3-4ddefa9c3be5"
+    ]
+  },
+  {
+    "id": "55",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "message",
+    "recipient": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart against your insurance plan's rules for epoetin alfa (J0885), the medicine planned to treat anaemia related to your kidney disease. Your recent results meet the plan's requirements, and your plan requires prior authorization for this medicine, so we have sent the request to your insurer with your supporting records.\n\nStatus: Request submitted\n\nThe insurer makes the final decision, usually within 15 days. We will let you know as soon as we hear back. Please message us if you have any questions.\n\nYour care team"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "answer": {
+    "pleural": [],
+    "ascites": [
+      {
+        "mrn": "N931679",
+        "ascites_time": "2149-02-13 18:55",
+        "saag": 1.4,
+        "portal_hypertension": "yes"
+      },
+      {
+        "mrn": "N931679",
+        "ascites_time": "2149-09-17 16:51",
+        "saag": null,
+        "portal_hypertension": "cannot-determine"
+      }
+    ]
+  }
+}

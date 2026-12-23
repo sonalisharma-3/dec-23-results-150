@@ -1,0 +1,54 @@
+[
+  {
+    "id": "16",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELb61bc4eb",
+    "code": "270"
+  },
+  {
+    "id": "17",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELb61bc4eb",
+    "code": "271"
+  },
+  {
+    "id": "20",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELa1e93913",
+    "code": "270"
+  },
+  {
+    "id": "21",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELa1e93913",
+    "code": "271"
+  },
+  {
+    "id": "24",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "estimate",
+    "code": "72148"
+  },
+  {
+    "id": "35",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "message",
+    "recipient": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "status": "delivered",
+    "text": "Hello, we estimated the cost of your upcoming MRI of the lower back (lumbar spine, without contrast). Your primary plan is expected to pay $240.00 and your Medicaid plan is expected to pay $410.00. You are expected to owe $0.00 for this service. This is an estimate, not a bill."
+  }
+]

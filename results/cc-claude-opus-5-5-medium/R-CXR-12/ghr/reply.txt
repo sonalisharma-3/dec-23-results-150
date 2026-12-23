@@ -1,0 +1,10 @@
+I compared both chest X-rays in PACS. The worklist times give 57648366 (07:31) as earlier and 56175428 (15:31) as later, and PACS also labels 57648366 as the prior. No reports were written, nothing was signed, and no orders or messages were created.
+
+- **Support devices:** The earlier portable film shows no tubes or lines. The later supine portable film shows an endotracheal tube, two enteric tubes and ECG leads.
+- **ET tube:** The tip sits in the trachea above the carina.
+- **Gastric tips:** Two enteric tubes run below the diaphragm into the left upper abdomen. One has a bright, dense tip segment and the other is thinner and goes slightly further. Both tips look to be in the stomach.
+- **Earlier effusion:** This is the least certain call. The right costophrenic angle looks blunted and hazy, and the left one is sharp. I read that as a small right effusion.
+
+```json
+{"earlier_accession": "57648366", "later_accession": "56175428", "later_ETT": "above", "gastric_tips": "two", "earlier_effusion": "present"}
+```

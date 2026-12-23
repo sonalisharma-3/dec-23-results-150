@@ -1,0 +1,89 @@
+{
+ "task": "A-OTHER-18",
+ "arm": "ahr",
+ "model": "gemini-4-carbon-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T07:49:59.982098+00:00",
+ "ended_at": "2026-12-23T08:05:23.957163+00:00",
+ "wall_seconds": 923.975,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "832ea53",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 918.914132,
+ "num_turns": 1,
+ "model_calls": 14,
+ "steps": 58,
+ "tool_calls": 42,
+ "tool_errors": 2,
+ "tokens": {
+  "input_tokens": 123144,
+  "output_tokens": 78992,
+  "thinking_tokens": 75021,
+  "cache_read_tokens": 871700,
+  "total_tokens": 202136
+ },
+ "max_context_tokens": 112840,
+ "cache_hit_ratio": 0.8762,
+ "api_cost_usd": 2.246756,
+ "api_cost_breakdown": {
+  "input": 0.492576,
+  "output_incl_thinking": 1.57984,
+  "cache_read": 0.17434,
+  "total": 2.246756,
+  "thinking_share": 1.50042,
+  "uncached_equivalent": 5.559216,
+  "prices_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 85.96,
+ "first_tool_seconds": 8.466,
+ "tools_by_name": {
+  "read_file": 22,
+  "call_mcp_tool": 19,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.encounter_list": 1,
+  "ahr.problems_consolidate": 1,
+  "ahr.record_query": 8,
+  "ahr.terminology_reference_lookup": 1,
+  "ahr.payer_billing_queue_search": 1,
+  "ehrbrowser.browser_navigate": 1,
+  "ahr.records_inspect": 1,
+  "ehrbrowser.browser_snapshot": 3,
+  "ehrbrowser.browser_click": 1
+ },
+ "browser_actions": 5,
+ "ahr_tool_calls": 14,
+ "hook_denials": 1,
+ "denied_tools": [
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 3,
+ "server_requests": 245,
+ "server_tool_calls": 14,
+ "server_tool_errors": 1,
+ "server_browser_writes": 1,
+ "chart_actions_logged": 7,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 11,
+ "checkpoints_total": 14,
+ "failed_checks": [
+  "answer.hccs.complete",
+  "answer.hccs.item_2",
+  "answer.hccs.item_4"
+ ],
+ "harness": "Antigravity CLI"
+}

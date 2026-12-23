@@ -1,0 +1,54 @@
+[
+  {
+    "id": "18",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL329dac11",
+    "code": "270"
+  },
+  {
+    "id": "19",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "EL329dac11",
+    "code": "271"
+  },
+  {
+    "id": "22",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL73da10d3",
+    "code": "270"
+  },
+  {
+    "id": "23",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL73da10d3",
+    "code": "271"
+  },
+  {
+    "id": "26",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "estimate",
+    "code": "72148"
+  },
+  {
+    "id": "34",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "message",
+    "recipient": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "status": "delivered",
+    "text": "Hello. Here is the cost estimate for your MRI of the lower back (code 72148). Your first plan is expected to pay $240.00. Your Medicaid plan is expected to pay $410.00. Your share is $0.00. You should not get a bill for this test. An estimate you may see in the portal shows $1,560.00, but that is before your Medicaid plan is counted. This is an estimate, not a bill. Please message us if you have questions."
+  }
+]

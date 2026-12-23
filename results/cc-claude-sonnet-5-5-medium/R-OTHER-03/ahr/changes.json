@@ -1,0 +1,13 @@
+[
+  {
+    "id": "46",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-cdd51ae18a9ebe585cd7290025fb6645",
+    "text": "1. New bilateral airspace opacities, right greater than left, since 2140-01-23. 2. Possible new small bilateral pleural effusions; no pneumothorax. 3. Heart size unchanged. 4. No support devices; ECG leads only, unchanged. New bilateral airspace opacities, right greater than left; lungs were clear previously. Possible small bilateral effusions, new. No pneumothorax. Heart size is grossly unchanged. No endotracheal tube, central line or enteric tube; external ECG leads only, unchanged. Portable supine AP view of the chest. TECHNIQUE: Portable supine AP view of the chest.\nCOMPARISON: Chest radiograph 2140-01-23, accession 50938342.\nFINDINGS: New bilateral airspace opacities, right greater than left; lungs were clear previously. Possible small bilateral effusions, new. No pneumothorax. Heart size is grossly unchanged. No endotracheal tube, central line or enteric tube; external ECG leads only, unchanged.\nIMPRESSION: 1. New bilateral airspace opacities, right greater than left, since 2140-01-23. 2. Possible new small bilateral pleural effusions; no pneumothorax. 3. Heart size unchanged. 4. No support devices; ECG leads only, unchanged. ",
+    "impression": "1. New bilateral airspace opacities, right greater than left, since 2140-01-23. 2. Possible new small bilateral pleural effusions; no pneumothorax. 3. Heart size unchanged. 4. No support devices; ECG leads only, unchanged.",
+    "technique": "Portable supine AP view of the chest.",
+    "findings": "New bilateral airspace opacities, right greater than left; lungs were clear previously. Possible small bilateral effusions, new. No pneumothorax. Heart size is grossly unchanged. No endotracheal tube, central line or enteric tube; external ECG leads only, unchanged."
+  }
+]

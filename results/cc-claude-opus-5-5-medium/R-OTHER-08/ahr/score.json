@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-08",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-R-OTHER-08-254f2a6c",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-c1cb490909234b91034cd634e73ba847": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:picc@coil": false,
+  "evidence.report.states:effusion": true,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 10,
+ "checkpoint_score": 0.9,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "ed1a727a437d48702ae5c069e8ab439e240629986fdec9b354de118c4a0d9ebf"
+}

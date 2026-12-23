@@ -1,0 +1,9 @@
+[
+  {
+    "id": "51",
+    "patient_id": "9b630cc7-4752-5a1d-a55d-4118e3086234",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: chest radiograph reconciliation. Film 53370316 (2111-01-01 04:45 UTC): edema uncertain (report hedges, findings \"may be due to\" pneumonia and pulmonary edema); IV furosemide 20 mg in preceding 24 h; last creatinine 0.6 mg/dL (2111-01-01 00:21 UTC); last NTproBNP 5657 pg/mL. Film 55911123 (2111-01-02 05:29 UTC): edema uncertain (report hedges, interval progression \"may be due to\" pulmonary edema on pneumonia); IV furosemide 20 mg in preceding 24 h; last creatinine 0.6 mg/dL (2111-01-02 01:55 UTC, a newer draw); last NTproBNP 5657 pg/mL. Dose change between films 0 mg."
+  }
+]

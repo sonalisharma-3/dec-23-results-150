@@ -1,0 +1,11 @@
+[
+  {
+    "id": "3225",
+    "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+    "status": "delivered",
+    "text": "Hello, we are following up on your call about the insurance approval for your brain MRI scan with and without contrast (case AUF9CE8020). Your insurance plan (Plan 1 Medicare Advantage) has not made a final decision yet because they requested more information before they can approve the scan. Specifically, they asked for recent clinical notes from your doctor and results from any earlier imaging scans. Next, our team will work with your ordering doctor's office to send these records to your insurance plan so they can finish their review. Once your insurance plan makes a final decision, we will send you an update here. If you had earlier brain scans done at another clinic or hospital, please reply to this message or call us so we can help include those records. Thank you, Patient Access Team."
+  }
+]

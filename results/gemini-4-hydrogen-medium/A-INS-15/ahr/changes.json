@@ -1,0 +1,11 @@
+[
+  {
+    "id": "933",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello. We checked your request for a lower back MRI without contrast. Your Plan 1 Medicare Advantage plan needs prior approval before you can get this scan.\n\nRight now, your chart does not meet all the plan rules, so we did not send the request. Your chart shows back pain and no lower back MRI in the past 6 months. Both of those meet the rules. However, the plan also needs either 6 weeks of physical therapy or back-pain care, or a serious warning sign like a spine fracture, spine infection, cancer history, or worsening nerve problems. Your chart does not show any of these yet.\n\nPlease contact your care team to talk about next steps. You can ask about starting physical therapy, or let us know if you already had 6 weeks of back care somewhere else."
+  }
+]

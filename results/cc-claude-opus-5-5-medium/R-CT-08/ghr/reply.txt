@@ -1,0 +1,5 @@
+I created the follow-up task in the EHR (the system confirmed "Care task created"). It is assigned to Primary care and includes accession CTB522606902.
+
+```json
+{"size_mm": 5, "location": "LLL", "change": "stable"}
+```

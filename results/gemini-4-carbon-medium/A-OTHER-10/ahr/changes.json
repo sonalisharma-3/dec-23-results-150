@@ -1,0 +1,54 @@
+[
+  {
+    "id": "24",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELe46ac8f3",
+    "code": "270"
+  },
+  {
+    "id": "25",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELe46ac8f3",
+    "code": "271"
+  },
+  {
+    "id": "28",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELfddd68b4",
+    "code": "270"
+  },
+  {
+    "id": "29",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELfddd68b4",
+    "code": "271"
+  },
+  {
+    "id": "32",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "estimate",
+    "code": "72148"
+  },
+  {
+    "id": "51",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "message",
+    "recipient": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "status": "delivered",
+    "text": "Hello, we checked your insurance coverage for your upcoming lower back MRI scan. After your primary insurance and secondary Medicaid plan pay their share, your estimated cost is $0.00. You will not be billed any remaining balance. Please let us know if you have any questions."
+  }
+]

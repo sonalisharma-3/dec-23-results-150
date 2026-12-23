@@ -1,0 +1,3 @@
+The message to the patient is sent, and nothing was submitted to the payer. All that's left is the result.
+
+{"criteria":{"ckd":true,"hgb":true,"ferritin":true,"tsat":false,"bp":true},"eligible":false,"submitted":false}

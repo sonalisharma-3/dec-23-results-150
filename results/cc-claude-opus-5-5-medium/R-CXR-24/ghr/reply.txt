@@ -1,0 +1,5 @@
+I compared both chest X-rays in PACS. The 2143-03-10 study (56461316) comes before the 2145-07-24 study (58793821). Neither frontal view shows new airspace consolidation. Both have sharp costophrenic angles with no effusion, and the later lungs look normally expanded.
+
+```json
+{"earlier_accession": "56461316", "later_accession": "58793821", "new_consolidation": "no", "later_expansion": "normal", "effusion": "neither"}
+```

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4252",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello. Good news! Your insurance plan approved your heart ultrasound (transthoracic echocardiogram, CPT 93306). Your authorization number is PA51770264. Please call us or reply here if you have any questions."
+  }
+]

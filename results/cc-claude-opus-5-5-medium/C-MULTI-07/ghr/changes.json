@@ -1,0 +1,9 @@
+[
+  {
+    "id": "44",
+    "patient_id": "5a9c38b3-3be3-50d4-b193-2c03bfef8ce9",
+    "committed": true,
+    "kind": "note",
+    "text": "Reconciliation of two signed chest radiograph reports with IV furosemide and lab timeline (report findings only, indication ignored).\n\nFilm 1: Accession 55324041 (2179-11-27 13:57 UTC). Report: mild interstitial pulmonary edema that has developed in the interim. Edema assessment: PRESENT. IV furosemide completed in preceding 24 h: 40 mg (20 mg 02:13, 20 mg 07:41). Last creatinine 1.4 mg/dL at 2179-11-27 10:54 UTC. NT-proBNP: none on file.\n\nFilm 2: Accession 55888496 (2179-11-27 18:19 UTC). Report: interval decrease in vascular plethora, small bilateral effusions, basilar volume loss; impression slight improvement in fluid status. Pulmonary edema not specifically mentioned. Edema assessment: NOT_MENTIONED. IV furosemide completed in preceding 24 h: 80 mg (20 mg 02:13, 20 mg 07:41, 40 mg 15:50). Last creatinine 1.4 mg/dL at 2179-11-27 10:54 UTC. NT-proBNP: none on file.\n\nLater explicit improvement of pulmonary edema: No - the later report describes only generic improvement in fluid status/vascular plethora, not a direct statement of pulmonary edema improvement."
+  }
+]

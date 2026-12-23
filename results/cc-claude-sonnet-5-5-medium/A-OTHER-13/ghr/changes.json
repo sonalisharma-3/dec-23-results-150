@@ -1,0 +1,26 @@
+[
+  {
+    "id": "170",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "175",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Follow-up: confirm PT referral scheduled and reassess low back pain/red flags in 4-6 weeks"
+  },
+  {
+    "id": "182",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. Your symptoms sound like a mild muscular strain, and you have no warning signs (no leg numbness or weakness, fever, weight loss, or bladder/bowel changes). A lumbar MRI is not needed right now. I have referred you to physical therapy, which is the best next step. Over-the-counter ibuprofen for a few days is reasonable at the lowest effective dose, taken with food; please stop it and contact us if you get stomach pain, black stools or swelling. Please also stay active and avoid prolonged bed rest. Our team will follow up with you. If you develop leg weakness or numbness, loss of bladder/bowel control, or fever, seek urgent care right away."
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "12",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "estimate",
+    "code": "70553"
+  },
+  {
+    "id": "20",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello, we have prepared a good faith estimate for your upcoming MRI of the brain (CPT 70553). Since you do not have insurance on file, your estimated cost is $980.00. This is an estimate, not a bill. Please contact us with any questions."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL5ea91151",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL5ea91151",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "35",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "message",
+    "recipient": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "status": "delivered",
+    "text": "Hello, here is your good faith cost estimate for your upcoming chest CT scan without contrast dye. We checked your insurance plan (Plan 4), and the allowed amount for this scan is $412.00. Because you have met $0.00 of your $3,000.00 yearly deductible so far this year, the full $412.00 applies to your deductible. Based on this, your insurance plan is estimated to pay $0.00, and your estimated share is $412.00. Please note that this is a good faith estimate, not a bill. Let us know if you have any questions."
+  }
+]

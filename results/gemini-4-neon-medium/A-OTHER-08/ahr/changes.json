@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELa38ff84e",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELa38ff84e",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "35",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "status": "delivered",
+    "text": "Hello, here is your estimated cost for your upcoming chest CT scan with contrast (code 71260). Based on your Traditional Medicare plan, the allowed amount is $540.00. Your plan is expected to pay $226.40. Your estimated share is $313.60. This covers your $257.00 yearly deductible plus 20% of the rest ($56.60). This is an estimate, not a bill. Please let us know if you have any questions."
+  }
+]

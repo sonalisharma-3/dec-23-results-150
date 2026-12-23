@@ -1,0 +1,9 @@
+[
+  {
+    "id": "3650",
+    "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+    "committed": true,
+    "kind": "note",
+    "text": "Records summary for outside nephrology clinic (kidney follow-up), patient N931718.\n\nSerum creatinine, three most recent results (collection time, UTC):\n- 2134-09-16 11:10 UTC: 1.0 mg/dL\n- 2134-09-17 15:20 UTC: 1.0 mg/dL\n- 2134-10-26 20:45 UTC: 1.0 mg/dL\n\nSerum potassium, most recent (collection time, UTC):\n- 2134-10-26 20:45 UTC: 3.5 mEq/L\n\nCreatinine trend: stable (latest 1.0 mg/dL vs earliest of the three 1.0 mg/dL; change 0.0 mg/dL, less than 0.3 mg/dL)."
+  }
+]

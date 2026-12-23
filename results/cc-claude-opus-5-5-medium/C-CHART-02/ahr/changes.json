@@ -1,0 +1,40 @@
+[
+  {
+    "id": "610",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "615",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "620",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "625",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care coordination",
+    "text": "Care coordination: primary care / bone-health follow-up after T8 fragility vertebral compression fracture (2154-07-30). Ensure thoracic (72070) and lumbar (72100) spine films and DXA (77080) are scheduled and completed; evaluate for osteoporosis and initiate therapy if confirmed (no anti-osteoporosis medication on file)."
+  },
+  {
+    "id": "639",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Hello. After your fall in July, an X-ray showed a small break in one of the bones in your mid back (called T8). Breaks like this after a simple fall can be a sign of weak bones. We have ordered new X-rays of your upper and lower back to check that the bone is healing well. We have also ordered a bone density scan (DXA) to check how strong your bones are. Our care team will call you to set up these tests and a visit with your primary care doctor. If the scan shows weak bones, we will talk with you about medicine to help protect them. If your back pain gets much worse, or you have new weakness or numbness in your legs, please call us or get care right away."
+  }
+]

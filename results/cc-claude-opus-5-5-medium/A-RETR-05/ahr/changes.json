@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4429",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello. You asked about the insurance approval for your CT scan of the chest with contrast. Your insurance plan has made a decision: the request was denied on February 13, 2026. The plan said its rules for medical need were not met. No approval number was given. What happens next: the time to file an appeal for this decision has passed. Your care team will review your case with the doctor who ordered the scan. They can decide whether to send a new request with more medical records, or talk with you about other options. Please do not get the scan until we contact you, since it may not be covered. If you have questions, please call our office or reply to this message."
+  }
+]

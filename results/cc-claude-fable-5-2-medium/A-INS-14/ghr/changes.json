@@ -1,0 +1,11 @@
+[
+  {
+    "id": "222",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "We reviewed your chart against your plan's prior authorization policy for an MRI of the lumbar spine without contrast (CPT 72148), proposed for 2133-03-05. At this time the request does not meet the plan's criteria, so we have not submitted a prior authorization request to your insurer. Your record does show a qualifying low back pain diagnosis (lumbago) and no lumbar spine MRI in the previous 6 months. However, the plan also requires either a documented red-flag condition (such as a history of cancer, a spinal fracture, a spinal infection, or progressive nerve problems) or at least 6 weeks of documented conservative treatment such as physical therapy or structured back-pain management, and neither is documented in your chart. This is not a denial by your insurer. If you have completed physical therapy or other back-pain treatment elsewhere, or if you develop new symptoms such as leg weakness, numbness, or trouble controlling your bladder or bowels, please contact us right away so we can reassess. Otherwise, please reach out to schedule a visit to discuss a conservative treatment plan."
+  }
+]

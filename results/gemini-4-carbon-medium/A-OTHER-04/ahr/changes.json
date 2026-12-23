@@ -1,0 +1,18 @@
+[
+  {
+    "id": "22",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "estimate",
+    "code": "70553"
+  },
+  {
+    "id": "34",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Hello, here is the good faith estimate for your scheduled brain MRI scan. Because we do not have health insurance on file for you, your estimated cost is $980.00. This is an estimate, not a bill. Please reply if you have any questions."
+  }
+]

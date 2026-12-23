@@ -1,0 +1,54 @@
+[
+  {
+    "id": "18",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELbb1bc0e1",
+    "code": "270"
+  },
+  {
+    "id": "19",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELbb1bc0e1",
+    "code": "271"
+  },
+  {
+    "id": "22",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL8ac9ecc6",
+    "code": "270"
+  },
+  {
+    "id": "23",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL8ac9ecc6",
+    "code": "271"
+  },
+  {
+    "id": "26",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71275"
+  },
+  {
+    "id": "34",
+    "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "committed": true,
+    "kind": "message",
+    "recipient": "8326334a-d5e4-5339-8c54-8463f95786a7",
+    "status": "delivered",
+    "text": "Hello. We checked both of your insurance plans for your upcoming chest CT scan (CT angiogram). Your main plan should pay $350.00. Your second plan should pay $850.00. Your share is about $2,300.00. This is an estimate, not a bill. Please call us if you have questions."
+  }
+]

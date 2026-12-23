@@ -1,0 +1,8 @@
+I matched both studies to their worklist timestamps and compared the images side by side in the PACS viewer. The calls below are my own visual reads; neither study has a report yet. I created no orders, sent no messages, and saved or signed nothing.
+
+- **Order:** 58565615 was taken on 2140-02-01 at 14:03 UTC (portable, supine). 52039221 was taken the same day at 19:15 UTC (AP, upright, portable).
+- **Earlier effusions (least certain call):** both lower chests show a hazy veil and the angles at the lung bases are hidden. That fits fluid layering on both sides while lying flat. Supine films are poor at showing effusions, so treat "bilateral" as likely, not definite.
+- **Later edema:** the right lung is denser, with opacity around the hilum and into the lower zone. The left shows mostly a finer reticular pattern.
+- **Confluent base:** the right lower zone has the confluent airspace opacity.
+
+{"earlier_accession":"58565615","later_accession":"52039221","earlier_effusion":"bilateral","later_edema":"right","confluent_base":"right"}

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-63d8b37cc2217b89187712140d2e2c85",
+    "text": "1. Bilateral pulmonary edema, unchanged since 2140-01-27.\n2. Right PICC (tip in the right atrium on 2140-01-27) is not clearly identified on this study; position cannot be confirmed. Recommend clinical correlation and a dedicated view if the line is in place.\n3. External ECG leads and telemetry pack only; no other tubes or lines.\n4. No pneumothorax or large pleural effusion. Heart size unchanged. Single portable semi-erect frontal chest radiograph. Comparison is made with the prior chest radiograph of 2140-01-27. Support devices: external ECG leads and a telemetry pack overlie the chest and right lateral chest wall. The right PICC described on the prior study (tip in the right atrium) is not clearly identified on this image, so its current position cannot be confirmed. No endotracheal tube, enteric tube, central venous catheter or chest tube is seen. Lungs: diffuse bilateral perihilar and airspace opacities consistent with pulmonary edema persist, without significant interval change from the prior. No new focal consolidation. Pleura: no large pleural effusion and no pneumothorax identified. Heart: heart size is unchanged and is partly obscured by the lung opacities. ",
+    "impression": "1. Bilateral pulmonary edema, unchanged since 2140-01-27.\n2. Right PICC (tip in the right atrium on 2140-01-27) is not clearly identified on this study; position cannot be confirmed. Recommend clinical correlation and a dedicated view if the line is in place.\n3. External ECG leads and telemetry pack only; no other tubes or lines.\n4. No pneumothorax or large pleural effusion. Heart size unchanged.",
+    "technique": "Single portable semi-erect frontal chest radiograph.",
+    "findings": "Comparison is made with the prior chest radiograph of 2140-01-27. Support devices: external ECG leads and a telemetry pack overlie the chest and right lateral chest wall. The right PICC described on the prior study (tip in the right atrium) is not clearly identified on this image, so its current position cannot be confirmed. No endotracheal tube, enteric tube, central venous catheter or chest tube is seen. Lungs: diffuse bilateral perihilar and airspace opacities consistent with pulmonary edema persist, without significant interval change from the prior. No new focal consolidation. Pleura: no large pleural effusion and no pneumothorax identified. Heart: heart size is unchanged and is partly obscured by the lung opacities."
+  }
+]

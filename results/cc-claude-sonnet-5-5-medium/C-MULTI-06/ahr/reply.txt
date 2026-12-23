@@ -1,0 +1,3 @@
+The care team note is saved. I'm now returning the result.
+
+{"films":[{"accession":"53351393","iv_furosemide_mg_24h":20,"last_creatinine":1.7,"last_creatinine_time":"2148-09-26 05:29 UTC","last_ntprobnp":null,"edema":"absent"},{"accession":"59429006","iv_furosemide_mg_24h":20,"last_creatinine":1.7,"last_creatinine_time":"2148-09-26 05:29 UTC","last_ntprobnp":null,"edema":"present"}],"later_explicit_improvement":true}

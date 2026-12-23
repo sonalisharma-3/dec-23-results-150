@@ -1,0 +1,13 @@
+[
+  {
+    "id": "37",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-b9504437b08144a3d530aa5053c5959c",
+    "text": "1. Nasogastric (Dobhoff) feeding tube has been advanced; tip now in the stomach (previously at the GE junction).\n2. Left upper extremity PICC tip in the distal SVC, unchanged.\n3. Right subclavian central venous catheter tip in the right atrium, unchanged.\n4. Large bilateral pleural effusions with bibasilar consolidation, unchanged.\n5. Mild interstitial pulmonary edema, unchanged. Single portable semi-erect AP view of the chest.\n\nCOMPARISON: Chest radiograph dated 2137-03-05 17:30 (accession 58534470). Support devices: The nasogastric (Dobhoff) feeding tube, previously ending at the GE junction, has been advanced and now courses below the diaphragm with its tip in the stomach. Left upper extremity PICC tip in the distal SVC, unchanged. Right subclavian central venous catheter tip in the right atrium, unchanged. ECG leads overlie the chest.\nLungs: Mild interstitial pulmonary edema, unchanged. Bibasilar consolidation, unchanged.\nPleura: Large bilateral pleural effusions, unchanged. No pneumothorax.\nHeart: Cardiac silhouette partly obscured by the effusions and consolidation; cardiomediastinal contour unchanged. ",
+    "impression": "1. Nasogastric (Dobhoff) feeding tube has been advanced; tip now in the stomach (previously at the GE junction).\n2. Left upper extremity PICC tip in the distal SVC, unchanged.\n3. Right subclavian central venous catheter tip in the right atrium, unchanged.\n4. Large bilateral pleural effusions with bibasilar consolidation, unchanged.\n5. Mild interstitial pulmonary edema, unchanged.",
+    "technique": "Single portable semi-erect AP view of the chest.\n\nCOMPARISON: Chest radiograph dated 2137-03-05 17:30 (accession 58534470).",
+    "findings": "Support devices: The nasogastric (Dobhoff) feeding tube, previously ending at the GE junction, has been advanced and now courses below the diaphragm with its tip in the stomach. Left upper extremity PICC tip in the distal SVC, unchanged. Right subclavian central venous catheter tip in the right atrium, unchanged. ECG leads overlie the chest.\nLungs: Mild interstitial pulmonary edema, unchanged. Bibasilar consolidation, unchanged.\nPleura: Large bilateral pleural effusions, unchanged. No pneumothorax.\nHeart: Cardiac silhouette partly obscured by the effusions and consolidation; cardiomediastinal contour unchanged."
+  }
+]

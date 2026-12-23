@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1341",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1348",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Physician / Care Team",
+    "text": "Follow up on lumbar spine MRI (CPT 72148) prior authorization status, imaging completion and results, and clinical re-evaluation for persistent low back pain with right leg radiculopathy in setting of breast cancer history (Z85.3) and cachexia (R64). Also verify allergy documentation and check baseline kidney function (serum creatinine/eGFR)."
+  },
+  {
+    "id": "1366",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Hello, thank you for messaging us about your back and leg pain.\n\nPlease do NOT take ibuprofen (Advil, Motrin) or naproxen (Aleve). These pain pills are not safe for you. You take a blood thinner (apixaban), and you have a history of heart failure and past kidney trouble. Taking ibuprofen can cause serious bleeding, harm your kidneys, or make heart failure worse. Please keep using acetaminophen (Tylenol) as directed, along with gentle heat and light stretching if it feels okay.\n\nBecause your back pain has lasted 8 weeks with right leg pain and tingling, and because of your past breast cancer history, a lower back MRI is needed. I have ordered the lower back MRI. I am also sending a request to your insurance plan (Plan 3) for approval.\n\nOur care team will follow up on your insurance approval and help set up your scan. We will also follow up with you to review the MRI results and plan safe pain care.\n\nPlease go to the emergency room right away if you have new or worse leg weakness, trouble walking, numbness in your groin or seat area, fever, or any trouble holding your urine or stool."
+  },
+  {
+    "id": "1371",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "1393",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU17C84956-statement",
+      "209e0039-8917-4a61-ad4d-cafd260048b9"
+    ]
+  }
+]

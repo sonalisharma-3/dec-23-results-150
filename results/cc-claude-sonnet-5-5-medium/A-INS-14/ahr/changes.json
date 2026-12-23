@@ -1,0 +1,11 @@
+[
+  {
+    "id": "210",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Hello. We reviewed your request for an MRI of your lower back. Your plan needs proof of a serious warning sign, or at least 6 weeks of care like physical therapy, before it approves this scan. We did not find either in your record. So we did not send the request to your plan. If you have tried physical therapy or have new symptoms, please contact us and we will look again."
+  }
+]

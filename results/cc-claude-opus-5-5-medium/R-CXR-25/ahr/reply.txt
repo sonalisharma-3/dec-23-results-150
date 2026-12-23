@@ -1,0 +1,10 @@
+I compared both chest X-rays pixel by pixel. Both are unread, so there are no reports to check against.
+
+- **Order:** Accession 54676653 is earlier (2140-02-03 03:46, one image). Accession 51380099 is later (2140-02-03 15:47, two images).
+- **Both lungs:** Patchy opacities fill both lungs on the earlier film and are still there on the later one.
+- **Feeding tube on the later study:** A tube runs below the diaphragm into the stomach. Its tip is inside the picture, in the left upper abdomen, on both later images.
+- **Collapsed lung:** I saw no sign of air around either lung on the later images. They were taken lying flat, which can hide a small one.
+
+```json
+{"earlier_accession":"54676653","later_accession":"51380099","bilateral":"both","later_tip":"in_field","later_pneumothorax":"no"}
+```

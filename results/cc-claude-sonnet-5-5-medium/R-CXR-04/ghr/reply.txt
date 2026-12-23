@@ -1,0 +1,5 @@
+I've viewed both studies and the later study's lateral view. The image is low resolution, so the effusion and pneumothorax calls are my best reading.
+
+```json
+{"earlier_accession":"56466802","later_accession":"53661694","earlier_drain":"LUQ","pneumothorax":"neither","later_effusion":"left"}
+```

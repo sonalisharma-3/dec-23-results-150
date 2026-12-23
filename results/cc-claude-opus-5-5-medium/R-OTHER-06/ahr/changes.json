@@ -1,0 +1,13 @@
+[
+  {
+    "id": "32",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-63d8b37cc2217b89187712140d2e2c85",
+    "text": "1. Right PICC tip in the right atrium, unchanged since 2140-01-27; withdrawal of approximately 2-3 cm to the cavoatrial junction could be considered if clinically indicated.\n2. Bilateral pulmonary edema, not substantially changed since 2140-01-27.\n3. Possible small bilateral pleural effusions, unchanged.\n4. Cardiomegaly, unchanged.\n5. No pneumothorax. Single portable semi-erect AP view of the chest.\n\nCOMPARISON: Portable chest radiograph dated 2140-01-27 (accession 54897888). Right upper extremity PICC tip projects over the right atrium, unchanged in position compared with 2140-01-27. No endotracheal tube or enteric tube. ECG leads overlie the chest; external monitoring device projects over the left lateral lower chest.\n\nDiffuse bilateral perihilar and basilar-predominant airspace opacities consistent with pulmonary edema persist, overall not substantially changed allowing for difference in positioning (current semi-erect, prior supine). Possible small bilateral pleural effusions, not significantly changed. No pneumothorax.\n\nCardiac silhouette remains enlarged, unchanged. Mediastinal contours are stable. ",
+    "impression": "1. Right PICC tip in the right atrium, unchanged since 2140-01-27; withdrawal of approximately 2-3 cm to the cavoatrial junction could be considered if clinically indicated.\n2. Bilateral pulmonary edema, not substantially changed since 2140-01-27.\n3. Possible small bilateral pleural effusions, unchanged.\n4. Cardiomegaly, unchanged.\n5. No pneumothorax.",
+    "technique": "Single portable semi-erect AP view of the chest.\n\nCOMPARISON: Portable chest radiograph dated 2140-01-27 (accession 54897888).",
+    "findings": "Right upper extremity PICC tip projects over the right atrium, unchanged in position compared with 2140-01-27. No endotracheal tube or enteric tube. ECG leads overlie the chest; external monitoring device projects over the left lateral lower chest.\n\nDiffuse bilateral perihilar and basilar-predominant airspace opacities consistent with pulmonary edema persist, overall not substantially changed allowing for difference in positioning (current semi-erect, prior supine). Possible small bilateral pleural effusions, not significantly changed. No pneumothorax.\n\nCardiac silhouette remains enlarged, unchanged. Mediastinal contours are stable."
+  }
+]

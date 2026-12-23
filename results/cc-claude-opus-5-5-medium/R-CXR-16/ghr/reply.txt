@@ -1,0 +1,9 @@
+I checked both studies in PACS and ordered them by their study timestamps: accession 56264697 is from 2178-12-24 and accession 57611600 is from 2179-03-27.
+
+- **Earlier heart (56264697, portable AP):** The heart size looks normal.
+- **Pleural fluid:** I saw none on either study. The costophrenic angles on the later frontal view look sharp. On the earlier film the bases are hazy, but I couldn't find a definite effusion there.
+- **Later spine (57611600):** The lateral view shows a dense, irregular patch inside a lower thoracic vertebral body, which looks like vertebroplasty or kyphoplasty cement. I saw no pedicle screws. This call comes from one spot that I had to zoom in on, so it is the least certain of the three.
+
+```json
+{"earlier_accession":"56264697","later_accession":"57611600","earlier_heart":"normal","effusion":"neither","later_spine":"cement"}
+```

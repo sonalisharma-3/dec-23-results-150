@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4132",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart against your insurance plan's rules for epoetin alfa (J0885), a medicine used to treat anemia in kidney disease.\n\nStatus: Request not submitted\n\nYour plan requires prior authorization for J0885, and you meet most of its requirements (kidney disease diagnosis, low hemoglobin, ferritin level, and blood pressure). However, your most recent iron test (2192-05-13) showed an iron saturation of about 11%, and the plan requires at least 20%. Because of this, we have not sent the request to your insurer at this time.\n\nYour care team will talk with you about next steps, which may include treating the low iron and rechecking your labs. Once the iron level meets the plan's requirement, we can review the request again.\n\nPlease reply to this message or call the clinic if you have any questions."
+  }
+]

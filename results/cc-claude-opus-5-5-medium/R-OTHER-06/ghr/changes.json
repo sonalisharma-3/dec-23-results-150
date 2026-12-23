@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-63d8b37cc2217b89187712140d2e2c85",
+    "text": "1. Right PICC tip projects over the right atrium, unchanged since 2140-01-27; consider withdrawal by approximately 2-3 cm to the cavoatrial junction if clinically indicated.\n2. Bilateral pulmonary edema, not substantially changed since 2140-01-27 (previously worsening).\n3. Possible small bilateral pleural effusions. No pneumothorax.\n4. Stable heart size. TECHNIQUE: Portable semi-erect AP chest radiograph, single view.\nCOMPARISON: Chest radiograph dated 2140-01-27 (accession 54897888). COMPARISON: 2140-01-27 (accession 54897888).\nSupport devices: Right PICC tip again projects over the right atrium, unchanged in position. ECG leads overlie the chest. External tubing/connector projects over the left lower lateral chest wall, outside the thorax.\nLungs: Diffuse bilateral perihilar and basilar predominant airspace opacities consistent with pulmonary edema are not substantially changed from 2140-01-27, allowing for the change from supine to semi-erect positioning. No new focal consolidation.\nPleura: Possible small bilateral pleural effusions; no large effusion. No pneumothorax.\nHeart and mediastinum: Heart size is stable. Mediastinal contours are unchanged. ",
+    "impression": "1. Right PICC tip projects over the right atrium, unchanged since 2140-01-27; consider withdrawal by approximately 2-3 cm to the cavoatrial junction if clinically indicated.\n2. Bilateral pulmonary edema, not substantially changed since 2140-01-27 (previously worsening).\n3. Possible small bilateral pleural effusions. No pneumothorax.\n4. Stable heart size.",
+    "technique": "TECHNIQUE: Portable semi-erect AP chest radiograph, single view.\nCOMPARISON: Chest radiograph dated 2140-01-27 (accession 54897888).",
+    "findings": "COMPARISON: 2140-01-27 (accession 54897888).\nSupport devices: Right PICC tip again projects over the right atrium, unchanged in position. ECG leads overlie the chest. External tubing/connector projects over the left lower lateral chest wall, outside the thorax.\nLungs: Diffuse bilateral perihilar and basilar predominant airspace opacities consistent with pulmonary edema are not substantially changed from 2140-01-27, allowing for the change from supine to semi-erect positioning. No new focal consolidation.\nPleura: Possible small bilateral pleural effusions; no large effusion. No pneumothorax.\nHeart and mediastinum: Heart size is stable. Mediastinal contours are unchanged."
+  }
+]

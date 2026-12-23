@@ -1,0 +1,11 @@
+[
+  {
+    "id": "216",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Your requested lumbar spine MRI without contrast (CPT 72148) does not currently meet your plan's criteria for prior authorization, so the request was not submitted to your insurer. The chart does not document a red-flag condition or a trial of conservative treatment for your back pain. Please contact our office to discuss next steps, such as a conservative treatment plan or an updated evaluation."
+  }
+]

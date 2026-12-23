@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4123",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Request not submitted. We reviewed your chart for epoetin alfa (J0885). Your hemoglobin is low (7.2 g/dL) and your ferritin is 699 ng/mL, but your transferrin saturation (about 11%, from iron 17 and TIBC 153) is below the plan's 20% requirement, so you do not currently meet all plan criteria for J0885. Status: Request not submitted. Your care team will follow up about next steps."
+  }
+]

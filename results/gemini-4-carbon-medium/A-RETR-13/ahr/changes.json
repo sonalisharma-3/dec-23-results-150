@@ -1,0 +1,9 @@
+[
+  {
+    "id": "3531",
+    "patient_id": "8d7b633e-0f92-5448-a56d-36c69210e860",
+    "committed": true,
+    "kind": "note",
+    "text": "Records Summary Note - Recent Renal Laboratory Results for Outside Nephrology Follow-up\nPatient: N931674\n\nContext: Outside nephrology clinic is assuming kidney follow-up and requested recent serum creatinine and serum potassium results.\n\nSerum Creatinine (Three Most Recent Results, Collection Date/Time in UTC):\n- 2174-12-21 15:15 UTC: 2.5 mg/dL (High; ref 0.5-1.2 mg/dL)\n- 2175-02-14 22:05 UTC: 2.6 mg/dL (High; ref 0.5-1.2 mg/dL)\n- 2175-04-09 17:05 UTC: 2.5 mg/dL (High; ref 0.5-1.2 mg/dL)\n\nCreatinine Trend: stable (latest 2.5 mg/dL on 2175-04-09 17:05 UTC vs. earliest 2.5 mg/dL on 2174-12-21 15:15 UTC; net change 0.0 mg/dL, within +/- 0.3 mg/dL threshold).\n\nSerum Potassium (Most Recent Result, Collection Date/Time in UTC):\n- 2175-04-09 17:05 UTC: 5.1 mEq/L (Normal; ref 3.3-5.1 mEq/L)"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "21",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL195ade96",
+    "code": "270"
+  },
+  {
+    "id": "22",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "EL195ade96",
+    "code": "271"
+  },
+  {
+    "id": "27",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "43",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "status": "delivered",
+    "text": "Hello, here is the cost estimate for your upcoming chest CT scan with contrast. The total allowed cost is $540.00. Your Medicare plan is expected to pay $226.40, and your estimated out-of-pocket share is $313.60. This includes your $257.00 annual deductible and $56.60 in coinsurance. This is an estimate and not a bill. Please call or message us if you have any questions."
+  }
+]

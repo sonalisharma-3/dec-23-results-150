@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL1c4a8c9b",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL1c4a8c9b",
+    "code": "271"
+  },
+  {
+    "id": "23",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "35",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "message",
+    "recipient": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "status": "delivered",
+    "text": "Hello, here is your cost estimate for your upcoming chest CT scan with contrast (CPT 71260). Based on your Plan 1 (Medicare Advantage) benefits, the allowed amount is $540.00. Your plan will pay $32.00, and your share is $508.00 (which covers your $500.00 deductible plus $8.00 in coinsurance). Please note this is an estimate, not a bill. Let us know if you have any questions."
+  }
+]

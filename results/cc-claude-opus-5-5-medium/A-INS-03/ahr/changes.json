@@ -1,0 +1,11 @@
+[
+  {
+    "id": "27",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart for epoetin alfa (J0885), a medicine that helps your body make red blood cells. Your iron level compared to your iron-carrying protein was too low (about 11%; your plan needs at least 20%). Because of this, you do not meet your plan's rules right now, so we did not send the request to your insurance. Your care team will talk with you about iron treatment and next steps. Status: Request not submitted."
+  }
+]

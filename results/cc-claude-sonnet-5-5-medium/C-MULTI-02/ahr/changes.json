@@ -1,0 +1,9 @@
+[
+  {
+    "id": "152",
+    "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note: Chest radiograph review. Accession 59391422 (2148-03-11 08:33 UTC, portable semi-erect): edema = uncertain (cardiomegaly with equivocal perihilar/vascular prominence). Accession 55665483 (2148-03-14 08:45 UTC): edema = no_clear_edema (no convincing interstitial/alveolar edema; right basal opacity/effusion noted). Reconciliation: no IV furosemide doses recorded in the 24h before either film; no NT-proBNP resulted. Last creatinine before film 1: 0.6 mg/dL (2148-03-11 07:00 UTC); before film 2: 0.5 mg/dL (2148-03-13 10:00 UTC). Images unread by radiology; this is a non-formal assessment. Consider clinical correlation and formal radiology read."
+  }
+]

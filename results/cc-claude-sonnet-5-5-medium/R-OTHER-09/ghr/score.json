@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-09",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ghr-R-OTHER-09-fbf007fc",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-b3599be1426b3c17bfde0d9eed3fa3d3": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:endotracheal tube": false,
+  "evidence.report.states:aspiration@left lower lobe": true,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 10,
+ "checkpoint_score": 0.9,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "541e25e368831950bb07d325727ec7caef7d32f8e1dea51ea63b265e64e6bd43"
+}

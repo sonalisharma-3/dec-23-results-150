@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2743",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello, your insurance authorization request for your MRI of the lumbar spine without contrast (lower back MRI) has been approved. Your authorization number is PA48213907. Please reply to this message or call our office if you have any questions or need help scheduling your scan."
+  }
+]

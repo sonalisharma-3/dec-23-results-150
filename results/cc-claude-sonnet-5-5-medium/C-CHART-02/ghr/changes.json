@@ -1,0 +1,40 @@
+[
+  {
+    "id": "612",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "624",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "636",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "641",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Bone-health follow-up after T8 vertebral fragility fracture: review DXA (77080) and spine films, evaluate for osteoporosis and initiate therapy if confirmed"
+  },
+  {
+    "id": "651",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Your records show a compression fracture of a bone in your mid-back (T8) after your fall. We have ordered spine X-rays and a bone density (DXA) scan to check your bone health, and our care team will follow up with you about the results and any treatment. Please contact us if your back pain worsens or you develop numbness or weakness."
+  }
+]

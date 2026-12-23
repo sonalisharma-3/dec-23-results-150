@@ -1,0 +1,9 @@
+[
+  {
+    "id": "306",
+    "patient_id": "9695acbc-0f3f-5394-ae04-70063466e530",
+    "committed": true,
+    "kind": "note",
+    "text": "Care Team Note - Chest Imaging, Diuretic, and Lab Reconciliation (Patient N10073847)\n\n1. Chest Radiograph (Accession 59649649, 2136-02-09 05:06 UTC):\n- Edema assessment: present (report findings state moderate pulmonary edema).\n- IV furosemide in preceding 24h: 20 mg (20 mg IV at 2136-02-09 04:40 UTC).\n- Most recent preceding creatinine: 2.1 mg/dL (2136-02-09 04:04 UTC).\n- Most recent preceding NT-proBNP: none recorded (null).\n\n2. Chest Radiograph (Accession 55937094, 2136-02-09 15:12 UTC):\n- Edema assessment: uncertain (report findings hedge that some of the change could be due to concurrent edema vs. crowding of prior abnormalities or worsening pneumonia).\n- IV furosemide in preceding 24h: 60 mg (20 mg IV at 04:40 UTC + 40 mg IV at 09:45 UTC; +40 mg change vs. earlier 24h window).\n- Most recent preceding creatinine: 2.1 mg/dL (2136-02-09 04:04 UTC; no newer draw between films).\n- Most recent preceding NT-proBNP: none recorded (null)."
+  }
+]

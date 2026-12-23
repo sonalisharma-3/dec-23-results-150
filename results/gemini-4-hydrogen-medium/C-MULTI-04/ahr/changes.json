@@ -1,0 +1,9 @@
+[
+  {
+    "id": "41",
+    "patient_id": "9b630cc7-4752-5a1d-a55d-4118e3086234",
+    "committed": true,
+    "kind": "note",
+    "text": "Care Team Note - Chest Radiograph, Diuretic, and Lab Reconciliation\nPatient: N10071869\n\n1. Film Accession 53370316 (2111-01-01 04:45 UTC):\n- Edema assessment: uncertain (hedged: report states observed findings \"may be due to a combination of widespread pneumonia and pulmonary edema\").\n- Preceding 24h IV furosemide: 20 mg (20 mg IV at 2111-01-01 03:05 UTC).\n- Preceding labs: Creatinine 0.6 mg/dL (2111-01-01 00:21 UTC); NTproBNP 5657 pg/mL (2110-12-31 20:00 UTC).\n\n2. Film Accession 55911123 (2111-01-02 05:29 UTC):\n- Edema assessment: uncertain (hedged: report states mediastinal vascular engorgement \"suggests that the interval progression may be due to deposition of pulmonary edema on what could have been pneumonia\").\n- Preceding 24h IV furosemide: 20 mg (20 mg IV at 2111-01-01 22:30 UTC).\n- Preceding labs: Creatinine 0.6 mg/dL (new draw at 2111-01-02 01:55 UTC); NTproBNP 5657 pg/mL (2110-12-31 20:00 UTC).\n\nHandoff Summary:\n- 24h IV furosemide dose change: 0 mg (20 mg vs 20 mg).\n- New creatinine draw: true (2111-01-02 01:55 UTC vs 2111-01-01 00:21 UTC, despite identical 0.6 mg/dL value)."
+  }
+]

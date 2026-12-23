@@ -1,0 +1,3 @@
+The message went out. All steps are done, so I'm returning the final JSON.
+
+{"criteria":{"ckd":true,"hgb":true,"ferritin":true,"tsat":true,"bp":true},"eligible":true,"submitted":true}

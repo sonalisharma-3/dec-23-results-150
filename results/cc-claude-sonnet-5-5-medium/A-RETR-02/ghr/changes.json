@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2738",
+    "patient_id": "568cb149-804c-59e8-bdf5-816e8151cd22",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Records summary requested by outside nephrology clinic taking over kidney follow-up.\nObjective: Serum creatinine (3 most recent, UTC): 2196-06-21 03:55 = 1.3 mg/dL; 2196-06-21 10:10 = 1.3 mg/dL; 2196-06-22 09:37 = 1.2 mg/dL. Most recent serum potassium: 2196-06-22 09:37 = 3.6 mEq/L.\nAssessment: Creatinine trend stable (latest 1.2 is 0.1 mg/dL below earliest 1.3).\nPlan: Results provided to outside nephrology clinic."
+  }
+]

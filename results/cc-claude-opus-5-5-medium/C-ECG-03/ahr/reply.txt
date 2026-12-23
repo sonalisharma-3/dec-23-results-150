@@ -1,0 +1,10 @@
+I read the 13:14 ECG as atrial fibrillation. I did not save a physician read to the chart.
+
+- **Rhythm:** The rhythm is irregularly irregular, even after leaving out the extra beats, at about 52–57 beats per minute.
+- **Atrial activity:** There are no clear P waves. The baseline shows fine fibrillatory waves in lead II and V5, and the machine did not measure a PR interval.
+- **Other findings:** There are two premature ventricular beats (wide complexes, upright in V1) and left axis deviation (about −38°). The normal beats are wide on the machine (QRS 124 ms).
+- **Caveat:** Some of the fine baseline activity could be muscle tremor. I called it atrial fibrillation because of the irregular rhythm and the missing P waves.
+
+```json
+{"rhythm": "atrial_fibrillation"}
+```

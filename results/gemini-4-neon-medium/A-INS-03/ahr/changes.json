@@ -1,0 +1,11 @@
+[
+  {
+    "id": "37",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Status: Request not submitted.\n\nWe checked your health plan rules for epoetin alfa (J0885) for low red blood cells from kidney disease. Your plan needs approval before you get this medicine.\n\nWe did not send the request today because one blood test did not meet the plan rule. Your iron saturation was 11.25%, and your plan asks for at least 20%. Your other checks for kidney disease, low blood count (hemoglobin 8.4 g/dL), stored iron (ferritin 990 ng/mL), and blood pressure all passed.\n\nPlease reach out to your care team to talk about your iron level and next steps. Once your iron saturation is 20% or higher, we can check again."
+  }
+]

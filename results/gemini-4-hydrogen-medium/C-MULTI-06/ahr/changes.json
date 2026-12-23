@@ -1,0 +1,9 @@
+[
+  {
+    "id": "35",
+    "patient_id": "cfb7bc80-3b27-5011-b4ef-ebcbef9ebb45",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note for patient N10095570: Reconciled chest radiographs (53351393, time 2148-09-26 10:47 UTC: edema absent; 59429006, time 2148-09-26 16:15 UTC: edema present with explicit improvement of pulmonary edema). IV furosemide 20 mg given at 2148-09-26 09:35 UTC (20 mg in preceding 24h for both films). Last creatinine 1.7 mg/dL at 2148-09-26 05:29 UTC; no NT-proBNP on record."
+  }
+]

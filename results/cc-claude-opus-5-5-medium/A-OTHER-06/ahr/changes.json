@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL3ad4c30a",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL3ad4c30a",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "27",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance for your upcoming chest CT scan (no contrast dye). Your Medicaid plan covers it. Your plan pays $412.00. You will owe $0.00 for this scan. This is an estimate, not a bill. Please call us if you have questions."
+  }
+]

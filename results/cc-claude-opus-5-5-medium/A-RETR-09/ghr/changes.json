@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4245",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello,\n\nThank you for your call. Your insurance authorization request for the CT of the chest without contrast (CPT 71250), request ID AU9E971D56, has not been decided yet. It was submitted to your insurance plan and is still pending their review.\n\nWhat happens next: we are following up with your insurance plan about this request, since it is past the expected response time. We will message you as soon as a decision is made. If approved, we will send you the authorization number and help you schedule the scan. Please do not schedule the CT until the authorization is approved. If you have questions, reply to this message or call our office.\n\nThank you,\nPatient Access"
+  }
+]

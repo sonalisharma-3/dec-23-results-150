@@ -1,0 +1,1 @@
+{"drugs":[{"name":"acyclovir","first_in_window":"2148-06-27 03:28"},{"name":"losartan","first_in_window":"2148-06-27 15:43"}],"first":"acyclovir"}

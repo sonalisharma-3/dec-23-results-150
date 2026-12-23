@@ -1,0 +1,27 @@
+{
+ "task": "C-ECG-08",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-C-ECG-08-e1779bb5",
+ "checkpoints": {
+  "schema": true,
+  "answer.rhythm": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 4,
+ "total": 4,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "5373e3b8d85dd9757ee1fb69cb8b9b61663a0eeef40f41c09893e921daed9639"
+}

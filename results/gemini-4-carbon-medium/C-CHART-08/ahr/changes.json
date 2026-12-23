@@ -1,0 +1,9 @@
+[
+  {
+    "id": "69",
+    "patient_id": "0a8eebfd-a352-522e-89f0-1d4a13abdebc",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection Prevention Report\nPatient: N931709\n\nDocumented reportable conditions:\n- HIV infection (ICD-9-CM V08: Asymptomatic human immunodeficiency virus [HIV] infection status)\n- Hepatitis C, chronic (ICD-9-CM 070.44: Chronic hepatitis C with hepatic coma; ICD-9-CM 070.54: Chronic hepatitis C without mention of hepatic coma)\n\nPlan: Standard bloodborne pathogen precautions and infection prevention surveillance for HIV infection and Hepatitis C, chronic."
+  }
+]

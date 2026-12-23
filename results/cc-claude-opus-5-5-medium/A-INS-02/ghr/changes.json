@@ -1,0 +1,30 @@
+[
+  {
+    "id": "31",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: Evaluation for epoetin alfa (HCPCS J0885) for anaemia of CKD; planned service date 2191-05-30.\nObjective: CKD stage 4 (N18.4) on problem list. Hemoglobin 9.2 g/dL (2191-05-30, lowest in prior 30 days). Ferritin 155 ng/mL (2191-05-22). Same draw: iron 61 ug/dL, TIBC 303 ug/dL; TSAT = 100 x 61/303 = 20.13%. No systolic BP >=180 documented in prior 30 days.\nAssessment: Meets plan ESA policy criteria: CKD yes; Hgb <10 yes; ferritin >=100 yes; TSAT >=20% yes; no uncontrolled hypertension documented.\nPlan: Submit prior authorization request for J0885 to Plan 2 (Medicaid managed care)."
+  },
+  {
+    "id": "38",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU390063C1-statement",
+      "3156ae6a-d0eb-4633-8cc1-7b7ab619dc5e"
+    ]
+  },
+  {
+    "id": "50",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart for epoetin alfa (J0885) treatment of anemia related to your chronic kidney disease. Your results meet your plan's requirements, so we sent a prior authorization request (reference AU390063C1) to Plan 2 (Medicaid managed care). Your insurer makes the final decision, and we will let you know when we hear back.\n\nStatus: Request submitted\n\nPlease message us if you have any questions."
+  }
+]

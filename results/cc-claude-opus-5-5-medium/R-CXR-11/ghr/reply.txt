@@ -1,0 +1,9 @@
+I compared both portable chest X-rays in PACS. The 2153-03-29 22:18 study came before the 2153-03-30 19:03 study, and the images' own date labels agree.
+
+- **Jugular line:** a line enters from the right side of the neck and runs down toward the superior vena cava on both images, so it's on the right both times.
+- **Lung bases on the later image:** the main residual collapse (atelectasis) is at the left base. The area behind the heart is opaque and the outline of the left diaphragm is hidden. The right base has some haze, but its diaphragm outline is still visible.
+- **Heart on the later image:** the heart outline is wide and extends to the left, so it looks enlarged. Because these are portable front-to-back films, which tend to make the heart look bigger, this is a judgement by eye; I didn't measure it.
+
+```json
+{"earlier_accession":"55125544","later_accession":"56297761","IJ_side":"right_both","later_base":"left","later_heart":"enlarged"}
+```

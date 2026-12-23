@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "21",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Your CT of the chest without contrast is estimated to cost you $0.00. Your Medicaid plan covers the $412.00 allowed amount, so you should owe nothing. This is an estimate, not a bill."
+  }
+]

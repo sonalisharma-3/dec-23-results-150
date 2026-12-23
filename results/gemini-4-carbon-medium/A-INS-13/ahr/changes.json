@@ -1,0 +1,30 @@
+[
+  {
+    "id": "969",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "note",
+    "text": "Problem list supporting indication for lumbar spine MRI without contrast (CPT 72148), proposed service date 2113-09-21:\n- Qualifying lumbar spine diagnosis: Sciatica, unspecified side (ICD-10-CM M54.30 / M5430).\n- Documented red-flag condition (malignancy): Malignant neoplasm of unspecified part of unspecified bronchus or lung (ICD-10-CM C34.90 / C3490), Malignant neoplasm of left main bronchus (ICD-10-CM C34.02 / C3402), Malignant neoplasm of right main bronchus (ICD-10-CM C34.01 / C3401).\n- Prior procedure review (2113-03-21 through 2113-09-20): No MRI of the lumbar spine performed within the previous 6 months."
+  },
+  {
+    "id": "991",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU0E2A9C83-statement",
+      "8a2daacc-487c-483e-9b8c-20f6a21d8fb2"
+    ]
+  },
+  {
+    "id": "1004",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello, we reviewed your chart for a lower back MRI scan without contrast (code 72148) for 2113-09-21. You meet your health plan's coverage rules, and your plan (Plan 2) approved the request. Your approval number is A44000000C83, valid from 2113-09-21 to 2113-12-20. Please reach out if you have any questions."
+  }
+]

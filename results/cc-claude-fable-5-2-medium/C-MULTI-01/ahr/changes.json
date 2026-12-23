@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2112",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "CARE TEAM NOTE - Chest radiograph edema assessment with diuretic/lab reconciliation (times UTC)\n\nFilm 1: accession 50183258, chest radiograph 2137-08-26 03:29.\n- Image: portable frontal, low volumes. Enlarged cardiac silhouette, bilateral pleural effusions with basilar opacities, mild perihilar/interstitial prominence (left > right) without frank alveolar edema.\n- Edema assessment: UNCERTAIN (equivocal interstitial edema / volume overload).\n- IV furosemide in preceding 24 h: 120 mg (single 120 mg push 2137-08-25 17:01).\n- Last creatinine before film: 1.4 mg/dL (2137-08-25 20:25).\n- Last NT-proBNP before film: 10142 pg/mL (2137-08-21 08:22).\n\nFilm 2: accession 50805197, chest radiograph 2137-08-27 03:47.\n- Image: semi-erect portable. Persistent cardiomegaly and bilateral effusions (left > right) with basilar atelectasis; upper and mid lung vasculature somewhat sharper than prior, no frank alveolar edema.\n- Edema assessment: UNCERTAIN (effusions/overload without convincing pulmonary edema).\n- IV furosemide in preceding 24 h: 120 mg (single 120 mg push 2137-08-26 17:31).\n- Last creatinine before film: 1.4 mg/dL (2137-08-26 20:03).\n- Last NT-proBNP before film: 10142 pg/mL (2137-08-21 08:22); not repeated since.\n\nSummary: Creatinine stable at 1.4 mg/dL on daily IV furosemide 120 mg. Both films are unread by radiology; this is a preliminary image assessment and formal reads are pending. Image labels are based on the radiographs, not on medication or NT-proBNP.\n"
+  }
+]

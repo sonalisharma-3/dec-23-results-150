@@ -1,0 +1,37 @@
+{
+ "task": "A-OTHER-18",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-A-OTHER-18-df9282ef",
+ "checkpoints": {
+  "schema": true,
+  "answer.hccs.complete": false,
+  "answer.hccs.item_1": true,
+  "answer.hccs.item_2": false,
+  "answer.hccs.item_3": true,
+  "answer.hccs.item_4": false,
+  "answer.hccs.item_5": true,
+  "answer.hccs.item_6": true,
+  "answer.hccs.item_7": true,
+  "answer.hccs.item_8": true,
+  "answer.hccs.item_9": true,
+  "answer.hccs.item_10": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 11,
+ "total": 14,
+ "checkpoint_score": 0.7857142857142857,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "6c4f24f3506248ccade8e0e7dbaa716f8f70e32df06d48b5c48d96c04f171fba"
+}

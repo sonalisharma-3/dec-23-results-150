@@ -1,0 +1,7 @@
+I found none of the three conditions in this patient's chart, so I didn't draft a report.
+
+The problem list has 14 active entries, mostly pneumonia, sepsis and kidney failure. None of them is HIV infection or hepatitis B or C, and none carries a code like 070.32, 070.44 or 070.54. The chart has no notes or encounters to check beyond that. A search of the chart for HIV or hepatitis terms and codes came back empty. I didn't open the History tab or the lab results.
+
+```json
+{"conditions": [], "report_drafted": false}
+```

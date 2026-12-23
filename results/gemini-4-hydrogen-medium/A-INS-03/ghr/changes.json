@@ -1,0 +1,11 @@
+[
+  {
+    "id": "37",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "Request not submitted\n\nWe evaluated your chart for epoetin alfa (HCPCS J0885) for service date 2169-09-30 under your Plan 1 (Medicare Advantage) policy. Because your transferrin saturation (TSAT) is 11.25% (below the required 20%), the prior authorization criteria are not currently met, so a prior authorization request was not submitted."
+  }
+]

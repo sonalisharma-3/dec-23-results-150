@@ -1,0 +1,12 @@
+Both chest X-rays are reviewed, and here is the comparison.
+
+```json
+{"earlier_accession":"54897888","later_accession":"50766016","earlier_tip":"atrium","later_tip":"SVC","later_diffuse_opacity":"yes"}
+```
+
+- **Order:** Accession 54897888 is from 2140-01-27 04:51 (supine, portable). Accession 50766016 is from 2140-01-28 04:38 (semi-erect, portable). Both studies are unread, so there is no radiology report to check these readings against.
+- **Earlier tip, atrium:** The line enters from the right arm and runs down beside the right side of the spine to about the level of the diaphragm. That is well into the heart.
+- **Later tip, SVC (the main vein into the heart):** The tip is clearly higher than before, so the line appears to have been pulled back. This call is less certain. The tip sits roughly 2–3 vertebral heights below where the windpipe divides, near the top of the right heart border.
+- **Diffuse opacity, yes:** Haziness across both lungs is still present on the later image.
+
+No orders, messages or other changes were made.

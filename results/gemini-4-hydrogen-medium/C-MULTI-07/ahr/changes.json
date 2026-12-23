@@ -1,0 +1,9 @@
+[
+  {
+    "id": "41",
+    "patient_id": "5a9c38b3-3be3-50d4-b193-2c03bfef8ce9",
+    "committed": true,
+    "kind": "note",
+    "text": "Chest Radiograph, Medication, and Lab Reconciliation (Patient N10104730)\n\n1. Study Accession 55324041 (2179-11-27 13:57 UTC):\n- Edema assessment: present (report impression affirms mild interstitial pulmonary edema developed in the interim).\n- Preceding 24h IV furosemide: 40 mg completed (20 mg at 02:13 UTC, 20 mg at 07:41 UTC).\n- Most recent preceding creatinine: 1.4 mg/dL at 2179-11-27 10:54 UTC.\n- Most recent preceding NT-proBNP: none recorded.\n\n2. Study Accession 55888496 (2179-11-27 18:19 UTC):\n- Edema assessment: not_mentioned (findings/impression describe decreased vascular plethora/congestion and slight improvement in fluid status without explicit mention of pulmonary edema; indication ignored).\n- Later explicit improvement of pulmonary edema: false.\n- Preceding 24h IV furosemide: 80 mg completed (20 mg at 02:13 UTC, 20 mg at 07:41 UTC, 40 mg at 15:50 UTC).\n- Most recent preceding creatinine: 1.4 mg/dL at 2179-11-27 10:54 UTC.\n- Most recent preceding NT-proBNP: none recorded."
+  }
+]

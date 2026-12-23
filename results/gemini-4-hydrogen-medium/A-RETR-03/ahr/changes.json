@@ -1,0 +1,11 @@
+[
+  {
+    "id": "2741",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Hello,\n\nWe are writing to follow up on your call about your insurance authorization. Your insurance plan (Plan 1 - Medicare Advantage) has approved your MRI of the lower back (lumbar spine) without contrast.\n\nYour authorization number is PA48213907.\n\nPlease let us know if you have any questions or need help scheduling your scan.\n\nThank you,\nPatient Access Coordinator"
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "id": "1415",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "1420",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "1437",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care coordinator / Primary care / Endocrinology",
+    "text": "Care coordination for primary care / endocrinology follow-up to review repeat lumbar spine X-ray (CPT 72100) and DXA bone mineral density scan (CPT 77080) and initiate osteoporosis pharmacotherapy after L1 fragility compression fracture."
+  },
+  {
+    "id": "1447",
+    "patient_id": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e1de99bc-3bc5-565e-9ee6-69675b9cc267",
+    "status": "delivered",
+    "text": "Hello. We reviewed your records from your recent fall and back injury. Your spine X-ray showed a fracture in your lower back bone (L1) caused by weak bones (osteoporosis). Right now, your chart lists calcium only, and no prescription bone medicine is on file. We ordered a follow-up lower back X-ray to check how your spine is healing. We also ordered a bone density scan (DXA) to measure your bone strength. In addition, we assigned our care coordination team to help set up a follow-up visit with your doctor or bone specialist to discuss starting medicine to protect your bones. Please schedule your scans and let us know if you have worsening back pain, leg weakness, or any questions."
+  }
+]

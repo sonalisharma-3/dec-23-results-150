@@ -1,0 +1,10 @@
+I compared the two chest radiographs directly in PACS; I didn't create any orders or send any messages.
+
+- **Order:** Study 54676653 (2140-02-03 03:46 UTC) is the earlier one, and 51380099 (2140-02-03 15:47 UTC) is the later one.
+- **Bilateral opacities:** Airspace opacities are present in both lungs on both studies.
+- **Later enteric tube:** In both images of the later study, the tube runs down past the diaphragm and seems to continue off the bottom edge, so the tip isn't shown. The tube is faint at that level, so this is the least certain of the three calls.
+- **Later pneumothorax:** I saw none on either later image.
+
+```json
+{"earlier_accession":"54676653","later_accession":"51380099","bilateral":"both","later_tip":"out_of_field","later_pneumothorax":"no"}
+```

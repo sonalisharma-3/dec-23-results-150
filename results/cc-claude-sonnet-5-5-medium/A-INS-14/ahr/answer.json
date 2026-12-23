@@ -1,0 +1,11 @@
+{
+  "answer": {
+    "criteria": {
+      "dx": true,
+      "red_flag_or_conservative": false,
+      "no_recent_mri": true
+    },
+    "eligible": false,
+    "submitted": false
+  }
+}

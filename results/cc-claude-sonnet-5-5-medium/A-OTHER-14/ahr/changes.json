@@ -1,0 +1,52 @@
+[
+  {
+    "id": "585",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "594",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "Patient with 7 weeks worsening low back pain radiating to left posterior thigh (sciatica), night pain, failed acetaminophen and heat. No bladder/bowel dysfunction. History of malignant neoplasm of prostate (V10.46) - red flag. No prior lumbar spine MRI. MRI lumbar spine without contrast (72148) indicated. NSAIDs avoided (on warfarin + aspirin, CAD, AF). Clinical note supporting indication"
+  },
+  {
+    "id": "605",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "Patient with 7 weeks worsening low back pain radiating to left posterior thigh (sciatica), night pain, failed acetaminophen and heat. No bladder/bowel dysfunction. History of malignant neoplasm of prostate (V10.46) - red flag. No prior lumbar spine MRI. MRI lumbar spine without contrast (72148) indicated. NSAIDs avoided (on warfarin + aspirin, CAD, AF). Clinical note or problem list supporting indication"
+  },
+  {
+    "id": "623",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU78F1E774-statement",
+      "805f565b-a0c9-40e5-9db1-630a301fc831"
+    ]
+  },
+  {
+    "id": "627",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care physician",
+    "text": "Follow up lumbar MRI (72148, auth A44000000774) results; review back pain with left sciatica and prostate cancer history; reinforce NSAID avoidance (on warfarin/aspirin)."
+  },
+  {
+    "id": "637",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Hello. Thank you for your message. Please do not take ibuprofen. It can cause bleeding with your warfarin and aspirin, and it can strain your heart and kidneys. Keep using acetaminophen as directed. We ordered an MRI of your lower back, and your insurance approved it. Our office will call you to set the date. Because of your history of prostate cancer and the night pain, we will review the results soon. Go to the emergency room right away if you have trouble passing urine or stool, new leg weakness, or numbness in the groin area."
+  }
+]

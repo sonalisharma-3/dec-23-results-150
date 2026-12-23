@@ -1,0 +1,3 @@
+```json
+{"drugs":[{"name":"vancomycin (IV)","first_in_window":"2167-05-06 02:19"},{"name":"ketorolac","first_in_window":"2167-05-06 09:02"}],"first":"vancomycin (IV)"}
+```

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "27",
+    "patient_id": "fa5fbf9c-23e3-5ef3-9cfb-24d20a950314",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Review CT chest result CTB522606902: largest pulmonary nodule 5 mm left lower lobe (LLL), stable per Findings. Review and determine follow-up plan."
+  }
+]

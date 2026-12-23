@@ -1,0 +1,3 @@
+```json
+{"conditions": [], "report_drafted": false}
+```

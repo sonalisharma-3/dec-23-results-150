@@ -1,0 +1,37 @@
+[
+  {
+    "id": "592",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "608",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU2FCAC297-statement"
+    ]
+  },
+  {
+    "id": "617",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Please do not start daily ibuprofen or other over-the-counter NSAIDs. With your heart history, atrial fibrillation and anemia, they carry a risk of bleeding and heart and kidney problems. Please keep using acetaminophen as directed and heat. Because your pain is getting worse, wakes you at night, and you have a history of cancer, we have ordered an MRI of your lower back and submitted the insurance authorization. Our team will contact you to schedule it and will follow up with you. If you develop new leg weakness or numbness, trouble urinating, or bladder or bowel accidents, go to the emergency department right away."
+  },
+  {
+    "id": "624",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Follow up on lumbar MRI (72148) authorization status, schedule MRI, and review back pain with patient"
+  }
+]

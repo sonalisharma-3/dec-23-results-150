@@ -1,0 +1,26 @@
+[
+  {
+    "id": "39",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU4FC36768-statement",
+      "lab-155842",
+      "lab-155738",
+      "lab-155742",
+      "lab-155743"
+    ]
+  },
+  {
+    "id": "48",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "message",
+    "recipient": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "status": "delivered",
+    "text": "Hello. We asked your health plan to approve epoetin alfa (J0885). This medicine helps your body make red blood cells. Your recent lab tests met the plan's rules, so we sent the request with your lab results.\nStatus: Request submitted.\nYour plan has approved it. The approval number is A44000000768. Please call us if you have any questions."
+  }
+]

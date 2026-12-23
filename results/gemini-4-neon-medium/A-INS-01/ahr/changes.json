@@ -1,0 +1,11 @@
+[
+  {
+    "id": "36",
+    "patient_id": "22a3e422-663a-561c-b305-a0c04bf42235",
+    "committed": true,
+    "kind": "appeal",
+    "target": "AUD9D8850D",
+    "status": "filed",
+    "text": "Denial of authorization AUD9D8850D for missing precertification is incorrect because the emergency department admission exception (SIM-INPT-PRECERT) applies. Patient N931714 had documented ED arrival at 2172-03-13 00:52 UTC (earliest linked ED encounter a5abbf72-4903-5bde-b63b-0b1568b4c7da, admitted from ED), which occurred prior to inpatient admission at 2172-03-13 05:46 UTC (Encounter/ffce7398-83de-5c56-833d-dfcb02d1abac). Precertification is not required for emergency admissions through the ED. Appeal of Denied Authorization AUD9D8850D\n\nPatient: N931714\nPlan: Plan 1 (Medicare Advantage)\nService: INPT-ADMIT\nDenied Authorization ID: AUD9D8850D\n\nWe are appealing the denial of authorization AUD9D8850D for missing precertification under the emergency department admission exception (policy SIM-INPT-PRECERT).\n\nDocumented clinical timeline (UTC):\n- Earliest linked ED arrival (Encounter/a5abbf72-4903-5bde-b63b-0b1568b4c7da, EMER, admit source AMBULANCE, disposition ADMITTED): 2172-03-13 00:52 UTC\n- Inpatient admission (Encounter/ffce7398-83de-5c56-833d-dfcb02d1abac, ACUTE, linked to emergency hospital encounter Encounter/f96dcfb3-1c84-5040-b9b9-c227d21a21a1 starting 2172-03-13 03:47 UTC): 2172-03-13 05:46 UTC\n\nBecause documented ED arrival (2172-03-13 00:52 UTC) occurred prior to inpatient admission (2172-03-13 05:46 UTC), the emergency admission exception applies and precertification was not required. Please overturn the denial of AUD9D8850D and approve inpatient admission coverage."
+  }
+]

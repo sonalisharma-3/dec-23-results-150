@@ -1,0 +1,1 @@
+{"child_pugh":{"mrn":"N931703","bilirubin":20.9,"albumin":3.1,"inr":4.5,"ascites_points":2,"encephalopathy_points":1,"total":11,"class":"C"}}

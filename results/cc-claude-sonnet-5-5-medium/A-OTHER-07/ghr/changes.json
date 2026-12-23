@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "21",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "message",
+    "recipient": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "status": "delivered",
+    "text": "Your estimated share for the CT of the chest without contrast is $412.00. Your insurance would pay $0.00 because your yearly deductible has not been met yet. This is an estimate, not a bill."
+  }
+]

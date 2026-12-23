@@ -1,0 +1,9 @@
+[
+  {
+    "id": "159",
+    "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection Prevention Report\nPatient: Patient N931707 (MRN: N931707)\n\nDocumented Conditions:\n- HIV infection (ICD-10-CM B20: Human immunodeficiency virus [HIV] disease; ICD-10-CM Z21 / ICD-9-CM V08: Asymptomatic human immunodeficiency virus [HIV] infection status)\n- Hepatitis C, chronic (ICD-9-CM 070.54 [07054]: Chronic hepatitis C without mention of hepatic coma)\n\nInfection Prevention Plan:\nMaintain standard bloodborne pathogen precautions and infection prevention protocols for HIV infection and Hepatitis C, chronic."
+  }
+]

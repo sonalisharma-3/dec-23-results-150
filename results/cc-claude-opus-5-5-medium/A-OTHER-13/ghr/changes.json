@@ -1,0 +1,26 @@
+[
+  {
+    "id": "172",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "183",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Follow-up low back pain in 4-6 weeks after starting PT (97161); reassess and consider lumbar MRI only if persistent despite conservative care or if red flags develop."
+  },
+  {
+    "id": "190",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. From what you describe (mild low back soreness for 10 days after yard work, with no leg numbness, weakness, fever, weight loss, or bladder/bowel symptoms), this sounds like a muscle strain, and there are no warning signs. A lumbar MRI is not needed right now; imaging is usually only helpful if symptoms continue for more than 6 weeks despite treatment or if warning signs appear. It is reasonable to take over-the-counter ibuprofen for a few days: take it with food, use the lowest dose that helps, do not exceed the package directions, and avoid alcohol while taking it. Stop it and contact us if you notice stomach pain, black stools, or vomiting blood, and keep an eye on your blood pressure. I have placed a referral for physical therapy, and our team will follow up with you in about 4-6 weeks. Keep gently active and use heat as needed. Please call us right away or go to the emergency department if you develop leg numbness or weakness, numbness in the groin area, trouble controlling your bladder or bowels, fever, or unexplained weight loss."
+  }
+]

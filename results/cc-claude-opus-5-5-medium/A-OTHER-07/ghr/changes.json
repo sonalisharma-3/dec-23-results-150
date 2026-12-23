@@ -1,0 +1,36 @@
+[
+  {
+    "id": "13",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL319700b0",
+    "code": "270"
+  },
+  {
+    "id": "14",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "EL319700b0",
+    "code": "271"
+  },
+  {
+    "id": "17",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "28",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "message",
+    "recipient": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "status": "delivered",
+    "text": "Hello, we estimated the cost of your upcoming CT scan of the chest without contrast. You have not yet met your plan's yearly deductible, so your insurance (Plan 4) is expected to pay $0.00 and you would owe $412.00. This is an estimate, not a bill. Please contact us with any questions."
+  }
+]

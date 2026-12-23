@@ -1,0 +1,81 @@
+{
+ "task": "A-OTHER-14",
+ "arm": "ghr",
+ "model": "cc-claude-fable-5-2-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T20:55:44.960142+00:00",
+ "ended_at": "2026-12-23T21:00:45.284560+00:00",
+ "wall_seconds": 300.324,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 298.161,
+ "num_turns": 120,
+ "model_calls": 61,
+ "steps": 179,
+ "tool_calls": 118,
+ "tool_errors": 12,
+ "tokens": {
+  "input_tokens": 124,
+  "output_tokens": 11894,
+  "thinking_tokens": 1206,
+  "cache_read_tokens": 4607842,
+  "total_tokens": 12018,
+  "cache_write_tokens": 127108
+ },
+ "max_context_tokens": 131941,
+ "cache_hit_ratio": 1.0,
+ "api_cost_usd": 3.432048,
+ "api_cost_breakdown": {
+  "input": 0.000992,
+  "output_incl_thinking": 0.47576,
+  "cache_read": 0.921568,
+  "cache_write": 2.033728,
+  "total": 3.432048,
+  "prices_per_mtok": {
+   "input": 8.0,
+   "output": 40.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 39.89,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 118
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 29,
+  "ehrbrowser.browser_click": 43,
+  "ehrbrowser.browser_find": 22,
+  "ehrbrowser.browser_wait_for": 8,
+  "ehrbrowser.browser_type": 14,
+  "ehrbrowser.browser_select_option": 1
+ },
+ "browser_actions": 118,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 29,
+ "server_requests": 190,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 12,
+ "chart_actions_logged": 30,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 10,
+ "checkpoints_total": 12,
+ "failed_checks": [
+  "action.task",
+  "actions.exact"
+ ],
+ "harness": "Claude Code"
+}

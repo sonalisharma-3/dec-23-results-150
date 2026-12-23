@@ -1,0 +1,22 @@
+[
+  {
+    "id": "945",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU561A0059-statement"
+    ]
+  },
+  {
+    "id": "958",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello. We checked your chart for your low back MRI planned for September 21, 2113. You meet the Plan 2 rules for this scan. You have a back pain diagnosis, a qualifying health history, and no low back MRI in the past 6 months. We sent the request to Plan 2 for you. The plan asked our office for a clinic note before they make a final choice. We will update you when they reply. Please reply to this message or call our office if you have questions."
+  }
+]

@@ -1,0 +1,82 @@
+{
+ "task": "R-CXR-24",
+ "arm": "ghr",
+ "model": "cc-claude-opus-5-5-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T19:43:22.444832+00:00",
+ "ended_at": "2026-12-23T19:44:14.619889+00:00",
+ "wall_seconds": 52.175,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "2adaea5",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 50.696,
+ "num_turns": 29,
+ "model_calls": 15,
+ "steps": 43,
+ "tool_calls": 28,
+ "tool_errors": 1,
+ "tokens": {
+  "input_tokens": 30,
+  "output_tokens": 2273,
+  "thinking_tokens": 286,
+  "cache_read_tokens": 283720,
+  "total_tokens": 2303,
+  "cache_write_tokens": 26400
+ },
+ "max_context_tokens": 30287,
+ "cache_hit_ratio": 0.9999,
+ "api_cost_usd": 0.313524,
+ "api_cost_breakdown": {
+  "input": 0.00012,
+  "output_incl_thinking": 0.04546,
+  "cache_read": 0.056744,
+  "cache_write": 0.2112,
+  "total": 0.313524,
+  "prices_per_mtok": {
+   "input": 4.0,
+   "output": 20.0,
+   "cache_read": 0.2
+  }
+ },
+ "tokens_per_second": 44.84,
+ "first_tool_seconds": 0.0,
+ "tools_by_name": {
+  "call_mcp_tool": 28
+ },
+ "mcp_calls_by_tool": {
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 4,
+  "ehrbrowser.browser_wait_for": 4,
+  "ehrbrowser.browser_click": 7,
+  "ehrbrowser.browser_take_screenshot": 5,
+  "ehrbrowser.browser_resize": 1,
+  "ehrbrowser.browser_find": 4,
+  "ehrbrowser.browser_mouse_move_xy": 1,
+  "ehrbrowser.browser_press_key": 1
+ },
+ "browser_actions": 28,
+ "ahr_tool_calls": 0,
+ "hook_denials": 0,
+ "denied_tools": [],
+ "screenshots": 5,
+ "screenshot_files": 5,
+ "page_snapshots": 4,
+ "server_requests": 34,
+ "server_tool_calls": 0,
+ "server_tool_errors": 0,
+ "server_browser_writes": 3,
+ "chart_actions_logged": 4,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 7,
+ "checkpoints_total": 8,
+ "failed_checks": [
+  "answer.later_expansion"
+ ],
+ "harness": "Claude Code"
+}

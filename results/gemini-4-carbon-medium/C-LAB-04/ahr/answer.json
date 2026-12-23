@@ -1,0 +1,27 @@
+{
+  "answer": {
+    "ckd": {
+      "mrn": "N10006513",
+      "acr": 69,
+      "creatinine": 1.5,
+      "egfr": 56.72,
+      "G": "G3a",
+      "A": "A2",
+      "age": 49,
+      "sex": "male",
+      "equation": "CKD-EPI 2021",
+      "chronicity_established": false,
+      "inputs": {
+        "age": 49,
+        "sex": "male",
+        "creatinine": 1.5,
+        "creatinine_unit": "mg/dL",
+        "creatinine_time": "2125-05-20T10:00:00Z",
+        "acr": 69,
+        "acr_unit": "mg/g",
+        "acr_time": "2125-05-20T10:00:00Z",
+        "egfr_unit": "mL/min/1.73 m2"
+      }
+    }
+  }
+}

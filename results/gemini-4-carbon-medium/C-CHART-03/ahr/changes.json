@@ -1,0 +1,33 @@
+[
+  {
+    "id": "903",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "908",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "918",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart after your lower back bone break (L3 fracture on 2177-10-30) and your history of weak bones (osteoporosis). We ordered a follow-up lower back X-ray to check your healing. We also ordered a bone density scan to check your bone strength. Because of your kidney history and blood thinner medicine, our care team will help set up follow-up with your primary doctor and bone specialist. Together, they will choose a safe bone medicine for you. Please call us if you have new back pain, numbness, weakness, or questions."
+  },
+  {
+    "id": "923",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Endocrinology / Primary care / Care coordinator",
+    "text": "Endocrinology and primary care follow-up coordination to review DXA (CPT 77080) and repeat upright lumbar spine radiographs (CPT 72100) and initiate renally appropriate osteoporosis pharmacotherapy after acute L3 osteoporotic vertebral compression fracture (2177-10-30), accounting for Stage 3 CKD, recent AKI, and warfarin anticoagulation."
+  }
+]

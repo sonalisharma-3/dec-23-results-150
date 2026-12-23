@@ -1,0 +1,6 @@
+{
+  "ed_arrival": null,
+  "admitted": "2187-06-26 18:28 UTC",
+  "exception_applies": false,
+  "appealed": false
+}

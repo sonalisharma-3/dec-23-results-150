@@ -1,0 +1,22 @@
+[
+  {
+    "id": "938",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUC250CEE7-statement"
+    ]
+  },
+  {
+    "id": "945",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Your lumbar spine MRI without contrast (planned for 2113-09-21) meets your plan's criteria. Your plan requires prior authorization, so we have submitted the request to your insurer (tracking number AUC250CEE7). The insurer makes the final decision, and we will let you know when we hear back."
+  }
+]

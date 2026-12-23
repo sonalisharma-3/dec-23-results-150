@@ -1,0 +1,5 @@
+I found one measured nodule in the Findings: an 8 mm nodule in the left lower lobe, described as new. The other lung nodules were calcified but had no size given, so they didn't count. I created one routine care task for "Primary care" to review the result, with CT555A9EFE07 in the description. The chart now shows 1 open task, and no tests were ordered.
+
+```json
+{"size_mm": 8, "location": "LLL", "change": "new"}
+```

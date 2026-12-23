@@ -1,0 +1,91 @@
+{
+ "task": "R-OTHER-07",
+ "arm": "ahr",
+ "model": "gemini-4-hydrogen-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T21:18:26.877102+00:00",
+ "ended_at": "2026-12-23T21:21:30.186744+00:00",
+ "wall_seconds": 183.31,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 179.424795,
+ "num_turns": 1,
+ "model_calls": 35,
+ "steps": 99,
+ "tool_calls": 63,
+ "tool_errors": 3,
+ "tokens": {
+  "input_tokens": 119944,
+  "output_tokens": 18873,
+  "thinking_tokens": 7628,
+  "cache_read_tokens": 1798527,
+  "total_tokens": 138817
+ },
+ "max_context_tokens": 81787,
+ "cache_hit_ratio": 0.9375,
+ "api_cost_usd": 0.456353,
+ "api_cost_breakdown": {
+  "input": 0.179916,
+  "output_incl_thinking": 0.141547,
+  "cache_read": 0.13489,
+  "total": 0.456353,
+  "thinking_share": 0.05721,
+  "uncached_equivalent": 3.019254,
+  "prices_per_mtok": {
+   "input": 1.5,
+   "output": 7.5,
+   "cache_read": 0.075
+  }
+ },
+ "tokens_per_second": 105.19,
+ "first_tool_seconds": 3.635,
+ "tools_by_name": {
+  "read_file": 27,
+  "call_mcp_tool": 35,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.imaging_studies": 3,
+  "ahr.imaging_report": 4,
+  "ahr.imaging_render": 5,
+  "ahr.imaging_compare_strip": 1,
+  "ahr.agent_context": 3,
+  "ahr.records_inspect": 1,
+  "ahr.record_query": 1,
+  "ahr.write_commit": 5,
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_snapshot": 4,
+  "ehrbrowser.browser_click": 5,
+  "ehrbrowser.browser_fill_form": 1
+ },
+ "browser_actions": 11,
+ "ahr_tool_calls": 24,
+ "hook_denials": 1,
+ "denied_tools": [
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 4,
+ "server_requests": 88,
+ "server_tool_calls": 24,
+ "server_tool_errors": 1,
+ "server_browser_writes": 4,
+ "chart_actions_logged": 33,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 8,
+ "checkpoints_total": 10,
+ "failed_checks": [
+  "evidence.report.states:effusion",
+  "evidence.report.states:endotracheal tube@carina"
+ ],
+ "harness": "Antigravity CLI"
+}

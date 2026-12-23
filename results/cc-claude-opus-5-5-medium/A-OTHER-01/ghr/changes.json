@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1335",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1345",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: 74F reports via portal (2135-02-10) persistent low back pain x 8 weeks, now radiating down posterior right leg with tingling into the foot. Tried heat, gentle stretching and acetaminophen without adequate relief. Denies leg weakness, bladder or bowel changes. Requests OTC ibuprofen and lumbar MRI.\nObjective: Chart review: personal history of malignant neoplasm of breast (Z85.3); combined systolic/diastolic heart failure, hypertensive heart disease, CAD, prior acute kidney failure (ATN), type 2 diabetes on insulin, anemia, GERD. No prior lumbar spine imaging on file.\nAssessment: Subacute low back pain with right lumbar radiculopathy (M54.16) failing >6 weeks of conservative care. Red flag present: history of cancer (breast) - must exclude spinal metastasis. Age >70 also a risk factor. No cauda equina features or motor deficit reported. NSAIDs (ibuprofen) not safe: heart failure, CAD, prior AKI, age 74.\nPlan: MRI lumbar spine without contrast (CPT 72148) ordered; prior authorization submitted to Plan 3. Avoid ibuprofen/NSAIDs; continue acetaminophen within max dose, heat, gentle activity. Follow-up visit to review MRI and examine. ED precautions for new weakness, numbness in groin/saddle area, bladder/bowel changes, fever, or severe uncontrolled pain. Telephone/portal encounter - low back pain with radiculopathy, MRI prior authorization"
+  },
+  {
+    "id": "1364",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU008489EA-statement",
+      "8d9be7ec-3b9a-4d25-be9d-208b9cdc3ad8",
+      "8d9be7ec-3b9a-4d25-be9d-208b9cdc3ad8"
+    ]
+  },
+  {
+    "id": "1373",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Thank you for your message. Because the pain has lasted 8 weeks, now travels down your right leg, and given your history of breast cancer, I have ordered an MRI of your lower back (without contrast). Your insurance requires prior authorization, which we have submitted; we will contact you to schedule once it is approved. Please do NOT take ibuprofen or other NSAIDs (such as naproxen) - with your heart failure, heart disease and past kidney injury they can worsen heart failure, raise blood pressure and harm your kidneys. You may continue acetaminophen (no more than 3,000 mg per day), heat, and gentle stretching/activity as tolerated. We are scheduling a follow-up visit with you to examine you and review the MRI results. Please go to the emergency department right away if you develop new leg weakness, numbness in the groin/inner thighs, loss of bladder or bowel control, fever, or severe pain that is not controlled."
+  },
+  {
+    "id": "1380",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  }
+]

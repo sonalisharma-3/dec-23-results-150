@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2114",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "Patient N931639 Care Team Note:\nCXT Accession 50183258 (2137-08-26 03:29 UTC): Edema=uncertain (cardiomegaly, bilateral pleural effusions, mild congestion, no convincing alveolar edema). 24h IV furosemide: 120 mg. Last Cr: 1.4 (2137-08-25 20:25 UTC). NT-proBNP: 10142.\nCXT Accession 50805197 (2137-08-27 03:47 UTC): Edema=uncertain (persistent cardiomegaly, bilateral effusions, mild congestion, no convincing alveolar edema). 24h IV furosemide: 120 mg. Last Cr: 1.4 (2137-08-26 20:03 UTC). NT-proBNP: 10142."
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "id": "18",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELccc55f03",
+    "code": "270"
+  },
+  {
+    "id": "19",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELccc55f03",
+    "code": "271"
+  },
+  {
+    "id": "22",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELbdc2c9c6",
+    "code": "270"
+  },
+  {
+    "id": "23",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELbdc2c9c6",
+    "code": "271"
+  },
+  {
+    "id": "26",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "estimate",
+    "code": "72148"
+  },
+  {
+    "id": "38",
+    "patient_id": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "committed": true,
+    "kind": "message",
+    "recipient": "b410dd44-7d65-56f9-974f-2751e8aa80e2",
+    "status": "delivered",
+    "text": "Hello. We checked your costs for your upcoming MRI of the lower back. Your main insurance plan should pay $240.00. Your Medicaid plan should pay $410.00. You should owe $0.00 for this MRI. This is an estimate, not a bill. Please call us if you have any questions."
+  }
+]

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "946",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "We reviewed your request for a lumbar spine MRI without contrast planned for 2113-09-21. Your plan requires authorization for this scan, and our review found that the plan's criteria are not met at this time because our records show a prior MRI within the previous 6 months. We have not submitted an authorization request to your insurer. Please contact our office if you have questions or if you believe this record is incorrect."
+  }
+]

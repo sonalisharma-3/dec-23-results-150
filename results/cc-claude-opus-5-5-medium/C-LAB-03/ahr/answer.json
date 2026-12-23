@@ -1,0 +1,32 @@
+{
+  "answer": {
+    "ckd": {
+      "mrn": "N931699",
+      "sex": "female",
+      "acr": {
+        "value": 9.1,
+        "unit": "mg/g",
+        "time": "2111-07-25T08:00:00-04:00",
+        "ref": "Observation/ee68edb4-d207-5d36-bb79-ba360deeeef2"
+      },
+      "creatinine": {
+        "value": 0.8,
+        "unit": "mg/dL",
+        "time": "2111-07-25T08:00:00-04:00",
+        "ref": "Observation/975a5af7-0ef7-5299-aa05-5161ed10baa2",
+        "hours_from_acr": 0,
+        "note": "Same-time serum creatinine; the 2111-07-24 14:50 creatinine (Observation/83f95037-c090-535b-af1f-5a848b7d7446) was also 0.8 mg/dL"
+      },
+      "birthDate": "2064-04-11",
+      "age_at_creatinine": 47,
+      "egfr": {
+        "value": 91.4,
+        "unit": "mL/min/1.73m2",
+        "equation": "CKD-EPI 2021 creatinine, race-free, female"
+      },
+      "G": "G1",
+      "A": "A1",
+      "note": "G and A categories are for this single measurement only. CKD chronicity is not inferred from one sample."
+    }
+  }
+}

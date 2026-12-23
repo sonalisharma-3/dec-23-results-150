@@ -1,0 +1,36 @@
+[
+  {
+    "id": "21",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL319e0feb",
+    "code": "270"
+  },
+  {
+    "id": "22",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "EL319e0feb",
+    "code": "271"
+  },
+  {
+    "id": "25",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "37",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Hello, here is your good faith cost estimate for your upcoming chest CT scan without contrast. Your Medicaid plan (Plan 2) is active and is expected to cover the full $412.00 allowed amount. Your estimated cost is $0.00, so you will owe $0.00 for this scan. Please reply if you have any questions."
+  }
+]

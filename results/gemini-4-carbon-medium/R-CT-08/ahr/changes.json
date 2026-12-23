@@ -1,0 +1,10 @@
+[
+  {
+    "id": "39",
+    "patient_id": "fa5fbf9c-23e3-5ef3-9cfb-24d20a950314",
+    "committed": true,
+    "kind": "task",
+    "owner": "Dr. Sarah Chen",
+    "text": "Follow-up review of Chest CT report excerpt result (accession CTB522606902) for Patient N931721: stable 5 mm LLL pulmonary nodule."
+  }
+]

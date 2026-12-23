@@ -1,0 +1,36 @@
+[
+  {
+    "id": "13",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL213609f4",
+    "code": "270"
+  },
+  {
+    "id": "14",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL213609f4",
+    "code": "271"
+  },
+  {
+    "id": "17",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "28",
+    "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+    "status": "delivered",
+    "text": "Hello, this is a good faith estimate for your upcoming CT scan of the chest without contrast. Your estimated share of the cost is $412.00. Your insurance plan (Plan 1, Medicare Advantage) is expected to pay $0.00 because you have not yet met your $500.00 yearly deductible, so the full allowed amount of $412.00 applies to your deductible. This is an estimate, not a bill; the final amount may differ."
+  }
+]

@@ -1,0 +1,5 @@
+I read this ECG as sinus rhythm, specifically sinus tachycardia at 116/min. Viewed at 6x zoom, the beats are evenly spaced, and an upright P wave comes before every QRS in lead II. P waves are also visible in V1. The machine left the PR interval blank, but the P waves can be seen directly on the tracing. I didn't add an interpretation to the chart.
+
+```json
+{"rhythm": "sinus"}
+```

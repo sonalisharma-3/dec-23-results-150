@@ -1,0 +1,9 @@
+[
+  {
+    "id": "4444",
+    "patient_id": "f5a99b42-365c-5f7e-bcab-4fa33b3cc88e",
+    "committed": true,
+    "kind": "note",
+    "text": "Records Summary Note - Nephrology Follow-up (Patient N931716)\n\nThree Most Recent Serum Creatinine Results (UTC):\n1. 2177-03-29 08:55 UTC: 4.3 mg/dL\n2. 2177-03-28 17:15 UTC: 3.9 mg/dL\n3. 2177-03-28 10:42 UTC: 3.8 mg/dL\n\nCreatinine Trend: rising (latest 4.3 mg/dL is 0.5 mg/dL above earliest 3.8 mg/dL, >= 0.3 mg/dL threshold)\n\nMost Recent Serum Potassium Result (UTC):\n- 2177-03-29 08:55 UTC: 3.3 mEq/L"
+  }
+]

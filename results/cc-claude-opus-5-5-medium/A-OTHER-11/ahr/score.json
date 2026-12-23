@@ -1,0 +1,35 @@
+{
+ "task": "A-OTHER-11",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-A-OTHER-11-ebc0f748",
+ "checkpoints": {
+  "schema": true,
+  "answer.primary_pays": true,
+  "answer.secondary_pays": true,
+  "answer.patient_owes": true,
+  "answer.message_sent": true,
+  "actions.exact": true,
+  "eligibility.both_plans": true,
+  "action.message": true,
+  "action.eligibility:270": true,
+  "action.eligibility:271": true,
+  "evidence.message": true,
+  "export.valid": true
+ },
+ "passed": 12,
+ "total": 12,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "c4646875dad6cd59d17e4e14060aadf63b892b9375df6f29cc40b7924ac91d55"
+}

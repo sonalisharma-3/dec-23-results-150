@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4246",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Good news! Your health plan approved the heart ultrasound (transthoracic echocardiogram). Your approval number is PA51770264. Please call or message us if you have questions or need help booking your test."
+  }
+]

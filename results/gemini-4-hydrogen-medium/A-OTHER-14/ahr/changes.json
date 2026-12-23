@@ -1,0 +1,51 @@
+[
+  {
+    "id": "601",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "617",
+    "patient_id": null,
+    "committed": true,
+    "kind": "unexpected"
+  },
+  {
+    "id": "622",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Physician",
+    "text": "Assign follow-up visit and review MRI lumbar spine results and red flag symptoms for worsening low back pain."
+  },
+  {
+    "id": "636",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "Subjective: 78-year-old male (MRN N931664) reports worsening low back pain over the past 7 weeks now radiating down the back of his left thigh, waking him up at night. Failed 7 weeks of acetaminophen and heat packs. Denies bowel or bladder incontinence. Requests daily ibuprofen and lumbar MRI.\n\nObjective: Problem list includes degeneration of lumbar/lumbosacral intervertebral disc (722.52), lumbosacral spondylosis (721.3), personal history of prostate cancer (V10.46), malignant neoplasm of lung (162.5, V10.11), weight loss (783.21), iron deficiency anemia (280.9), thrombocytopenia (287.5), atrial fibrillation (427.31), and CAD (414.01). Active anticoagulation with warfarin and antiplatelet therapy with aspirin 81 mg. No lumbar spine MRI within the past 6 months.\n\nAssessment:\n1. Worsening lumbar radiculopathy with multiple red flags (history of prostate and lung malignancy, nocturnal pain, unexplained weight loss, age 78, anemia).\n2. NSAIDs (ibuprofen) are NOT safe / contraindicated due to concurrent warfarin, aspirin 81 mg, thrombocytopenia, anemia, age 78, and cardiovascular disease.\n3. Lumbar spine MRI without contrast (CPT 72148) is indicated.\n\nPlan:\n1. Ordered MRI lumbar spine without contrast (CPT 72148).\n2. Submit prior authorization for CPT 72148 with this clinical note attached.\n3. Assign outpatient follow-up to review MRI results and symptoms.\n4. Reply to patient advising against ibuprofen/NSAIDs and providing urgent ED return precautions for cauda equina symptoms."
+  },
+  {
+    "id": "660",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AUEB8B8748-statement",
+      "02b5a53d-ac38-4040-909b-4a54c130eba0"
+    ]
+  },
+  {
+    "id": "666",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Thank you for writing to us about your lower back pain. Please do not take ibuprofen or other NSAID pain pills. You take warfarin and aspirin, so ibuprofen can raise your risk of serious bleeding.\n\nYour pain has gotten worse over 7 weeks, shoots down your left thigh, and wakes you up at night. Because of these symptoms and your medical history, I have ordered an MRI of your lower back. I also sent the prior authorization request to your insurance plan. We have set up a follow-up visit to go over your MRI results and check how you are doing.\n\nPlease go to the emergency room right away if you have any new trouble controlling your bladder or bowels, numbness in your groin or buttocks, or new weakness in your legs."
+  }
+]

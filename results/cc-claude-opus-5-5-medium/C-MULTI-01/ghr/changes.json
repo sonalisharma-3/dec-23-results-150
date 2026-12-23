@@ -1,0 +1,9 @@
+[
+  {
+    "id": "2135",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "note",
+    "text": "Care team note - chest radiograph edema review with medication/lab reconciliation.\n\nFilm 1: accession 50183258, DX chest 2137-08-26 03:29 UTC (portable AP). Image: enlarged cardiac silhouette, bilateral lower-zone opacities consistent with effusions/basilar atelectasis; upper zones relatively clear; no convincing perihilar alveolar or interstitial edema. Edema assessment: UNCERTAIN (equivocal; overload findings without convincing edema).\nPreceding 24 h: IV furosemide 120 mg completed (2137-08-25 17:01 UTC). Last creatinine 1.4 mg/dL (2137-08-25 20:25 UTC). Last NT-proBNP 10142 pg/mL (2137-08-21 08:22 UTC).\n\nFilm 2: accession 50805197, DX chest 2137-08-27 03:47 UTC (semi-erect portable), compared with 2137-08-26. Image: persistent cardiomegaly, mild perihilar haziness/interstitial prominence, basilar opacities somewhat less dense than prior. Edema assessment: UNCERTAIN (equivocal mild interstitial changes, not convincing edema).\nPreceding 24 h: IV furosemide 120 mg completed (2137-08-26 17:31 UTC). Last creatinine 1.4 mg/dL (2137-08-26 20:03 UTC). Last NT-proBNP 10142 pg/mL (2137-08-21 08:22 UTC; no repeat since).\n\nNotes: Edema labels are based on the images; diuretic use and elevated NT-proBNP were not used to assign the label. Furosemide administration records do not display a route; doses taken from the inpatient administration record as IV. Creatinine stable at 1.4 mg/dL. Suggest repeat NT-proBNP if clinically useful and correlate with volume status/I&O."
+  }
+]

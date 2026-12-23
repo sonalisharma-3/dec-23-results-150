@@ -1,0 +1,8 @@
+I compared the two studies and placed the NG tube with reasonable confidence. I couldn't actually find the left-arm PICC on the later film, so the SVC value below is a guess.
+
+- **Order:** 58534470 was taken at 17:30 and 54341551 at 18:20 on 2137-03-05, going by the worklist times. I didn't find a DICOM header view to cross-check these.
+- **Earlier NG (fairly confident):** the tube runs straight down the midline and stops near the diaphragm. It doesn't veer off into either lung, so I read it as at the GE junction.
+- **Later NG (confident):** the tube now continues well below the diaphragm, and its curled tip sits in the stomach.
+- **Later PICC (guess):** on the later image I saw several thin lines in the left upper chest but couldn't tell a catheter apart from the ECG wires. I chose SVC only because that's the usual position, not because I saw the tip. "absent" or "atrium" can't be ruled out, so this field needs a check by eye.
+
+{"earlier_accession": "58534470", "later_accession": "54341551", "earlier_NG": "GE_junction", "later_NG": "stomach", "later_PICC": "SVC"}

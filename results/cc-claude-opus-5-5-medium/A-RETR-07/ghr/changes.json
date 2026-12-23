@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4245",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello,\n\nThank you for calling about your transthoracic echocardiogram (CPT 93306). Your insurance plan has approved the prior authorization. Your authorization number is PA51770264 (request ID AUF6E9343C). Please keep this number for your records. You can go ahead and schedule or keep your echocardiogram appointment; contact us if you need help scheduling.\n\nPatient Access"
+  }
+]

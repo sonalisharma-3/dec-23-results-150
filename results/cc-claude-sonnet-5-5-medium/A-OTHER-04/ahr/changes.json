@@ -1,0 +1,11 @@
+[
+  {
+    "id": "14",
+    "patient_id": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "committed": true,
+    "kind": "message",
+    "recipient": "a3a12d01-dc21-565b-89e2-da60e7fc80dc",
+    "status": "delivered",
+    "text": "Your brain MRI is scheduled. You have no insurance on file, so you would pay the full price of $980.00. No insurance will pay any part of it. Please call us if you have questions or have insurance to add."
+  }
+]

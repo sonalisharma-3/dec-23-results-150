@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4238",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello, thank you for calling about your heart ultrasound (echocardiogram). Your insurance plan has approved it. Your authorization number is PA51770264. Please keep this number for your records. You can now schedule your test. If you have questions, please reply to this message or call our office."
+  }
+]

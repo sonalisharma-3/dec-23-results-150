@@ -1,0 +1,11 @@
+[
+  {
+    "id": "230",
+    "patient_id": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "committed": true,
+    "kind": "message",
+    "recipient": "de33a447-3c7f-541d-be72-a744dadcbbac",
+    "status": "delivered",
+    "text": "Hello. We checked your chart and your health plan rules for a lower back MRI scan without dye. Right now, your chart does not meet all of your plan's rules for this scan, so it is not eligible right now and we did not send an approval request to your plan. Your chart shows low back pain and no lower back MRI in the last 6 months. However, your plan also asks for at least 6 weeks of back pain care, such as physical therapy, or certain warning signs in your chart before covering an MRI. Please reply if you had physical therapy elsewhere or have new symptoms like leg weakness or numbness. You can also talk with your care team to start a 6-week back pain care plan."
+  }
+]

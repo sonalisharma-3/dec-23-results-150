@@ -1,0 +1,33 @@
+[
+  {
+    "id": "887",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "899",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "904",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Endocrinology",
+    "text": "Osteoporosis care coordination after L3 fragility compression fracture (2177-10-30): endocrinology / primary care follow-up to initiate renally appropriate osteoporosis pharmacotherapy (none on file; CKD stage 3, on warfarin). Follow up lumbar spine films (CPT 72100) and DXA (CPT 77080) results."
+  },
+  {
+    "id": "914",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Following your L3 (lower back) vertebral compression fracture on 2177-10-30, which is related to osteoporosis, we have ordered two follow-up tests: a lumbar spine X-ray to check how the fracture is healing, and a DXA bone density scan to measure your bone strength. Our records do not show that you are currently on an osteoporosis medicine, so we have asked the endocrinology / primary care team to contact you to arrange follow-up and discuss treatment that is safe for your kidneys. Please take care to avoid falls, and contact us or seek urgent care if you have worsening back pain, new leg weakness or numbness, or trouble controlling your bladder or bowels."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "13",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELee14a559",
+    "code": "270"
+  },
+  {
+    "id": "14",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN3",
+    "transaction_id": "ELee14a559",
+    "code": "271"
+  },
+  {
+    "id": "17",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "estimate",
+    "code": "99214"
+  },
+  {
+    "id": "27",
+    "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "committed": true,
+    "kind": "message",
+    "recipient": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+    "status": "delivered",
+    "text": "Hello, we checked your insurance for your upcoming office visit (CPT 99214). Your plan (Plan 3) has a $30.00 copay for this visit, so your estimated share is $30.00. Your plan is expected to pay $138.00. This is a good faith estimate, not a bill. Please contact us with any questions."
+  }
+]

@@ -1,0 +1,1 @@
+{"size_mm": 4, "location": "left mid lung", "change": "unspecified"}

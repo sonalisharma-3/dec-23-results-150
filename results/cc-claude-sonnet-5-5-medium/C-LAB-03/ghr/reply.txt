@@ -1,0 +1,7 @@
+I found no urine albumin/creatinine ratio in this chart, so I couldn't calculate the CKD categories. The "Albumin/Creatinine, Urine" row in the lab flowsheet has no values at any date. The urine albumin and urine creatinine rows are also empty, so the ratio can't be derived either.
+
+I didn't use a creatinine from another date, because the task ties the creatinine to an ACR within 2 days. The patient's serum creatinine values (0.7–0.9 mg/dL, 2113–2114) are in the chart but aren't anchored to any ACR.
+
+```json
+{"ckd":{"mrn":"N931699","acr":null,"creatinine":null,"egfr":null,"G":null,"A":null,"note":"No urine albumin/creatinine ratio is recorded in the chart, so no creatinine within 2 days of one could be selected and the CKD-EPI 2021 eGFR and G/A categories cannot be determined."}}
+```

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "39",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "lab-113398",
+      "lab-113563",
+      "lab-113567",
+      "lab-113568"
+    ]
+  },
+  {
+    "id": "48",
+    "patient_id": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "committed": true,
+    "kind": "message",
+    "recipient": "996b6ceb-8c7a-5f1d-bfe6-446498a91b16",
+    "status": "delivered",
+    "text": "Your care team asked your insurance plan to approve epoetin alfa (J0885) for your anemia from kidney disease. Your tests met the plan's rules. Request submitted. We will tell you when the plan decides."
+  }
+]

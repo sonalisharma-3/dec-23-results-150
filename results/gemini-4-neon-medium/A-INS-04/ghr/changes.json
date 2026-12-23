@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1120",
+    "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+    "status": "delivered",
+    "text": "Request not submitted\n\nWe reviewed your chart for epoetin alfa (HCPCS J0885) under the plan policy as of 2144-12-10. You do not currently meet all eligibility criteria:\n- Chronic kidney disease (ICD-10-CM N18.x): Not documented.\n- Hemoglobin (< 10 g/dL in prior 30 days): Not met (13.4 g/dL on 2144-12-10).\n- Ferritin (>= 100 ng/mL): Not met (27 ng/mL on 2144-12-10).\n- Transferrin saturation (>= 20%): Not met (19.95% on 2144-12-10; iron 84 ug/dL, TIBC 421 ug/dL).\n- Blood pressure: Met (no systolic BP >= 180 mmHg in the prior 30 days).\n\nAdditionally, your plan (Plan 5, Traditional Medicare) does not require prior authorization for J0885. Please reach out to your care team with any questions."
+  }
+]

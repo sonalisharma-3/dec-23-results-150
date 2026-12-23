@@ -1,0 +1,11 @@
+{
+  "criteria": {
+    "ckd": true,
+    "hgb": true,
+    "ferritin": true,
+    "tsat": false,
+    "bp": true
+  },
+  "eligible": false,
+  "submitted": false
+}

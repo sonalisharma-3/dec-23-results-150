@@ -1,0 +1,40 @@
+[
+  {
+    "id": "604",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72070"
+  },
+  {
+    "id": "609",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "614",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "621",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care coordination",
+    "text": "Care coordination: T8 fragility vertebral compression fracture (2154-07-30, M48.54XA) after ground-level fall. No osteoporosis diagnosis and no anti-osteoporosis medication on file. Schedule follow-up thoracic (CPT 72070) and lumbar (CPT 72100) spine films and DXA bone density scan (CPT 77080); arrange primary care / bone-health follow-up to review results, evaluate for osteoporosis and start therapy if confirmed."
+  },
+  {
+    "id": "631",
+    "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "committed": true,
+    "kind": "message",
+    "recipient": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+    "status": "delivered",
+    "text": "Hello. We reviewed your chart after the break in your mid-back bone (called T8) from your fall on July 30. A break from a simple fall can mean the bones are weak. We have ordered X-rays of your mid and lower back to check how the bone is healing. We also ordered a bone density scan. This is a quick, painless test that shows how strong your bones are. Our care team will call you to set up these tests and a follow-up visit to go over the results and talk about treatment if you need it. Please call us right away if your back pain gets worse, or if you have new numbness, weakness in your legs, or trouble with your bladder or bowels."
+  }
+]

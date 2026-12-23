@@ -1,0 +1,5 @@
+Regular, with a measurable P axis and PR → sinus.
+
+```json
+{"rhythm": "sinus"}
+```

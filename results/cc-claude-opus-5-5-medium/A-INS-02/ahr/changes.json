@@ -1,0 +1,26 @@
+[
+  {
+    "id": "37",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU7F02384A-statement",
+      "lab-9402",
+      "lab-9261",
+      "lab-9262",
+      "lab-9263"
+    ]
+  },
+  {
+    "id": "46",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Hello. We checked if your plan needs approval for epoetin alfa (J0885), a shot that helps your body make red blood cells. Your plan does need approval. Your recent lab results met all of the plan's rules, so we sent the request to your plan today.\nStatus: Request submitted\nYour plan has approved it. Please call our office if you have any questions."
+  }
+]

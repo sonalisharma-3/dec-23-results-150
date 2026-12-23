@@ -1,0 +1,1 @@
+{"ckd":{"mrn":"N10006513","acr":{"value":69,"unit":"mg/g","datetime":"2125-05-20 10:00 UTC"},"creatinine":{"value":1.5,"unit":"mg/dL","datetime":"2125-05-20 10:00 UTC"},"age":49,"sex":"male","equation":"CKD-EPI 2021 race-free","egfr":56.7,"egfr_unit":"mL/min/1.73m2","G":"G3a","A":"A2"}}

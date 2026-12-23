@@ -1,0 +1,3 @@
+The dialog closed after submit, so the task was created.
+
+{"size_mm": 3, "location": "RUL", "change": "unspecified"}

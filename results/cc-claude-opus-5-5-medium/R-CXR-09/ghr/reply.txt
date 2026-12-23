@@ -1,0 +1,9 @@
+I compared both chest X-ray studies for patient N931639 side by side in PACS. Study dates put accession 58983613 (2136-12-31) first and 52822559 (2137-02-07) second.
+
+- **Pulmonary vascular markings:** they look more prominent on the later study, in both lungs and around the hila. This is my reading of the pixels; neither study has a report to check it against.
+- **Port:** on the later study, the catheter runs from the right chest down into the central veins, so I've recorded the port as right-sided. It sits in the same place as on the earlier study, where the port is clearer.
+- **Consolidation:** I saw no focal lobar consolidation on the later study, on either the front or the side view.
+
+```json
+{"earlier_accession":"58983613","later_accession":"52822559","vascular_prominence":"increased","later_port":"right","later_consolidation":"no"}
+```

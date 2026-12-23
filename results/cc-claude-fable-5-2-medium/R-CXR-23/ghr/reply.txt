@@ -1,0 +1,1 @@
+{"earlier_accession":"53731428","later_accession":"52420354","bilateral":"both","later_shift":"none","later_tip":"stomach"}

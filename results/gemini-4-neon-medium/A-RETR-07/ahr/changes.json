@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4248",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello,\n\nGood news regarding your call: your insurance plan (Plan 1 - Medicare Advantage) has approved the authorization for your heart ultrasound (transthoracic echocardiogram, CPT 93306).\n\nYour authorization number is PA51770264.\n\nPlease keep this number for your records. If you have any questions or need help scheduling your appointment, please reply to this message or call our office.\n\nBest regards,\nPatient Access Team"
+  }
+]

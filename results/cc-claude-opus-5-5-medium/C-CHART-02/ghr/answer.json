@@ -1,0 +1,13 @@
+{
+  "answer": {
+    "fracture_level": "T8",
+    "fracture_date": "2154-07-30",
+    "osteoporosis_present": false,
+    "osteoporosis_rx_on_file": false,
+    "imaging_orders": [
+      "72070",
+      "72100",
+      "77080"
+    ]
+  }
+}

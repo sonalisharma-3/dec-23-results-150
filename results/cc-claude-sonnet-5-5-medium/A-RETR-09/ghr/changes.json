@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4248",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Your insurance authorization request (ID AU9E971D56) for the CT of the chest without contrast (CPT 71250) has been submitted to your insurer, but a decision has not been made yet. It is still pending. There is no authorization number yet. We will message you as soon as the insurer decides, and we will follow up with them on the status."
+  }
+]

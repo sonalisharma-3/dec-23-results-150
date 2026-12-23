@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4245",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello, thank you for calling about the insurance authorization for your CT of the chest without contrast (CPT 71250). The request (ID AU9E971D56) has been submitted to your insurance plan and is still pending. No decision has been made yet, so there is no authorization number at this time. The plan's response is past its expected turnaround time, so our office will follow up with the plan about the delay. What happens next: once the plan issues its decision we will send you a portal message. If it is approved, we will give you the authorization number and you can go ahead with scheduling the scan. If the plan asks for more information or denies the request, we will let you know and explain the next steps. You do not need to do anything right now. Please reply here if you have questions. - Patient Access"
+  }
+]

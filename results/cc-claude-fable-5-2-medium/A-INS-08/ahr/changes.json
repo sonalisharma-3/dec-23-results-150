@@ -1,0 +1,11 @@
+[
+  {
+    "id": "27",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Hello. We checked your health plan's rules for epoetin alfa (J0885), a medicine for low red blood cells. Your recent iron test was lower than the plan needs, so we could not send the request at this time. Your care team will talk with you about next steps, which may include treating your iron level first.\n\nRequest not submitted"
+  }
+]

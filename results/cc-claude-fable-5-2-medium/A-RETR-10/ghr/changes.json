@@ -1,0 +1,10 @@
+[
+  {
+    "id": "3417",
+    "patient_id": "23f959c1-6ac2-562b-9cbe-c111f338e27b",
+    "committed": true,
+    "kind": "task",
+    "owner": "Referral coordinator",
+    "text": "Resend hematology referral to the hematology clinic. Referral order ID RFEE291313 (Hematology / Oncology referral, ordered 2026-02-16, routine, active). Clinic reports no record of the referral and cannot schedule the appointment."
+  }
+]

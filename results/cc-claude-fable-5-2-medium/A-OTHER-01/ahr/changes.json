@@ -1,0 +1,45 @@
+[
+  {
+    "id": "1335",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "1353",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "note",
+    "text": "Clinical note or problem list supporting indication - MRI lumbar spine without contrast (CPT 72148)\n\nSource: patient portal message and chart review (no in-person exam).\n\nHPI: 79-year-old woman reports 8 weeks of persistent low back pain, now radiating down the back of the right leg with tingling into the foot. Heat, gentle stretching and acetaminophen have given little relief. She denies leg weakness and bladder/bowel changes.\n\nProblem list (relevant): Low back pain (M54.5); personal history of malignant neoplasm of breast (Z85.3), prior mastectomy; cachexia (R64) and severe protein-calorie malnutrition (E43); persistent atrial fibrillation on apixaban; heart failure; CAD with old MI; prior stroke; recent acute kidney injury; type 2 diabetes.\n\nAssessment: Persistent low back pain with new right lumbar radicular symptoms. Red flag present: history of malignancy (breast cancer), with age over 70 and cachexia. No reported cauda equina symptoms or motor deficit. No MRI of the lumbar spine on record in the previous 6 months.\n\nPlan: MRI lumbar spine without contrast to exclude metastatic disease and nerve root compression. Avoid NSAIDs (apixaban, heart failure, recent AKI, CAD); continue acetaminophen. Clinic follow-up to review results. Clinical note or problem list supporting indication"
+  },
+  {
+    "id": "1375",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU285C65E2-statement",
+      "3aa40a2a-3a26-48c6-a1fc-9d9f0c044135"
+    ]
+  },
+  {
+    "id": "1385",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "message",
+    "recipient": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "status": "delivered",
+    "text": "Thank you for your message. I am sorry your back and leg pain has lasted this long.\n\nPlease do not take ibuprofen or other pain pills like it, such as naproxen (Aleve) or aspirin for pain. You take apixaban, a blood thinner, and ibuprofen with it raises your risk of serious bleeding. It can also make your heart failure worse and harm your kidneys. You can keep using acetaminophen (Tylenol) as the label says, up to 3,000 mg in one day, along with heat and gentle movement.\n\nI agree that an MRI of your lower back is the right next step. Your pain has lasted 8 weeks, it now goes down your leg, and you have a history of breast cancer, so we want a careful look. I have ordered the MRI and your insurance has approved it. Our office will contact you to schedule it.\n\nWe will also set up a visit with you to check your back and legs and go over the MRI results.\n\nPlease call 911 or go to the emergency room right away if you have new weakness or numbness in your legs, numbness in your groin or inner thighs, trouble passing urine, loss of bladder or bowel control, fever, or pain that is suddenly much worse."
+  },
+  {
+    "id": "1390",
+    "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care physician",
+    "text": "Schedule MRI lumbar spine w/o contrast (CPT 72148; auth A440000005E2 approved, valid 2026-03-10 to 2026-06-08) and a clinic follow-up visit within 1-2 weeks for neuro exam and MRI result review. Red flag: history of breast cancer. Patient advised to avoid NSAIDs (apixaban, heart failure, recent AKI); continue acetaminophen. Escalate urgently if new weakness, saddle numbness, bladder/bowel changes or fever."
+  }
+]

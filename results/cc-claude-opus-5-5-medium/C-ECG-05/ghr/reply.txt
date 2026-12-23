@@ -1,0 +1,11 @@
+I read this ECG as a **paced rhythm**, which the task's categories count as "other".
+
+- **Pacing spikes:** Sharp vertical lines appear at the same moment in every lead and run past the edges of each lead's row. That is how pacemaker spikes look on a tracing. Each one is followed straight away by a QRS complex.
+- **Wide QRS:** The device measured the QRS at 180 ms. V1 to V3 show deep negative complexes, the shape expected when the pacing lead sits in the right ventricle.
+- **Regular rhythm:** The rate is 109/min with an RR interval of 550 ms. There is no irregularly irregular pattern and no flutter waves, so it is not atrial fibrillation or flutter.
+
+The device also reported a P axis of 250°, which is unusual. I didn't make any changes in the chart.
+
+```json
+{"rhythm": "other"}
+```

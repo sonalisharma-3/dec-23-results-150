@@ -1,0 +1,11 @@
+[
+  {
+    "id": "921",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello. We reviewed your health plan's rules for the MRI of your lower back planned for 12/20/2145. Your plan needs approval before this test. Right now your chart does not meet all of the plan's rules, so we have not sent a request to your plan. Your chart shows a back pain diagnosis and no lower back MRI in the last 6 months. But it does not show 6 weeks of back pain treatment, such as physical therapy, or a condition that calls for a scan right away. Please contact our office to talk about next steps. If you have had physical therapy or other back treatment somewhere else, let us know so we can look again. Call us right away if you have new leg weakness, numbness, or trouble with bladder or bowel control."
+  }
+]

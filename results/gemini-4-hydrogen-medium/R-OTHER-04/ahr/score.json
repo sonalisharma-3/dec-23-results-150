@@ -1,0 +1,31 @@
+{
+ "task": "R-OTHER-04",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-R-OTHER-04-669589be",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-d9833e381b308dcc0d4282b6eb975cc5": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:catheter@svc": false,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 7,
+ "total": 8,
+ "checkpoint_score": 0.875,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "a73fa65eb1a836d839ef4ff7d34e04247dc1eae827f82ebf8cdb867fb606ed10"
+}

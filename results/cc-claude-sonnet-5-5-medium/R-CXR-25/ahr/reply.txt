@@ -1,0 +1,1 @@
+{"earlier_accession":"54676653","later_accession":"51380099","bilateral":"both","later_tip":"in_field","later_pneumothorax":"no"}

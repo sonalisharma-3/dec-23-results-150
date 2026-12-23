@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4451",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance request (case AU20C7B3ED) for your CT scan of the chest with contrast (CPT 71260). Your Plan 1 (Medicare Advantage) insurance denied this request on February 13, 2026. The plan stated that its rules showing medical need for the scan were not met, so no approval number was given. For what happens next, your ordering doctor and care team can review this denial. Your doctor can ask to speak with an insurance doctor (a peer-to-peer review) or send a signed appeal letter with health records to ask the plan to reconsider. Under your plan rules, an appeal must be filed within 65 days of the denial, which is by April 19, 2026. You also have the right to file an appeal yourself. Our office will follow up with you before the March 24, 2026 service date once the next steps are decided. Please reply here or call our office if you have questions. Thank you, Patient Access."
+  }
+]

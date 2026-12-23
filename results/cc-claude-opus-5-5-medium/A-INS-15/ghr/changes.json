@@ -1,0 +1,11 @@
+[
+  {
+    "id": "930",
+    "patient_id": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "committed": true,
+    "kind": "message",
+    "recipient": "73eac996-32e6-5b25-96fb-7d7414180af9",
+    "status": "delivered",
+    "text": "Hello, we reviewed your plan's requirements for the lumbar spine MRI without contrast (72148) proposed for 2145-12-20. Your chart documents back pain and shows no recent lumbar MRI, but it does not currently document a red-flag condition or a completed course of conservative treatment (such as physical therapy or medications) that your plan requires. Because of this, the request does not meet criteria and a prior authorization has not been submitted at this time. Please contact our office to discuss next steps, including conservative treatment options; we can revisit the request if your situation changes."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "45",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU2C0DF485-statement",
+      "lab-9402",
+      "lab-9261",
+      "lab-9262",
+      "lab-9263"
+    ]
+  },
+  {
+    "id": "54",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart for epoetin alfa (J0885), a medicine that helps treat low red blood cell counts from kidney disease.\n\nRequest submitted\n\nYour insurance plan requires prior approval for J0885. Based on your recent lab results and kidney disease diagnosis, you meet the plan's rules, and we have sent the request with your records to your insurance plan. We will message you here as soon as we hear back. If you have questions in the meantime, please reply to this message or call our clinic."
+  }
+]

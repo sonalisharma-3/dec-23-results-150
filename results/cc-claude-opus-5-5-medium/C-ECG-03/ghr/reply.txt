@@ -1,0 +1,5 @@
+I've finished reading the tracing; it looks like atrial fibrillation.
+
+```json
+{"rhythm": "atrial_fibrillation"}
+```

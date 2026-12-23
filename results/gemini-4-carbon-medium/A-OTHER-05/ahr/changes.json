@@ -1,0 +1,36 @@
+[
+  {
+    "id": "19",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELf13d26d6",
+    "code": "270"
+  },
+  {
+    "id": "20",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN5",
+    "transaction_id": "ELf13d26d6",
+    "code": "271"
+  },
+  {
+    "id": "25",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "37",
+    "patient_id": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "committed": true,
+    "kind": "message",
+    "recipient": "807d2a03-9c57-55e3-a443-09fc8f1de866",
+    "status": "delivered",
+    "text": "Hello, here is the good faith cost estimate for your upcoming chest CT scan without contrast. The total allowed cost is $412.00. Your Medicare plan is estimated to pay $124.00, and your estimated share to pay is $288.00. This includes $257.00 for your yearly deductible and $31.00 for your 20% share. This is an estimate, not a bill. Please reply or call us if you have any questions."
+  }
+]

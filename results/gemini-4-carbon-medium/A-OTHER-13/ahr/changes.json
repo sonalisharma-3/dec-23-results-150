@@ -1,0 +1,26 @@
+[
+  {
+    "id": "197",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "208",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. Your mild lower back soreness started 10 days ago after yard work, and you have no warning signs. You do not need a lumbar MRI right now. I placed a referral for physical therapy to help your back heal. Based on your chart, over-the-counter ibuprofen for a few days with food is safe at the package dose. Do not take it if you have an unrecorded drug allergy, stomach ulcers, kidney disease, or take blood thinners. Also avoid alcohol while taking it and watch your blood pressure. Our team will follow up with you on your symptoms and physical therapy progress. Contact us right away if you get leg weakness, numbness, fever, worse pain, or bladder or bowel changes."
+  },
+  {
+    "id": "224",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary Care Nurse",
+    "text": "Mild lower back soreness after yard work: Follow up with patient in 4-6 weeks regarding acute low back pain symptoms, short-term OTC ibuprofen response, and physical therapy (CPT 97161) progress; escalate sooner if any red-flag symptoms develop."
+  }
+]

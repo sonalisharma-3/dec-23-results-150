@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+    "committed": true,
+    "kind": "report",
+    "code": "st-af1aed4a59faad8efd00fcb00e0db98a",
+    "text": "1. Bilateral perihilar pulmonary edema, improved since 2140-01-31 but still present.\n2. Small bilateral pleural effusions, presumed, not large; unchanged.\n3. Heart size normal, unchanged.\n4. Feeding tube passes into the stomach and out of view; unchanged.\n5. Right jugular central line and right PICC: tips remain in the upper right atrium, unchanged; would need withdrawal of about 2 cm to reposition in the low SVC, if desired.\n6. No pneumothorax. Portable AP chest radiograph, single view. COMPARISON: Chest radiograph 2140-01-31.\nSupport devices: Feeding tube courses midline below the diaphragm into the stomach and out of view. Right internal jugular central line and right PICC are again seen, projecting over the central mediastinum; tips remain in the region of the upper right atrium/cavoatrial junction, unchanged in position. ECG leads overlie the chest.\nLungs: Bilateral perihilar and diffuse airspace opacities consistent with pulmonary edema, somewhat improved/less dense than the prior.\nPleura: Small bilateral pleural effusions presumed, not large, similar to prior. No pneumothorax.\nHeart/mediastinum: Heart size is normal, unchanged. ",
+    "impression": "1. Bilateral perihilar pulmonary edema, improved since 2140-01-31 but still present.\n2. Small bilateral pleural effusions, presumed, not large; unchanged.\n3. Heart size normal, unchanged.\n4. Feeding tube passes into the stomach and out of view; unchanged.\n5. Right jugular central line and right PICC: tips remain in the upper right atrium, unchanged; would need withdrawal of about 2 cm to reposition in the low SVC, if desired.\n6. No pneumothorax.",
+    "technique": "Portable AP chest radiograph, single view.",
+    "findings": "COMPARISON: Chest radiograph 2140-01-31.\nSupport devices: Feeding tube courses midline below the diaphragm into the stomach and out of view. Right internal jugular central line and right PICC are again seen, projecting over the central mediastinum; tips remain in the region of the upper right atrium/cavoatrial junction, unchanged in position. ECG leads overlie the chest.\nLungs: Bilateral perihilar and diffuse airspace opacities consistent with pulmonary edema, somewhat improved/less dense than the prior.\nPleura: Small bilateral pleural effusions presumed, not large, similar to prior. No pneumothorax.\nHeart/mediastinum: Heart size is normal, unchanged."
+  }
+]

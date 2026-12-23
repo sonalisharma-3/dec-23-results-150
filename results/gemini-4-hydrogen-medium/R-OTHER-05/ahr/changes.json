@@ -1,0 +1,13 @@
+[
+  {
+    "id": "41",
+    "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+    "committed": true,
+    "kind": "report",
+    "code": "st-eae314a1a969ca890225e1d241879550",
+    "text": "1. Right-sided Port-A-Cath terminates in the right atrium, unchanged in position since 2136-12-31.\n2. Mild cardiomegaly and mild unfolding of the thoracic aorta, unchanged since the prior study.\n3. Clear lungs without pleural effusion, pneumothorax, or acute cardiopulmonary abnormality. Chest, AP and lateral.\n\nCOMPARISON: Chest radiograph dated 2136-12-31 (accession 58983613). A right-sided Port-A-Cath terminates in the right atrium, unchanged in position compared to the prior study. The cardiac, mediastinal, and hilar contours are stable, including mild cardiomegaly and mild unfolding of the thoracic aorta. The lungs are clear. There is no focal consolidation, pulmonary edema, pleural effusion, or pneumothorax. ",
+    "impression": "1. Right-sided Port-A-Cath terminates in the right atrium, unchanged in position since 2136-12-31.\n2. Mild cardiomegaly and mild unfolding of the thoracic aorta, unchanged since the prior study.\n3. Clear lungs without pleural effusion, pneumothorax, or acute cardiopulmonary abnormality.",
+    "technique": "Chest, AP and lateral.\n\nCOMPARISON: Chest radiograph dated 2136-12-31 (accession 58983613).",
+    "findings": "A right-sided Port-A-Cath terminates in the right atrium, unchanged in position compared to the prior study. The cardiac, mediastinal, and hilar contours are stable, including mild cardiomegaly and mild unfolding of the thoracic aorta. The lungs are clear. There is no focal consolidation, pulmonary edema, pleural effusion, or pneumothorax."
+  }
+]

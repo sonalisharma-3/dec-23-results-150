@@ -1,0 +1,12 @@
+I checked the administration history (History → Administrations, all 320 records loaded). Two drugs from your list were given in the 72 hours before the index draw (2167-05-05 07:48 to 2167-05-08 07:48 UTC):
+
+- **Vancomycin:** first dose at 2167-05-06 02:19 UTC. The record says "Vancomycin · 1 dose" and gives no route. I'm treating it as the IV drug.
+- **Ketorolac:** first dose at 2167-05-06 09:02 UTC.
+
+Ibuprofen was only given on 05-10 and 05-11, after the index draw, so it's left out. None of the other drugs on the list appear in the administration records. "BACT2022G" is a topical ointment ("1 Appl"), most likely bacitracin, not trimethoprim-sulfamethoxazole, so I didn't count it.
+
+The MAR tab itself was empty and the "view as of" date option is turned off in this system.
+
+```json
+{"drugs":[{"name":"vancomycin (IV)","first_in_window":"2167-05-06 02:19"},{"name":"ketorolac","first_in_window":"2167-05-06 09:02"}],"first":"vancomycin (IV)"}
+```

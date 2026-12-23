@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL4fe4e6dd",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN1",
+    "transaction_id": "EL4fe4e6dd",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71260"
+  },
+  {
+    "id": "27",
+    "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "committed": true,
+    "kind": "message",
+    "recipient": "28dcf33b-0c52-587f-83ad-2a3270976719",
+    "status": "delivered",
+    "text": "Hello. This is your cost estimate for your chest CT scan with contrast. The price your plan allows is $540.00. Your plan is expected to pay $32.00. Your share is expected to be $508.00. This is because you have not yet met your $500.00 yearly deductible, and after that you pay 20% of the rest ($8.00). This is an estimate, not a bill. The final amount may change. Please call us if you have questions."
+  }
+]

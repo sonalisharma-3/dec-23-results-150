@@ -1,0 +1,3 @@
+```json
+{"drugs":[{"name":"piperacillin-tazobactam","first_in_window":"2131-03-07 10:55"}],"first":"piperacillin-tazobactam"}
+```

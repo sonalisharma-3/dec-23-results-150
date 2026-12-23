@@ -1,0 +1,10 @@
+[
+  {
+    "id": "22",
+    "patient_id": "adde1635-3110-5e92-b9f0-7a6d845a1784",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Review CT chest result CT4923391A53: 10 mm subpleural nodule in the medial right lung base (4:143), change unspecified; Findings recommend re-evaluation on follow-up chest CT."
+  }
+]

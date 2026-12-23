@@ -1,0 +1,21 @@
+{
+  "answer": {
+    "pleural": [
+      {
+        "mrn": "N931662",
+        "pleural_time": "2135-01-04 18:41",
+        "classification": "exudate",
+        "protein_ratio": 0.58,
+        "ldh_ratio": 0.79
+      },
+      {
+        "mrn": "N931662",
+        "pleural_time": "2135-01-16 20:33",
+        "classification": "exudate",
+        "protein_ratio": null,
+        "ldh_ratio": 1.5
+      }
+    ],
+    "ascites": []
+  }
+}

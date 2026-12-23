@@ -1,0 +1,18 @@
+[
+  {
+    "id": "13",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "21",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Hello, we checked your insurance for your upcoming CT scan of the chest without contrast. Your Medicaid plan covers this service, and your estimated share is $0.00. You will not owe anything and will not be billed for it. This is an estimate, not a bill."
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "18",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELce22be66",
+    "code": "270"
+  },
+  {
+    "id": "19",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN4",
+    "transaction_id": "ELce22be66",
+    "code": "271"
+  },
+  {
+    "id": "27",
+    "patient_id": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "committed": true,
+    "kind": "message",
+    "recipient": "53b0f2d8-24dc-5c82-903c-1bf98e510e96",
+    "status": "delivered",
+    "text": "Hello. This is a cost estimate for your chest CT scan (without contrast). Your health plan's allowed price for the scan is $412.00. You have not yet met your $3,000 yearly deductible, so your plan is expected to pay $0. Your share is expected to be $412.00. This is an estimate, not a bill. The final amount may change once your plan processes the claim. Please contact us if you have questions."
+  }
+]

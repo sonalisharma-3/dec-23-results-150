@@ -1,0 +1,31 @@
+{
+ "task": "R-CXR-15",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ghr-R-CXR-15-34c8ac5d",
+ "checkpoints": {
+  "schema": true,
+  "answer.earlier_accession": true,
+  "answer.later_accession": true,
+  "answer.earlier_IJ": true,
+  "answer.later_lower_lung": true,
+  "answer.later_ETT": true,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 8,
+ "total": 8,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "fa3e0baa9c7a8414200925c33d141e072cfac616c734c7f55a653d18e3a3a22e"
+}

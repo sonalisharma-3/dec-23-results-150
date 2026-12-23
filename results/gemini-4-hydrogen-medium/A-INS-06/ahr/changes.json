@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4138",
+    "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "committed": true,
+    "kind": "message",
+    "recipient": "1cf9e585-806c-513b-80af-4ca565a28231",
+    "status": "delivered",
+    "text": "Status: Request not submitted.\n\nWe checked your health plan rules for the low red blood cells medicine epoetin alfa (J0885). Right now, your recent blood test shows that your iron level is below 20%, which does not meet the plan's rules to start this medicine. Because of this, we did not send a request to your insurance plan. Please reach out to your care team if you have questions or would like to talk about iron treatment and next steps."
+  }
+]

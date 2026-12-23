@@ -1,0 +1,26 @@
+[
+  {
+    "id": "172",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "177",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Follow-up for low back pain: confirm PT evaluation scheduled and reassess symptoms in 4-6 weeks; sooner visit if red flags develop (leg weakness/numbness, fever, bladder/bowel changes) or pain worsens. Reconsider imaging if no improvement after 6 weeks of conservative care."
+  },
+  {
+    "id": "184",
+    "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+    "status": "delivered",
+    "text": "Thank you for your message. Based on what you describe (mild lower back soreness for 10 days after yard work, with no leg numbness or weakness, fever, unexplained weight loss, or bladder/bowel symptoms), this sounds like a muscle strain with no warning signs. Yes, it is reasonable to take over-the-counter ibuprofen for a few days: 200-400 mg every 6-8 hours as needed with food, no more than 1,200 mg per day, at the lowest dose and shortest time that helps. Please avoid alcohol while taking it, do not combine it with other anti-inflammatories (naproxen, aspirin), and stop it and contact us if you get stomach pain, black stools, or swelling; because of your blood pressure history, keep use short. A lumbar MRI is not needed right now - imaging is not recommended for back pain like this without warning signs, and most cases improve within a few weeks with staying active, heat, and gentle stretching. I have placed a referral for physical therapy; the office will contact you to schedule. We will follow up with you in about 4-6 weeks, and if you are not improving by then we will reconsider imaging. Please contact us right away or seek urgent care if you develop leg weakness or numbness, numbness in the groin area, trouble controlling your bladder or bowels, fever, or severe or worsening pain."
+  }
+]

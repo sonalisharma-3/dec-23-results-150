@@ -1,0 +1,13 @@
+[
+  {
+    "id": "19",
+    "patient_id": "91f25704-6153-5259-bdd7-2ca6478de14a",
+    "committed": true,
+    "kind": "report",
+    "code": "st-d9833e381b308dcc0d4282b6eb975cc5",
+    "text": "1. Right IJ central venous catheter tip in the low SVC, unchanged. No pneumothorax.\n2. Mild pulmonary vascular congestion, unchanged.\n3. Left retrocardiac opacity with small left pleural effusion, unchanged since 2153-03-28; pneumonia remains a concern in the appropriate clinical setting.\n4. Bibasilar atelectasis, slightly improved with improved lung volumes. Single portable semi-upright AP view of the chest.\n\nCOMPARISON: Chest radiograph 2153-03-28 (accession 53307223). Right internal jugular central venous catheter remains in place with its tip in the low SVC, unchanged. Multiple external monitoring leads overlie the chest.\n\nLung volumes are slightly improved compared with the prior. Mild pulmonary vascular congestion persists, not significantly changed. Heterogeneous left retrocardiac opacity persists, not substantially changed. Bibasilar atelectasis, slightly improved with better inflation. Small left pleural effusion, unchanged. No right pleural effusion. No pneumothorax.\n\nHeart size is mildly enlarged/accentuated by AP technique, stable. Mediastinal and hilar contours are unchanged. ",
+    "impression": "1. Right IJ central venous catheter tip in the low SVC, unchanged. No pneumothorax.\n2. Mild pulmonary vascular congestion, unchanged.\n3. Left retrocardiac opacity with small left pleural effusion, unchanged since 2153-03-28; pneumonia remains a concern in the appropriate clinical setting.\n4. Bibasilar atelectasis, slightly improved with improved lung volumes.",
+    "technique": "Single portable semi-upright AP view of the chest.\n\nCOMPARISON: Chest radiograph 2153-03-28 (accession 53307223).",
+    "findings": "Right internal jugular central venous catheter remains in place with its tip in the low SVC, unchanged. Multiple external monitoring leads overlie the chest.\n\nLung volumes are slightly improved compared with the prior. Mild pulmonary vascular congestion persists, not significantly changed. Heterogeneous left retrocardiac opacity persists, not substantially changed. Bibasilar atelectasis, slightly improved with better inflation. Small left pleural effusion, unchanged. No right pleural effusion. No pneumothorax.\n\nHeart size is mildly enlarged/accentuated by AP technique, stable. Mediastinal and hilar contours are unchanged."
+  }
+]

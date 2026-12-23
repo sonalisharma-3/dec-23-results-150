@@ -1,0 +1,33 @@
+[
+  {
+    "id": "889",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "72100"
+  },
+  {
+    "id": "894",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "order",
+    "code": "77080"
+  },
+  {
+    "id": "913",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your recent hospital note about the broken bone in your lower back (L3) from October 30, 2177, and your bone thinning (osteoporosis).\n\nTo help your back heal and protect your bones, we have placed two orders for you:\n1. A follow-up lower back X-ray in 6 to 12 weeks to check how your back bone is healing.\n2. A bone density scan to check your bone strength.\n\nBecause you are not taking a bone-strengthening medicine yet, and because of your kidney health and blood thinner, our care team is setting up a visit with a bone specialist and your main doctor to choose the safest medicine for you.\n\nPlease reply here or call our clinic if you have any questions or if your back pain gets worse.\n\nThank you."
+  },
+  {
+    "id": "922",
+    "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+    "committed": true,
+    "kind": "task",
+    "owner": "Care Coordination",
+    "text": "Care coordination for endocrinology / primary care follow-up to initiate renally appropriate osteoporosis pharmacotherapy after L3 osteoporotic vertebral compression fracture (2177-10-30), given Stage 3 CKD and warfarin anticoagulation."
+  }
+]

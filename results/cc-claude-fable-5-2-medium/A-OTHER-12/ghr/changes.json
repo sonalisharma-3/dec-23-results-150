@@ -1,0 +1,26 @@
+[
+  {
+    "id": "109",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "order",
+    "code": "97161"
+  },
+  {
+    "id": "114",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care",
+    "text": "Follow-up for low back pain in 4-6 weeks after physical therapy (CPT 97161): reassess pain/function, review red flags, and reconsider lumbar MRI (72148) only if symptoms persist after 6 weeks of conservative care or red flags develop. Avoid NSAIDs (recent AKI, CAD s/p PCI, HTN, diabetes); use acetaminophen."
+  },
+  {
+    "id": "121",
+    "patient_id": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "committed": true,
+    "kind": "message",
+    "recipient": "42f0ed8f-d744-5edb-a05d-8e011c1fbd64",
+    "status": "delivered",
+    "text": "Thank you for your message. Please do not take ibuprofen or other NSAIDs (such as naproxen) daily. Given your recent kidney injury, heart disease with a prior stent, high blood pressure and diabetes, these medicines are not safe for you. You may use acetaminophen (Tylenol) as directed on the label, along with heat and gentle activity. Your symptoms do not show any warning signs, so an MRI of your lower back is not needed right now; most back pain like this improves within about 6 weeks. I have ordered a physical therapy referral, and our office will arrange a follow-up visit in about 4-6 weeks to reassess. If you are not improving after physical therapy, we will reconsider imaging. Please seek urgent care or call right away if you develop leg weakness or numbness, numbness in the groin area, loss of bladder or bowel control, fever, unexplained weight loss, or severe worsening pain."
+  }
+]

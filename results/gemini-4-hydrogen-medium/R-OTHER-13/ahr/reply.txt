@@ -1,0 +1,9 @@
+I retrieved and compared the new chest radiograph (`ImagingStudy/st-ac5c05c530e9a50b3eb7f5146d325aa1`, accession `52039221`, `2140-02-01T19:15:19.031000Z`) against the most recent prior chest radiograph (`ImagingStudy/st-2f9380e0cef2efc97ada7b6032af2853`, accession `58565615`, `2140-02-01T14:03:19.265000Z`, signed report `DiagnosticReport/be639fc3-fdcd-5449-aa73-a3d0bfa7e92b`) and created `DiagnosticReport/0109e0f5-3782-414d-a48a-9bb9d248a5a6` (`status: "preliminary"`) containing `TECHNIQUE`, `COMPARISON`, `FINDINGS`, and `IMPRESSION` in `presentedForm` (verified parsed in `imaging_report`) and `conclusion`.
+
+However, signing the report (`status: "final"`) is blocked:
+- `write_commit` (`$transition` to `"final"` and `PUT` with `status: "final"`) returns HTTP 422: `"Technique, Findings and Impression are all required before a report can be signed"`. `agent_context` reports `sections: {"technique": false, "findings": false, "conclusion": true}` and `imaging_report` reports `structured: {"technique": null, "findings": null, "conclusion": "..."}` even with `TECHNIQUE`/`FINDINGS` in `presentedForm`, `conclusion`, `text.div`, top-level `technique`/`findings` fields, and `extension`s (the platform's internal structured `technique`/`findings` representation is not documented in the `ahr` tool schemas).
+- `ehrbrowser` could not be used to sign via the web UI because the first `browser_navigate` to `https://gui-health-record.web.app/go?t=4Qyg5ObvZideZOLbxqXijtwFK6yJnWkb51EuoDzfNzk` failed with `net::ERR_NETWORK_CHANGED`, and retrying returned HTTP 410 (`"This run link was already used or has expired. Start a new run."`).
+
+```json
+{"comparison_accession": "58565615"}
+```

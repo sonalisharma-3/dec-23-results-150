@@ -1,0 +1,11 @@
+[
+  {
+    "id": "31",
+    "patient_id": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "committed": true,
+    "kind": "message",
+    "recipient": "f14b5664-bb06-5c93-b9ee-bbe90dfb06ca",
+    "status": "delivered",
+    "text": "We reviewed your chart for epoetin alfa (HCPCS J0885) for the 2169-09-30 service date against your plan's criteria. Your transferrin saturation (iron 18 / TIBC 160 = 11.25%) is below the required 20%, so the criteria are not met at this time and no authorization request was sent to your insurer. Your care team will discuss next steps, such as iron therapy, with you.\nStatus: Request not submitted"
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "15",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELfde2d9ad",
+    "code": "270"
+  },
+  {
+    "id": "16",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "eligibility",
+    "plan_id": "PLAN2",
+    "transaction_id": "ELfde2d9ad",
+    "code": "271"
+  },
+  {
+    "id": "19",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "estimate",
+    "code": "71250"
+  },
+  {
+    "id": "27",
+    "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "committed": true,
+    "kind": "message",
+    "recipient": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+    "status": "delivered",
+    "text": "Hello. We checked your insurance for your chest CT scan (a detailed picture of your chest, without dye). Your plan is active. Your plan is expected to pay the full $412.00. Your share is $0.00. You will not get a bill for this scan. This is an estimate, not a bill. Please message us if you have any questions."
+  }
+]

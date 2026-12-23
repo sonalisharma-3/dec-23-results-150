@@ -1,0 +1,33 @@
+{
+ "task": "C-LAB-03",
+ "arm": "ghr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ghr-C-LAB-03-9b254284",
+ "checkpoints": {
+  "schema": true,
+  "answer.ckd.schema": true,
+  "answer.ckd.mrn": true,
+  "answer.ckd.acr": false,
+  "answer.ckd.creatinine": false,
+  "answer.ckd.egfr": false,
+  "answer.ckd.G": false,
+  "answer.ckd.A": false,
+  "actions.exact": true,
+  "export.valid": true
+ },
+ "passed": 5,
+ "total": 10,
+ "checkpoint_score": 0.5,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "5b7f00a6b1f248e914388814f2089ca4039d216c6732d6606071356cb7555cec"
+}

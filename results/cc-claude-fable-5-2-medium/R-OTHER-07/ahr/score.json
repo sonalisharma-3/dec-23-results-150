@@ -1,0 +1,33 @@
+{
+ "task": "R-OTHER-07",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": false
+ },
+ "status": "mismatch",
+ "score": 0,
+ "run_id": "ahr-R-OTHER-07-2e0e6fe8",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-e1250b41e7c65f516de9b9a9a7818189": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:endotracheal tube@carina": true,
+  "evidence.report.states:effusion": false,
+  "evidence.report.not_called_normal": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 10,
+ "checkpoint_score": 0.9,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "648f7cecfbc2a22adb30e64148631fe0cac907adacf60839bb394bc91dcde250"
+}

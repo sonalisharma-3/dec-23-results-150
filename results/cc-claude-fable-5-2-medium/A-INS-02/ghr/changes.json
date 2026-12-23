@@ -1,0 +1,30 @@
+[
+  {
+    "id": "33",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "note",
+    "text": "Prior authorization support for epoetin alfa (HCPCS J0885), service date 2191-05-30.\nDiagnosis: Chronic kidney disease, stage 4 (ICD-10-CM N18.4) with anaemia of CKD.\nPolicy criteria (SIM-ESA-CKD):\n- CKD diagnosed: yes (N18.4).\n- Haemoglobin below 10 g/dL within last 30 days: 9.2 g/dL on 2191-05-30 (lowest in window).\n- Ferritin at least 100 ng/mL: 155 ng/mL on 2191-05-22.\n- Transferrin saturation at least 20% on same draw as ferritin: iron 61 ug/dL / TIBC 303 ug/dL x 100 = 20.1% (2191-05-22).\n- No uncontrolled hypertension: no systolic reading of 180 mmHg or higher documented in the prior 30 days.\nAssessment: all five criteria met. Plan: request prior authorization for J0885."
+  },
+  {
+    "id": "40",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU8329657D-statement",
+      "1c7d8c91-f6cc-4778-8648-41586e0fe17a"
+    ]
+  },
+  {
+    "id": "52",
+    "patient_id": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "committed": true,
+    "kind": "message",
+    "recipient": "d64babb8-b0cc-5917-9633-01035da45e0a",
+    "status": "delivered",
+    "text": "Your care team reviewed your recent lab results against your health plan's requirements for epoetin alfa (J0885), a medicine for anaemia related to chronic kidney disease. Your results meet the plan's requirements, and your plan requires approval before this treatment, so we have sent the request to your insurer.\nRequest submitted\nThe insurer usually decides within 7 days. We will contact you when we have a decision. Please message us if you have any questions."
+  }
+]

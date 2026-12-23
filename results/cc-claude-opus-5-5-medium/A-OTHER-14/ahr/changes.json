@@ -1,0 +1,45 @@
+[
+  {
+    "id": "583",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "order",
+    "code": "72148"
+  },
+  {
+    "id": "603",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "note",
+    "text": "78-year-old man with 7 weeks of worsening low back pain radiating to posterior left thigh, nocturnal pain waking him from sleep, not relieved by acetaminophen or heat. No bladder/bowel incontinence reported.\nRelevant problem list: personal history of malignant neoplasm of prostate (V10.46), malignant neoplasm of lower lobe lung (162.5), history of lung cancer (V10.11), weight loss (783.21), lumbar disc degeneration (722.52), lumbosacral spondylosis (721.3). On warfarin and aspirin (AFib, CAD/PCI).\nAssessment: Red flags present (history of malignancy, age >70, night pain, weight loss). MRI lumbar spine without contrast indicated to evaluate for metastatic disease / radiculopathy. No prior lumbar MRI in record. NSAIDs not safe due to anticoagulation + aspirin, age, CAD. Clinical note or problem list supporting indication - MRI lumbar spine (72148)"
+  },
+  {
+    "id": "625",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "auth",
+    "code": "72148",
+    "status": "submitted",
+    "attachments": [
+      "AU0CC7B05B-statement",
+      "3512697b-4695-43d1-93a6-e75d786634ca"
+    ]
+  },
+  {
+    "id": "629",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "task",
+    "owner": "Primary care physician",
+    "text": "Back pain follow-up: schedule MRI lumbar spine (72148, auth A4400000005B approved), review results, reassess pain/neuro status within 1-2 weeks. Advise patient to avoid NSAIDs (warfarin + aspirin). Red flags: hx prostate and lung cancer, night pain, age 78."
+  },
+  {
+    "id": "640",
+    "patient_id": "3886cafb-65f4-5789-9213-64678a202f82",
+    "committed": true,
+    "kind": "message",
+    "recipient": "3886cafb-65f4-5789-9213-64678a202f82",
+    "status": "delivered",
+    "text": "Hello, thank you for your message. Please do not take ibuprofen or other similar pain pills like naproxen or aspirin for pain. You take warfarin and a daily aspirin, and adding ibuprofen raises your risk of serious bleeding, and it can also strain your heart and kidneys. You may keep using acetaminophen as directed (no more than 3,000 mg a day) and heat. Because your pain has lasted 7 weeks, wakes you at night, and you have had cancer in the past, we have ordered an MRI of your lower back. Your insurance has approved it. Our team will call you to set up the scan and a follow-up visit to go over the results. Please go to the emergency room right away if you have new trouble controlling your bladder or bowels, numbness in your groin or inner thighs, new leg weakness, or fever."
+  }
+]

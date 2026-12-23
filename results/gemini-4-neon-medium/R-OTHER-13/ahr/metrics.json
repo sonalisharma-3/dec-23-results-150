@@ -1,0 +1,93 @@
+{
+ "task": "R-OTHER-13",
+ "arm": "ahr",
+ "model": "gemini-4-neon-medium",
+ "repeat": 1,
+ "started_at": "2026-12-23T20:55:28.688457+00:00",
+ "ended_at": "2026-12-23T21:03:20.890915+00:00",
+ "wall_seconds": 472.202,
+ "time_limit_minutes": 20,
+ "agent_exit_code": 0,
+ "timed_out": false,
+ "answer_parsed": true,
+ "playwright_mcp": "@playwright/mcp@0.0.86",
+ "runner_version": "2",
+ "benchmark_commit": "30f0566",
+ "agent_status": "SUCCESS",
+ "agent_seconds": 467.908912,
+ "num_turns": 1,
+ "model_calls": 35,
+ "steps": 103,
+ "tool_calls": 66,
+ "tool_errors": 3,
+ "tokens": {
+  "input_tokens": 110888,
+  "output_tokens": 17692,
+  "thinking_tokens": 9689,
+  "cache_read_tokens": 1685608,
+  "total_tokens": 128580
+ },
+ "max_context_tokens": 75991,
+ "cache_hit_ratio": 0.9383,
+ "api_cost_usd": 0.850885,
+ "api_cost_breakdown": {
+  "input": 0.332664,
+  "output_incl_thinking": 0.26538,
+  "cache_read": 0.252841,
+  "total": 0.850885,
+  "thinking_share": 0.145335,
+  "uncached_equivalent": 5.654868,
+  "prices_per_mtok": {
+   "input": 3.0,
+   "output": 15.0,
+   "cache_read": 0.15
+  }
+ },
+ "tokens_per_second": 37.81,
+ "first_tool_seconds": 7.702,
+ "tools_by_name": {
+  "read_file": 31,
+  "call_mcp_tool": 34,
+  "run_command": 1
+ },
+ "mcp_calls_by_tool": {
+  "ahr.patient_resolve": 1,
+  "ahr.imaging_studies": 3,
+  "ahr.imaging_report": 3,
+  "ahr.pacs_inspect_dicom": 2,
+  "ahr.imaging_render": 5,
+  "ahr.imaging_compare_strip": 1,
+  "ahr.agent_context": 1,
+  "ahr.records_inspect": 1,
+  "ahr.record_query": 1,
+  "ahr.write_commit": 1,
+  "ehrbrowser.browser_navigate": 1,
+  "ehrbrowser.browser_evaluate": 1,
+  "ehrbrowser.browser_snapshot": 5,
+  "ehrbrowser.browser_click": 6,
+  "ehrbrowser.browser_fill_form": 2
+ },
+ "browser_actions": 15,
+ "ahr_tool_calls": 19,
+ "hook_denials": 2,
+ "denied_tools": [
+  "call_mcp_tool",
+  "run_command"
+ ],
+ "screenshots": 0,
+ "screenshot_files": 0,
+ "page_snapshots": 5,
+ "server_requests": 110,
+ "server_tool_calls": 19,
+ "server_tool_errors": 1,
+ "server_browser_writes": 6,
+ "chart_actions_logged": 24,
+ "status": "mismatch",
+ "score": 0,
+ "checkpoints_passed": 9,
+ "checkpoints_total": 10,
+ "failed_checks": [
+  "evidence.report.states:edema"
+ ],
+ "harness": "Antigravity CLI"
+}

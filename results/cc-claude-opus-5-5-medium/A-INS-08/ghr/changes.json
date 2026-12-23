@@ -1,0 +1,11 @@
+[
+  {
+    "id": "31",
+    "patient_id": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "committed": true,
+    "kind": "message",
+    "recipient": "9c6594ad-b82d-514e-844e-bd266ad00320",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your eligibility for epoetin alfa (HCPCS J0885) for the planned service date of 2146-04-09 under your plan's policy. Your chronic kidney disease diagnosis, hemoglobin (7.2 g/dL), ferritin (208 ng/mL), and blood pressure criteria were met. However, your iron saturation (TSAT) from the 2146-04-09 draw was about 13.3% (iron 49 / TIBC 368), which is below the required 20%. Because not all criteria were met, we did not send an authorization request at this time. Your care team will talk with you about next steps, such as improving iron levels and rechecking labs.\n\nStatus: Request not submitted"
+  }
+]

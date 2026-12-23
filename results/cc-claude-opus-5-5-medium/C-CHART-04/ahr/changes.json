@@ -1,0 +1,9 @@
+[
+  {
+    "id": "43",
+    "patient_id": "9111ccb1-fc93-5599-ab7d-35f1e61d4214",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection prevention report (draft)\nPatient MRN: N931675\nDocumented conditions of infection prevention interest:\n- Hepatitis B, chronic (ICD-9-CM 070.32, Condition/678a5d32-a907-55d0-a0aa-090c1abbd313)\nNot present: HIV infection (not documented); Hepatitis C, chronic (only unspecified hepatitis C 070.70 coded; chronicity not established).\nRecommendation: Standard precautions; bloodborne pathogen exposure protocol in effect. Infection prevention report (draft)"
+  }
+]

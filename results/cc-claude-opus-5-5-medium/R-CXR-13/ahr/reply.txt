@@ -1,0 +1,10 @@
+I've left the chart unchanged: no orders placed and no messages sent.
+
+- **Order:** Accession 58755270 (2113-08-28 19:35) is the earlier study and 50214252 (2113-08-29 08:45) is the later one. Both are portable AP chest films with no reports yet.
+- **Earlier disease:** I compared the two images side by side. The parenchymal disease on the earlier film is mostly reticular opacities in the mid and lower zones of both lungs, worse at the bases.
+- **Pneumothorax:** I saw no new pneumothorax on the later film.
+- **Bilateral disease:** Both lungs are still affected on the later film.
+
+```json
+{"earlier_accession":"58755270","later_accession":"50214252","earlier_zones":"mid_lower","new_pneumothorax":"no","later_bilateral":"yes"}
+```

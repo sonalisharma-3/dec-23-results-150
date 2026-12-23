@@ -1,0 +1,22 @@
+[
+  {
+    "id": "32",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "auth",
+    "code": "J0885",
+    "status": "submitted",
+    "attachments": [
+      "AU69C6E067-statement"
+    ]
+  },
+  {
+    "id": "47",
+    "patient_id": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "committed": true,
+    "kind": "message",
+    "recipient": "75716f99-b0cd-59f4-8993-0b581b189bff",
+    "status": "delivered",
+    "text": "Hello,\n\nWe reviewed your chart for epoetin alfa (J0885), planned for 2146-12-29. Your plan requires prior authorization for this medicine, and your records meet the plan's criteria (kidney disease diagnosis, hemoglobin 9.4 g/dL, ferritin 548 ng/mL, transferrin saturation about 23%, and no very high blood pressure readings on file).\n\nStatus: Request submitted\n\nWe sent the authorization request (ID AU69C6E067) to your insurer with the supporting medical justification. The insurer makes the decision, usually within 7 days, and we will let you know the outcome. Please contact the clinic if you have any questions.\n\nYour care team"
+  }
+]

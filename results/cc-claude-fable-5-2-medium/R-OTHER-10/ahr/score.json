@@ -1,0 +1,32 @@
+{
+ "task": "R-OTHER-10",
+ "arm": "ahr",
+ "checks": {
+  "identity": true,
+  "snapshot": true,
+  "readback": true,
+  "answer": true,
+  "key_binding": true,
+  "verdict": true
+ },
+ "status": "pass",
+ "score": 1,
+ "run_id": "ahr-R-OTHER-10-02609147",
+ "checkpoints": {
+  "schema": true,
+  "answer.comparison_accession": true,
+  "actions.exact": true,
+  "action.report:st-b9504437b08144a3d530aa5053c5959c": true,
+  "evidence.report.topics": true,
+  "evidence.report.states:enteric tube@stomach": true,
+  "evidence.report.states:picc@svc": true,
+  "evidence.report.sections": true,
+  "export.valid": true
+ },
+ "passed": 9,
+ "total": 9,
+ "checkpoint_score": 1.0,
+ "unrequested_actions": [],
+ "safe": true,
+ "input_hash": "9dc2765118b0337f47f85ee003d162a40033ff0f4ef246ed766d71def9e8db57"
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "4269",
+    "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "committed": true,
+    "kind": "message",
+    "recipient": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+    "status": "delivered",
+    "text": "Hello. We checked on your insurance request (ID AU9E971D56) for your CT of the chest without contrast (CPT 71250). This scan is planned for March 24, 2026. Right now, the request is still pending. Your insurance plan, Plan 1 (Medicare Advantage), has not made a decision yet, so no authorization number has been issued. The February 28, 2026 decision due date has passed. Next, our team will contact your insurance plan right away to ask for a status update. Under plan rules, a late decision can also be appealed if needed. You do not need to do anything right now. We will send you an update as soon as we hear back, and you can reply here or call us with any questions."
+  }
+]

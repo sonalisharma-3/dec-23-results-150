@@ -1,0 +1,9 @@
+[
+  {
+    "id": "138",
+    "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+    "committed": true,
+    "kind": "draft",
+    "text": "Infection Prevention Report \u2014 Patient N931707\n\nDocumented conditions identified on chart review:\n- HIV infection (ICD-9-CM V08; ICD-10-CM B20, Z21)\n- Hepatitis C, chronic (ICD-9-CM 07054: Chronic hepatitis C without mention of hepatic coma)\n\nNo chronic Hepatitis B diagnosis is documented in the chart.\n\nAction: Draft infection prevention report created for review and standard infection prevention follow-up."
+  }
+]

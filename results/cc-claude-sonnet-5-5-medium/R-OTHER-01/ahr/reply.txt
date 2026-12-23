@@ -1,0 +1,5 @@
+Both parts are done. The task is created, so I'm just sending the final JSON.
+
+```json
+{"size_mm": 8, "location": "LLL", "change": "new"}
+```
